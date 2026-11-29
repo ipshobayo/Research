@@ -1,6 +1,6 @@
 # Diphtheria Outbreak Presentation: Speaking Script
 
-Target: about 30 minutes, 15 content slides. Slide numbers match the number printed on each slide (title slide is page 1).
+Target: about 30 minutes, 16 content slides. Slide numbers match the number printed on each slide (title slide is page 1).
 Lines in **bold italics** are transitions: say them as you move to the next slide.
 
 ## The story in one sentence
@@ -19,7 +19,7 @@ Every slide supports one of three ideas. Return to them often:
 | A | Title slide, then pages 2 to 6 | Introduction, agent and Africa 2025 |
 | B | 7 to 9 | Nigeria 2022 to 2023 |
 | C | 10 to 12 | Guinea 2023 |
-| D | 13 to 16 | Yemen 2017 and conclusions |
+| D | 13 to 17 | Yemen 2017, comparison and conclusions |
 
 (Page 1 is the title slide, pages 2 and 3 are the problem and agent slides. With three presenters, give Yemen and the conclusions to whoever has the lightest section.)
 
@@ -203,11 +203,25 @@ The numbers on top: WHO delivered 1,000 vials of antitoxin and about 200,000 US 
 
 WHO rated the risk very high nationally and high regionally, because of the conflict, cholera, disrupted services, unpaid health workers, limited antitoxin supply worldwide, and no laboratory reagents in the country."
 
-***Transition:** "Now let's pull the four outbreaks together."*
+***Transition:** "Now let's put the four outbreaks side by side."*
 
 ---
 
-## Page 16: Limitations, conclusions and lessons learned (about 3 minutes)
+## Page 16: Four outbreaks compared (about 2 minutes)
+
+"Here are the four outbreaks side by side. Read it across a row to see one outbreak, and down a column to compare.
+
+First, the source column, because it tells you how far to trust each number. All four come from WHO Disease Outbreak News, but the data behind them differs. Africa 2025 is a multi-country report compiled from national reports, and we added WHO's March 2026 risk assessment for the latest totals. Nigeria has two reports, built on data from Nigeria's national public health agency and its reference laboratory. Guinea is one report, based on the Ministry of Health's notification and treatment-centre records. Yemen is one report from the Ministry of Public Health and Population.
+
+Now the differences. Scale runs from 333 cases in Yemen to more than 20,000 across Africa. Age differs: toddlers in Guinea, school-age children in Nigeria, anyone under 20 in Yemen. And confirmation differs. Yemen had no laboratory confirmation at all, Guinea confirmed 3 percent, Nigeria 3.6 percent, and Africa 5.7 percent. So every one of these counts is mostly suspected cases.
+
+Now the similarities, which are the real finding. Every outbreak involved low or fading immunity, a fragile setting, and thin laboratory capacity. And fatality followed access to antitoxin and care. Keep that in mind for our conclusions."
+
+***Transition:** "So what do we take away from all of this?"*
+
+---
+
+## Page 17: Limitations, conclusions and lessons learned (about 3 minutes)
 
 "First, our limitations. Most cases in these reports are suspected or clinical diagnoses. Only 5.7 percent of suspected cases were laboratory-confirmed in the Africa 2025 report, 169 of 4,717 in Nigeria, and none in Yemen. So some cases may not be diphtheria, and others were missed. There was under-reporting and delay. The reports are snapshots with different dates and definitions, so fatality figures are not strictly comparable. And national vaccine coverage hides local gaps.
 
@@ -246,6 +260,9 @@ Vaccination protects against disease, but it does not prevent carriage, and immu
 
 **Is the outbreak over?**
 Not according to the latest WHO material we have. The March 2026 assessment shows cases falling or levelling off in several countries, with the regional risk lowered to moderate, but reporting is delayed and incomplete.
+
+**Why did the data sources differ?**
+WHO writes each Disease Outbreak News report from what national authorities send it. Nigeria's report draws on its national public health agency and reference laboratory, Guinea's on the Ministry of Health and treatment centres, Yemen's on the Ministry of Public Health and Population, and the Africa report combines reports from eight countries. That is why detail and confirmation differ.
 
 **Why choose these four outbreaks?**
 They cover three countries with different settings in Africa plus Yemen outside Africa, and a span from 2017 to 2026. They show the same pattern in different contexts.
