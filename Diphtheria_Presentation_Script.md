@@ -69,7 +69,7 @@ Notice the number in the bottom left: only 5.7 percent of suspected cases were c
 
 Women, children aged 5 to 18, and adults under 30 were hit hardest. So the immunity gap is not only among toddlers.
 
-The white box at the bottom is a 2026 update from a WHO risk assessment dated 16 March 2026. From the start of 2025 to 1 March 2026, the total passed 29,000 suspected cases and 1,420 deaths. Nigeria accounts for about 63 percent of the cases. The encouraging news is that cases appear to be falling or levelling off in Chad, Mali, Mauritania and Nigeria, and WHO lowered the regional risk from high to moderate. WHO also warns that reporting in 2026 is delayed and incomplete, so we should read the decline cautiously."
+The white box at the bottom is a 2026 update from a WHO risk assessment dated 16 March 2026. From the start of 2025 to 1 March 2026, the total passed 29,000 suspected cases and 1,420 deaths. Nigeria accounts for about 63 percent of the cases. The encouraging news is that, as of March, cases appeared to be falling or levelling off in Chad, Mali, Mauritania and Nigeria, and WHO lowered the regional risk from high to moderate. But WHO also warns that reporting in 2026 is delayed and incomplete, and later data from Nigeria, which we will see on page 8, show the outbreak coming back in waves. So read the decline cautiously."
 
 ***Transition:** "Let's look at how that burden splits across countries."*
 
@@ -117,7 +117,9 @@ Why was Nigeria so exposed? Third-dose vaccine coverage was only 57 percent in 2
 
 This chart is WHO's own epidemic curve. The small bars on the left are 2022 and early 2023, the first wave. Then see the jump from mid-year. Each bar is a week, and the colors show how cases were classified. The tall yellow bars are clinically compatible cases, which tells you how few were confirmed by laboratory.
 
-The totals on the right: 8,353 suspected cases since the outbreak began, of which 4,717, or 56.5 percent, were confirmed, but only 169 of those by a laboratory. And fatality fell from 13 percent in April to 6.1 percent. WHO links that drop partly to better access to antitoxin, which fits our third idea."
+The totals on the right: 8,353 suspected cases since the outbreak began, of which 4,717, or 56.5 percent, were confirmed, but only 169 of those by a laboratory. And fatality fell from 13 percent in April to 6.1 percent. WHO links that drop partly to better access to antitoxin, which fits our third idea.
+
+That was 2023. The outbreak did not end. The box at the bottom comes from a WHO regional bulletin for the week of 23 August 2026. It is not a Disease Outbreak News report, so we label it as a bulletin. Since January 2026, Nigeria has reported 16,997 cases and 596 deaths, again the largest caseload in the region. More than 90 percent are in five northern states, with Kano alone at 46 percent. Cases came in waves, not a steady decline. And look at fatality: it rose from about 2.9 percent early in the year to about 7.9 percent in the most recent seven weeks, even though weekly cases were lower. WHO suggests this may reflect delays in detection, referral, antitoxin availability or quality of care. We cannot prove the cause, but it points the same way as our third idea."
 
 ***Transition:** "Who were these patients, and how were they treated?"*
 
@@ -213,7 +215,7 @@ WHO rated the risk very high nationally and high regionally, because of the conf
 
 First, the source column, because it tells you how far to trust each number. All four come from WHO Disease Outbreak News, but the data behind them differs. Africa 2025 is a multi-country report compiled from national reports, and we added WHO's March 2026 risk assessment for the latest totals. Nigeria has two reports, built on data from Nigeria's national public health agency and its reference laboratory. Guinea is one report, based on the Ministry of Health's notification and treatment-centre records. Yemen is one report from the Ministry of Public Health and Population.
 
-Now the differences. Scale runs from 333 cases in Yemen to more than 20,000 across Africa. Age differs: toddlers in Guinea, school-age children in Nigeria, anyone under 20 in Yemen. And confirmation differs. Yemen had no laboratory confirmation at all, Guinea confirmed 3 percent, Nigeria 3.6 percent, and Africa 5.7 percent. So every one of these counts is mostly suspected cases.
+Now the differences. Scale runs from 333 cases in Yemen to more than 20,000 across Africa. Age differs: toddlers in Guinea, school-age children in Nigeria, anyone under 20 in Yemen. Nigeria also has the most up to date picture, with 2026 figures from WHO's regional bulletin. And confirmation differs. Yemen had no laboratory confirmation at all, Guinea confirmed 3 percent, Nigeria 3.6 percent, and Africa 5.7 percent. So every one of these counts is mostly suspected cases.
 
 Now the similarities, which are the real finding. Every outbreak involved low or fading immunity, a fragile setting, and thin laboratory capacity. And fatality followed access to antitoxin and care. Keep that in mind for our conclusions."
 
@@ -225,7 +227,7 @@ Now the similarities, which are the real finding. Every outbreak involved low or
 
 "First, our limitations. Most cases in these reports are suspected or clinical diagnoses. Only 5.7 percent of suspected cases were laboratory-confirmed in the Africa 2025 report, 169 of 4,717 in Nigeria, and none in Yemen. So some cases may not be diphtheria, and others were missed. There was under-reporting and delay. The reports are snapshots with different dates and definitions, so fatality figures are not strictly comparable. And national vaccine coverage hides local gaps.
 
-Conclusions. Every outbreak followed low coverage or fading immunity in a fragile setting. The burden has moved to older children and adults. Fatality follows access to treatment: Nigeria fell from 13 to 6.1 percent as antitoxin arrived, while Guinea's Kankan centre lost 80 percent of its patients. And in Nigeria, antibiotic resistance changed the treatment.
+Conclusions. Every outbreak followed low coverage or fading immunity in a fragile setting. The burden has moved to older children and adults. Fatality follows access to treatment: Nigeria fell from 13 to 6.1 percent as antitoxin arrived, while Guinea's Kankan centre lost 80 percent of its patients. In Nigeria, antibiotic resistance changed the treatment, and in 2026 fatality nearly tripled even as cases fell.
 
 Lessons. Keep third-dose coverage above 80 to 85 percent and give boosters to older children. Stockpile antitoxin and supplies regionally. Build laboratory capacity and test which antibiotics work. Strengthen infection control, early case-finding and community engagement. And reach displaced and mobile populations, who are the ones most often missed.
 
@@ -237,7 +239,7 @@ If you remember one thing: diphtheria is not a mystery disease. We know how to p
 
 ## Reference slide
 
-Leave this on screen during questions. Six sources: five WHO Disease Outbreak News reports and one WHO rapid risk assessment (16 March 2026).
+Leave this on screen during questions. Seven sources: five WHO Disease Outbreak News reports, one WHO rapid risk assessment (16 March 2026) and one WHO regional bulletin (week 34 of 2026).
 
 ---
 
@@ -260,6 +262,12 @@ Vaccination protects against disease, but it does not prevent carriage, and immu
 
 **Is the outbreak over?**
 Not according to the latest WHO material we have. The March 2026 assessment shows cases falling or levelling off in several countries, with the regional risk lowered to moderate, but reporting is delayed and incomplete.
+
+**Is the Nigeria outbreak over?**
+No. WHO's regional bulletin for the week of 23 August 2026 reports 16,997 cases and 596 deaths since January, in repeated waves, with over 90% of cases in five northern states. Weekly fatality rose from about 2.9% to about 7.9%. Only 0.4% of classified cases were laboratory-confirmed, so the numbers are uncertain.
+
+**Why is the Nigeria 2026 source a bulletin and not a Disease Outbreak News report?**
+We found no new Disease Outbreak News report on Nigeria for 2026. The WHO regional bulletin is the most recent official WHO source we could access, so we use it and label it clearly.
 
 **Why did the data sources differ?**
 WHO writes each Disease Outbreak News report from what national authorities send it. Nigeria's report draws on its national public health agency and reference laboratory, Guinea's on the Ministry of Health and treatment centres, Yemen's on the Ministry of Public Health and Population, and the Africa report combines reports from eight countries. That is why detail and confirmation differ.
