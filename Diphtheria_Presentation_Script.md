@@ -48,15 +48,15 @@ Why does it matter? On the right: diphtheria kills 5 to 10 percent of people who
 
 ---
 
-## Page 3: The agent and pathophysiology (about 2 minutes)
+## Page 3: What is diphtheria? Signs, symptoms and pathophysiology (about 2.5 minutes)
 
-"First, what is diphtheria? It is a severe, vaccine-preventable bacterial infection caused by a toxin-producing bacterium. It can affect the throat and airway, the skin, or leave a person as a symptom-free carrier. Early signs are a sore throat, feeling unwell, swollen neck glands and a mild fever. The agent is Corynebacterium diphtheriae, a gram-positive bacterium. Other toxin-producing species exist but are less common.
+"First, what is diphtheria? It is a severe, vaccine-preventable bacterial infection caused by a toxin-producing bacterium, Corynebacterium diphtheriae. It can affect the throat and airway, the skin, or leave a person as a symptom-free carrier.
 
-Humans are the only known reservoir. That is important: people who carry the bacteria without symptoms can pass it on, which makes it hard to stop by looking only for sick people. Immunity protects against disease but does not stop carriage.
+Follow the four steps across the slide, because they are also the signs and symptoms. One: exposure, through respiratory droplets or contact with skin sores, with symptoms starting about two to five days later. Two: early signs: a sore throat, feeling unwell, swollen glands in the neck and a mild fever, while the bacteria produce their toxin. Three: local damage. A thick grey membrane forms in the throat and bleeds if it is removed. It can cause hoarseness, a high-pitched breathing sound called stridor, airway blockage and neck swelling. Four: the toxin spreads through the body and can inflame the heart, damage nerves and injure the kidneys.
 
-Follow the four steps across the top. One: exposure, through respiratory droplets or contact with skin sores, with symptoms after about two to five days. Two: the bacteria settle in the throat, nose or skin, and toxigenic strains produce toxin. Three: local damage. The toxin produces a thick grey membrane that bleeds when removed and can block the airway, with neck swelling. Four: the toxin spreads through the body, causing heart inflammation, nerve damage such as palatal paralysis, and kidney injury.
+The two photos show what this looks like in a real child, from a published case report from Somalia. On the left, the grey-white membrane over swollen tonsils. On the right, the neck swelling known as a bull neck. These are real patient photos, so we show them respectfully and only to teach.
 
-Treatment is antitoxin plus antibiotics and supportive care. Prevention is a full vaccine series with boosters. Both are exactly where the outbreaks we will see went wrong: too little vaccination, and too little antitoxin."
+Bottom right: the agent and its treatment. Humans are the only reservoir, and carriers can spread it. Treatment is antitoxin plus antibiotics, and prevention is a full vaccine series with boosters. Both are exactly where the outbreaks we will see went wrong: too little vaccination and too little antitoxin."
 
 ***Transition:** "Before we zoom in on individual outbreaks, here is the regional picture for Africa."*
 
