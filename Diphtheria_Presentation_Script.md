@@ -134,7 +134,7 @@ Also note that only 0.4 percent of classified cases were laboratory-confirmed. A
 
 "On 4 July 2023, two children, aged 2 and 4, arrived at the hospital in Siguiri with breathing difficulty, fever and cough. On 5 September Guinea's Ministry of Health notified WHO of a diphtheria outbreak. By 13 October there were 538 cases, 520 suspected and 18 confirmed, and 58 deaths, a fatality of 11 percent, with 461 contacts being followed. WHO published its report on 18 October.
 
-The map is WHO's. Purple circles are suspected cases, and the largest is Siguiri with 510 cases, 95 percent of the total. Mandiana and Kankan had 13 each and Kouroussa had 2.
+The map is WHO's. Purple circles are suspected cases, and the largest is Siguiri with 510 cases, 95 percent of the total. Mandiana and Kankan had 13 each and Kouroussa had 2. So four of the five prefectures in the Kankan region had cases, and only Kérouané had none.
 
 The number to remember is the last box: none of the 538 cases was vaccinated. Not most, none. This is the clearest example of an immunity gap in our whole presentation."
 
@@ -148,7 +148,7 @@ The number to remember is the last box: none of the 538 cases was vaccinated. No
 
 The curve on the left, from WHO, shows a spike in week 29, a quiet period, and then steady growth to a peak around weeks 37 and 38.
 
-Now the boxes at the bottom. In the Siguiri treatment centres, 37 of 363 admitted patients died, 10 percent. In Kankan, 12 of 15 died, 80 percent. Be careful with that second number: 15 patients is a small sample. But WHO says the treatment centres lacked staff and materials, and that antitoxin supply was very constrained worldwide. This shows what happens when treatment access fails."
+Now the boxes at the bottom. In the Siguiri treatment centres, 37 of 363 admitted patients died, 10 percent. In Kankan, 12 of 15 died, 80 percent. Be careful with that second number: 15 patients is a small sample, and patient severity may differ between the two sites, so we should not read it as one centre being 'worse' than the other. But WHO says the treatment centres lacked staff and materials, and that antitoxin supply was very constrained worldwide. This shows what happens when treatment access fails."
 
 ***Transition:** "So why was Guinea so vulnerable, and what happened next?"*
 
@@ -160,7 +160,7 @@ Now the boxes at the bottom. In the Siguiri treatment centres, 37 of 363 admitte
 
 Beyond vaccination, WHO lists an overcrowded Siguiri district, mining-related population movement, an under-staffed health system, other outbreaks including pertussis, polio and rabies, and a global antitoxin shortage. The response included contact tracing, isolation, antibiotics for patients and contacts, free care supported by Médecins Sans Frontières, and community engagement.
 
-Now the box at the bottom, which is why this matters beyond 2023. The 2025 Africa report, which we saw on page 4, shows diphtheria returning to the same area from June 2025: 476 suspected cases and 123 deaths, a fatality of 25.8 percent. Outbreaks that are not followed by lasting vaccination come back."
+Now the box at the bottom, which is why this matters beyond 2023. The 2025 Africa report, which we saw on page 4, shows diphtheria returning to the same area from June 2025: 476 suspected cases and 123 deaths, a fatality of 25.8 percent. Outbreaks that are not followed by lasting vaccination come back. The lesson for Guinea is the one on the slide: prioritize catch-up vaccination, timely diagnosis and access to antitoxin."
 
 ***Transition:** "Our last outbreak is older and in a different part of the world, which lets us test whether these lessons hold elsewhere."*
 
