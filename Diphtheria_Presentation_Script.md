@@ -42,7 +42,7 @@ We will start with a one-slide picture of Africa in 2025, then look at three out
 
 The extent is large. In 2025 alone, from January to early November, eight African countries reported 20,412 suspected cases and 1,252 deaths. In 2023 and 2024 combined, the region reported about 57,000 suspected cases and about 2,000 deaths. And across 2000 to 2024, the African Region reported 75,789 suspected cases, with the majority in 2023 and 2024. So this is not a blip.
 
-Why does it matter? On the right: diphtheria kills 5 to 10 percent of people who get it, and up to 40 percent where antitoxin is hard to reach. The immunity gap now reaches past small children, to ages 5 to 18 and adults. COVID-19 disrupted vaccine uptake. Conflict, displacement and crowding keep it spreading. And there is a global shortage of the antitoxin used to treat it, which we will call DAT. WHO graded this a grade 2 emergency."
+Why does it matter? On the right: diphtheria kills 5 to 10 percent of people who get it, and up to 40 percent where antitoxin is hard to reach. The immunity gap now reaches past small children, to ages 5 to 18 and adults under 30. COVID-19 disrupted vaccine uptake. Conflict, displacement and crowding keep it spreading. And there is a global shortage of the antitoxin used to treat it, which we will call DAT. WHO graded this a grade 2 emergency."
 
 ***Transition:** "To understand why those factors matter, we need to know what we are fighting."*
 
@@ -120,11 +120,11 @@ Then the right side, which is a finding that changed treatment. Laboratories tes
 
 "This slide comes from a WHO regional bulletin for the week of 23 August 2026. It is not a Disease Outbreak News report, so we label it as a bulletin.
 
-Since January 2026, Nigeria has reported 16,997 cases and 596 deaths, again the largest caseload in the region. The chart shows where: Kano, Bauchi, Katsina, Borno and Sokoto together account for over 90 percent of cases, with Kano alone at 46 percent. These are northern states, which fits what we saw in 2023.
+Since January 2026, Nigeria has reported 16,997 cases and 596 deaths, again the largest caseload in the region. The chart on the left shows weekly cases for the weeks WHO names. These are selected weeks, not every week, so read it as a rough shape. The chart on the right shows where: Kano, Bauchi, Katsina, Borno and Sokoto together account for over 90 percent of cases, with Kano alone at 46 percent. These are northern states, which fits what we saw in 2023.
 
-Now look at the numbers on the right. Cases came in waves, with peaks in weeks 8, 23 and 30, not a steady decline. And look at fatality: it rose from about 2.9 percent early in the year to about 7.9 percent in the most recent seven weeks, even though weekly cases were lower. WHO suggests this may reflect delays in detection, referral, antitoxin availability or quality of care. We cannot prove the cause, but it points the same way as our third idea.
+Now look at the weekly chart. Cases came in waves, with peaks in weeks 8, 23 and 30, not a steady decline. And look at fatality: it rose from about 2.9 percent early in the year to about 7.9 percent in the most recent seven weeks, even though weekly cases were lower. WHO suggests this may reflect delays in detection, referral, antitoxin availability or quality of care. We cannot prove the cause, but it points the same way as our third idea.
 
-Also note that only 0.4 percent of classified cases were laboratory-confirmed, and among cases with a known vaccination status, 56.7 percent were unvaccinated."
+Also note that only 0.4 percent of classified cases were laboratory-confirmed. And among cases with a recorded vaccination status, 56.7 percent were unvaccinated and another 31.2 percent had unknown status, so the vaccination picture is incomplete."
 
 ***Transition:** "From the country with the most cases, we move to the one with the highest fatality: Guinea."*
 
@@ -168,7 +168,7 @@ Now the box at the bottom, which is why this matters beyond 2023. The 2025 Afric
 
 ## Page 12: Yemen 2017, overview (about 2 minutes)
 
-"Yemen is in Western Asia, so this is our one outbreak outside Africa. Follow the dates. From 13 August 2017, the first suspected cases appear. On 29 October, WHO's team in Sana'a received reports of suspected diphtheria from Ibb governorate. In November, 8,500 children under five were vaccinated in Ibb. By the data cutoff on 21 December there were 333 suspected cases and 35 deaths from 20 governorates, and WHO published its report the next day.
+"Yemen is in Western Asia, so this is our one outbreak outside Africa. Follow the dates. The reporting period for suspected cases begins on 13 August 2017. On 29 October, WHO's team in Sana'a received reports of suspected diphtheria from Ibb governorate. In November, 8,500 children under five were vaccinated in Ibb. By the data cutoff on 21 December there were 333 suspected cases and 35 deaths from 20 governorates, and WHO published its report the next day.
 
 On the right, why it was hard to control. There was no laboratory confirmation, because there were no reagents in the country, so cases were classified on clinical diagnosis alone. There was armed conflict and an unprecedented cholera outbreak. Health workers were unpaid and services disrupted. And antitoxin was scarce worldwide."
 
