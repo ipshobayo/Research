@@ -72,7 +72,7 @@ Only 5.7 percent of suspected cases were confirmed by a laboratory, so the true 
 
 The last bullet is a 2026 update from a WHO risk assessment dated 16 March 2026. From the start of 2025 to 1 March 2026 the total passed 29,000 suspected cases and 1,420 deaths. WHO lowered the regional risk from high to moderate, because cases were falling or levelling off in several countries. WHO also warns that reporting in 2026 is delayed and incomplete, so we should read that decline cautiously.
 
-Now we zoom in. We chose Nigeria because it carries the most cases, Guinea because it had the highest fatality, and Yemen because it is the one outbreak outside Africa."
+The bar at the bottom of the slide introduces the three outbreaks we will cover and why we chose them: Nigeria for the largest burden, Guinea because none of its cases was vaccinated, and Yemen because it is the one outbreak outside Africa, in a conflict setting."
 
 ***Transition:** "Let's start with Nigeria."*
 
@@ -126,7 +126,9 @@ Since January 2026, Nigeria has reported 16,997 cases and 596 deaths, again the 
 
 Now look at the weekly chart. Cases came in waves, with peaks in weeks 8, 23 and 30, not a steady decline. And look at fatality: it rose from about 2.9 percent early in the year to about 7.9 percent in the most recent seven weeks, even though weekly cases were lower. WHO suggests this may reflect delays in detection, referral, antitoxin availability or quality of care. We cannot prove the cause, and the bulletin does not isolate it, but it fits WHO's concern about limited care.
 
-Also note that only 0.4 percent of classified cases were laboratory-confirmed. And among cases with a recorded vaccination status, 56.7 percent were unvaccinated and another 31.2 percent had unknown status, so the vaccination picture is incomplete."
+Also note that only 0.4 percent of classified cases were laboratory-confirmed. And among cases with a recorded vaccination status, 56.7 percent were unvaccinated and another 31.2 percent had unknown status, so the vaccination picture is incomplete.
+
+Two boxes at the bottom close the Nigeria section. Limitations: only 0.4 percent of classified records were laboratory-confirmed, there are reporting backlogs and data-quality gaps, and 31.2 percent of recorded vaccination status was unknown. Lessons: close the gaps with routine and catch-up vaccination, ensure timely referral and a reliable supply of antitoxin and antibiotics, and use susceptibility testing, as we saw in 2023."
 
 ***Transition:** "From the country with the most cases, we move to the one with the highest fatality: Guinea."*
 
@@ -204,7 +206,9 @@ WHO's interpretation is at the bottom and it is the same message we have heard a
 
 The numbers on top: in November, 8,500 children under five were vaccinated in Ibb. WHO delivered 1,000 vials of antitoxin and about 200,000 US dollars of antibiotics. A larger campaign was planned: 2.1 million pentavalent doses and 9 million tetanus-diphtheria doses, three rounds each. One encouraging detail: community acceptance of vaccines was still very high.
 
-WHO rated the risk very high nationally and high regionally, because of the conflict, cholera, disrupted services, unpaid health workers, limited antitoxin supply worldwide, and no laboratory reagents in the country."
+WHO rated the risk very high nationally and high regionally, because of the conflict, cholera, disrupted services, unpaid health workers, limited antitoxin supply worldwide, and no laboratory reagents in the country.
+
+The two remaining boxes close the Yemen section. Limitations: no laboratory confirmation, so cases were classified clinically; onset dates were missing for 31 cases and 10 deaths; and the report is a snapshot at the 21 December 2017 cutoff. Lessons, from WHO's own advice: keep antitoxin, antibiotics and laboratory testing available nationally or regionally, strengthen surveillance for early detection, and vaccinate high-risk groups with catch-up campaigns."
 
 ***Transition:** "Now let's put the three outbreaks side by side."*
 
