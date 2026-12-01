@@ -50,7 +50,7 @@ Why does it matter? On the right: diphtheria kills 5 to 10 percent of people who
 
 ## Page 3: The agent and pathophysiology (about 2 minutes)
 
-"The agent is Corynebacterium diphtheriae, a gram-positive bacterium. Other toxin-producing species exist but are less common.
+"First, what is diphtheria? It is a severe, vaccine-preventable bacterial infection caused by a toxin-producing bacterium. It can affect the throat and airway, the skin, or leave a person as a symptom-free carrier. Early signs are a sore throat, feeling unwell, swollen neck glands and a mild fever. The agent is Corynebacterium diphtheriae, a gram-positive bacterium. Other toxin-producing species exist but are less common.
 
 Humans are the only known reservoir. That is important: people who carry the bacteria without symptoms can pass it on, which makes it hard to stop by looking only for sick people. Immunity protects against disease but does not stop carriage.
 
