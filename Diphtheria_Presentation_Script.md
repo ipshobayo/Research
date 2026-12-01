@@ -7,12 +7,12 @@ Structure: problem and agent (pages 2 to 3), the African regional picture (page 
 
 ## The story in one sentence
 
-A vaccine-preventable disease keeps coming back wherever children are not protected, and what decides who dies is whether people can get antitoxin and care in time.
+A vaccine-preventable disease keeps coming back wherever children are not protected, and where antitoxin and care are limited, the reports show high or rising fatality, although they do not prove the cause.
 
 Every slide supports one of three ideas. Return to them often:
 1. **Immunity gaps cause outbreaks.** Low or fading vaccination coverage shows up in every outbreak.
 2. **Fragile settings amplify them.** Conflict, displacement, mining areas and weak health systems.
-3. **Access to treatment decides who dies.** Fatality rises where antitoxin and care are missing.
+3. **Limited care and antitoxin are a serious concern.** WHO flags delayed care and antitoxin shortages. The reports do not isolate how much each one affects fatality.
 
 ## Suggested split (three presenters, about 10 minutes each)
 
@@ -100,7 +100,7 @@ This chart is WHO's own epidemic curve. The small bars on the left are 2022 and 
 
 This is a propagated outbreak, spreading from person to person, not a point-source outbreak. A point-source curve would rise to one peak and be over within about one incubation period, which for diphtheria is only a few days. This one runs for over a year, with a first wave, a dip, and then a much larger second wave. That fits a disease that spreads by respiratory droplets and carriers who have no symptoms. One caution: the very last bar is probably incomplete, so do not read it as a decline.
 
-On the right: 8,353 suspected cases since the outbreak began, of which 4,717, or 56.5 percent, were confirmed, but only 169 of those by a laboratory. And fatality fell from 13 percent in April to 6.1 percent. WHO links that drop partly to better access to antitoxin, which has been distributed since December 2022. The box at the bottom lists the response: a national working group, rapid response teams, lab training and routine immunization."
+On the right: 8,353 suspected cases since the outbreak began, of which 4,717, or 56.5 percent, were confirmed, but only 169 of those by a laboratory. And the reported fatality was 6.1 percent in the September update, compared with 13 percent in April. Be careful comparing them, because the case counts and definitions differ. WHO says the drop reflects, among other factors, increased access to antitoxin, which has been distributed since December 2022. The box at the bottom lists the response: a national working group, rapid response teams, lab training and routine immunization."
 
 ***Transition:** "Who were these patients, and how were they treated?"*
 
@@ -124,7 +124,7 @@ Then the right side, which is a finding that changed treatment. Laboratories tes
 
 Since January 2026, Nigeria has reported 16,997 cases and 596 deaths, again the largest caseload in the region. The chart on the left shows weekly cases for the weeks WHO names. These are selected weeks, not every week, so read it as a rough shape. The chart on the right shows where: Kano, Bauchi, Katsina, Borno and Sokoto together account for over 90 percent of cases, with Kano alone at 46 percent. These are northern states, which fits what we saw in 2023.
 
-Now look at the weekly chart. Cases came in waves, with peaks in weeks 8, 23 and 30, not a steady decline. And look at fatality: it rose from about 2.9 percent early in the year to about 7.9 percent in the most recent seven weeks, even though weekly cases were lower. WHO suggests this may reflect delays in detection, referral, antitoxin availability or quality of care. We cannot prove the cause, but it points the same way as our third idea.
+Now look at the weekly chart. Cases came in waves, with peaks in weeks 8, 23 and 30, not a steady decline. And look at fatality: it rose from about 2.9 percent early in the year to about 7.9 percent in the most recent seven weeks, even though weekly cases were lower. WHO suggests this may reflect delays in detection, referral, antitoxin availability or quality of care. We cannot prove the cause, and the bulletin does not isolate it, but it fits WHO's concern about limited care.
 
 Also note that only 0.4 percent of classified cases were laboratory-confirmed. And among cases with a recorded vaccination status, 56.7 percent were unvaccinated and another 31.2 percent had unknown status, so the vaccination picture is incomplete."
 
@@ -218,7 +218,7 @@ First, the source row, because it tells you how far to trust each number. Nigeri
 
 Now the differences. Scale runs from 333 cases in Yemen to almost 17,000 in Nigeria in 2026 alone. Age differs: toddlers in Guinea, school-age children in Nigeria, anyone under 20 in Yemen. And confirmation differs. Yemen had no laboratory confirmation at all, Guinea confirmed 3 percent, and Nigeria 3.6 percent in 2023 and 0.4 percent in 2026. So every one of these counts is mostly suspected cases.
 
-The similarities are the real finding. Every outbreak involved low or fading immunity, a fragile setting, and thin laboratory capacity. And fatality followed access to antitoxin and care."
+The similarities are the real finding. Every outbreak involved low or fading immunity, a fragile setting, and thin laboratory capacity. And the reports repeatedly point to limited care and antitoxin, but they do not measure how much those affect fatality. Case definitions, denominators and reporting periods also differ, so we compare the outbreaks cautiously."
 
 ***Transition:** "So what do we take away from all of this?"*
 
@@ -228,7 +228,7 @@ The similarities are the real finding. Every outbreak involved low or fading imm
 
 "First, our limitations. Most cases in these reports are suspected or clinical diagnoses. Only 5.7 percent of suspected cases were laboratory-confirmed in the Africa 2025 report, 0.4 percent in Nigeria in 2026, 3 percent in Guinea, and none in Yemen. So some cases may not be diphtheria, and others were missed. There was under-reporting and delay. The reports are snapshots with different dates and definitions, so fatality figures are not strictly comparable. And national vaccine coverage hides local gaps.
 
-Conclusions. Every outbreak followed low coverage or fading immunity in a fragile or conflict-affected setting. The burden fell on children and young adults, and the immunity gap now extends past early childhood. Fatality tracks access to antitoxin and care: Nigeria's fell from 13 to 6.1 percent in 2023, Guinea reached 25.8 percent in 2025, and in 2026 Nigeria's weekly fatality rose from 2.9 to 7.9 percent even as cases fell. And penicillin resistance changed treatment in Nigeria.
+Conclusions. Every outbreak followed low coverage or fading immunity in a fragile or conflict-affected setting. The burden fell on children and young adults, and the immunity gap now extends past early childhood. WHO identified delayed care and limited antitoxin as concerns, but these reports do not isolate their effect on fatality. Nigeria's reported fatality was 13 percent in April 2023 and 6.1 percent in September, Guinea reached 25.8 percent in 2025, and in 2026 Nigeria's weekly fatality rose from 2.9 to 7.9 percent even as cases fell. Case definitions and reporting periods differ, so we compare these figures cautiously. And resistance among tested isolates informed treatment choices in Nigeria.
 
 Lessons. Keep third-dose coverage above 80 to 85 percent and give boosters to older children. Stockpile antitoxin and supplies regionally. Build laboratory capacity and test which antibiotics work. Strengthen infection control, early case-finding and community engagement. And reach displaced and mobile populations, who are the ones most often missed.
 
@@ -250,7 +250,7 @@ Leave this on screen during questions. Seven sources: five WHO Disease Outbreak 
 No. It is a propagated, person-to-person outbreak. A point-source curve has a single peak within about one incubation period (2 to 5 days for diphtheria). Nigeria's curve has repeated waves over more than a year. WHO does not use the term, so this is our interpretation, and WHO does not say whether later waves came from the same transmission chains or new introductions.
 
 **Why is the case fatality so different between outbreaks?**
-Access to antitoxin and care, patient age, and how cases are counted. Nigeria's fell from 13% to 6.1% in 2023 as antitoxin reached patients, while Guinea's treatment centres lacked staff and materials. Fatality among suspected cases also depends on how many were truly diphtheria.
+The reports do not isolate the causes. Possible factors include access to antitoxin and care, patient age and severity, how cases are defined and counted, and reporting completeness. For example, WHO says Nigeria's reported fatality dropped in 2023 partly because of increased access to antitoxin, and Guinea's treatment centres lacked staff and materials, but neither report measures the size of those effects.
 
 **Why use suspected cases, not confirmed ones?**
 Laboratory confirmation is rare in these settings (5.7% in Africa 2025, 3% in Guinea, 0.4% in Nigeria 2026, none in Yemen), so suspected counts are the best available. We flag this as a limitation.
