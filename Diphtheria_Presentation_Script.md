@@ -96,6 +96,8 @@ Why was Nigeria so exposed? Third-dose pentavalent vaccine coverage was only 57 
 
 This chart is WHO's own epidemic curve. The small bars on the left are 2022 and early 2023, the first wave. Then see the jump from mid-year. Each bar is a week, and the colors show how cases were classified. The tall yellow bars are clinically compatible cases, which tells you how few were confirmed by laboratory.
 
+This is a propagated outbreak, spreading from person to person, not a point-source outbreak. A point-source curve would rise to one peak and be over within about one incubation period, which for diphtheria is only a few days. This one runs for over a year, with a first wave, a dip, and then a much larger second wave. That fits a disease that spreads by respiratory droplets and carriers who have no symptoms. One caution: the very last bar is probably incomplete, so do not read it as a decline.
+
 On the right: 8,353 suspected cases since the outbreak began, of which 4,717, or 56.5 percent, were confirmed, but only 169 of those by a laboratory. And fatality fell from 13 percent in April to 6.1 percent. WHO links that drop partly to better access to antitoxin, which has been distributed since December 2022. The box at the bottom lists the response: a national working group, rapid response teams, lab training and routine immunization."
 
 ***Transition:** "Who were these patients, and how were they treated?"*
@@ -233,6 +235,9 @@ Leave this on screen during questions. Seven sources: five WHO Disease Outbreak 
 ---
 
 ## Questions you are likely to get, with answers from the sources
+
+**Is Nigeria a point-source outbreak?**
+No. It is a propagated, person-to-person outbreak. A point-source curve has a single peak within about one incubation period (2 to 5 days for diphtheria). Nigeria's curve has repeated waves over more than a year. WHO does not use the term, so this is our interpretation, and WHO does not say whether later waves came from the same transmission chains or new introductions.
 
 **Why is the case fatality so different between outbreaks?**
 Access to antitoxin and care, patient age, and how cases are counted. Nigeria's fell from 13% to 6.1% in 2023 as antitoxin reached patients, while Guinea's treatment centres lacked staff and materials. Fatality among suspected cases also depends on how many were truly diphtheria.
