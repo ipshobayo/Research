@@ -3,7 +3,7 @@
 Target: about 30 to 33 minutes, 16 content slides. Page numbers match the number printed on each slide (the title slide is page 1).
 Lines in **bold italics** are transitions: say them as you move to the next slide.
 
-Structure: problem and agent (pages 2 to 3), the African regional picture (page 4), then three outbreaks: Nigeria (pages 5 to 8), Guinea (pages 9 to 12), Yemen (pages 13 to 15), then the comparison (page 16), conclusions (page 17) and references (page 18).
+Structure: problem and agent (pages 2 to 3), the African regional picture (page 4), then three outbreaks: Nigeria (pages 5 to 8), Guinea (pages 9 to 12), Pakistan (pages 13 to 15), then the comparison (page 16), conclusions (page 17) and references (page 18).
 
 ## The story in one sentence
 
@@ -20,7 +20,7 @@ Every slide supports one of three ideas. Return to them often:
 |---|---|---|
 | A | Title, 2 to 4, then 5 to 8 | Introduction, Africa overview and Nigeria |
 | B | 9 to 12 | Guinea |
-| C | 13 to 17 | Yemen, comparison and conclusions |
+| C | 13 to 17 | Pakistan, comparison and conclusions |
 
 (Guinea has four slides, so it is a reasonable size for one presenter. Adjust to who is covering which outbreak.)
 
@@ -30,7 +30,7 @@ Every slide supports one of three ideas. Return to them often:
 
 "Good [morning/afternoon], everyone. We are going to talk about diphtheria, a disease many people assume belongs to the history books. It is preventable with a vaccine we have had for decades, yet WHO has been reporting some of its largest outbreaks in years.
 
-We will start with a one-slide picture of Africa in 2025, then look at three outbreaks in detail: Nigeria from 2022 to 2026, Guinea in 2023, and Yemen in 2017. All of it comes from WHO sources. As we go, keep one question in mind: why does a preventable disease keep coming back, and why do some people die while others recover?"
+We will start with a one-slide picture of Africa in 2025, then look at three outbreaks in detail: Nigeria from 2022 to 2026, Guinea in 2023, and Pakistan in 2022. All of it comes from WHO sources. As we go, keep one question in mind: why does a preventable disease keep coming back, and why do some people die while others recover?"
 
 ***Transition:** "Let's start with why this matters."*
 
@@ -72,7 +72,7 @@ Only 5.7 percent of suspected cases were confirmed by a laboratory, so the true 
 
 The last bullet is a 2026 update from a WHO risk assessment dated 16 March 2026. From the start of 2025 to 1 March 2026 the total passed 29,000 suspected cases and 1,420 deaths. WHO lowered the regional risk from high to moderate, because cases were falling or levelling off in several countries. WHO also warns that reporting in 2026 is delayed and incomplete, so we should read that decline cautiously.
 
-The bar at the bottom of the slide introduces the three outbreaks we will cover and why we chose them: Nigeria for the largest burden, Guinea because none of its cases was vaccinated, and Yemen because it is the one outbreak outside Africa, in a conflict setting."
+The bar at the bottom of the slide introduces the three outbreaks we will cover and why we chose them: Nigeria for the largest burden, Guinea because none of its cases was vaccinated, and Pakistan because it is the one outbreak outside Africa, in Asia."
 
 ***Transition:** "Let's start with Nigeria."*
 
@@ -178,37 +178,39 @@ The lesson in the box at the bottom: prioritize catch-up vaccination, timely dia
 
 ---
 
-## Page 13: Yemen 2017, overview (about 2 minutes)
+## Page 13: Pakistan 2022, overview (about 2 minutes)
 
-"Yemen is in Western Asia, so this is our one outbreak outside Africa. Follow the dates. The reporting period for suspected cases begins on 13 August 2017. On 29 October, WHO's team in Sana'a received reports of suspected diphtheria from Ibb governorate. In November, 8,500 children under five were vaccinated in Ibb. By the data cutoff on 21 December there were 333 suspected cases and 35 deaths from 20 governorates, and WHO published its report the next day.
+"Our third outbreak is in Asia, which makes it the one outbreak outside Africa, and it comes from a different kind of source: WHO's Eastern Mediterranean regional office summarizes the 2022 outbreaks in its region. So it is a WHO regional report, not a Disease Outbreak News report.
 
-On the right, why it was hard to control. There was no laboratory confirmation, because there were no reagents in the country, so cases were classified on clinical diagnosis alone. There was armed conflict and an unprecedented cholera outbreak. Health workers were unpaid and services disrupted. And antitoxin was scarce worldwide."
+Follow the timeline. Diphtheria cases had been reported in Pakistan for three years running: 339 suspected cases in 2020 and 333 in 2021. The 2022 outbreak started in week 1 of the year. From week 33, suspected cases rose significantly, and the highest number was reported in week 42. In the last four weeks of the year cases stabilized. For 2022 as a whole there were 351 suspected cases.
 
-***Transition:** "Who was affected looks very familiar."*
+On the right is what WHO reported: 351 suspected cases from four provinces, 36 of them laboratory-confirmed, and 46 deaths. Most cases were aged over five years, and WHO supported the federal and provincial health ministries."
 
----
-
-## Page 14: Yemen, who was affected (about 1.5 minutes)
-
-"79 percent of suspected cases were under 20 years old, and 19 percent were under 5. Men and women were affected about equally. And 61 percent had never received any diphtheria vaccine.
-
-Ibb governorate had 187 of the 333 cases. And 14 of the 35 deaths were in children under five, about 40 percent.
-
-WHO's interpretation is at the bottom and it is the same message we have heard all along: an outbreak signals insufficient childhood immunization coverage, combined with waning immunity in people who were vaccinated earlier. A different country, a different decade, the same cause."
-
-***Transition:** "What did the response look like in the middle of a war?"*
+***Transition:** "Let's look at the shape of the outbreak and where it struck."*
 
 ---
 
-## Page 15: Yemen, response and risk (about 2 minutes)
+## Page 14: Pakistan, curve and provinces (about 2 minutes)
 
-"A task force of the Ministry, WHO and UNICEF took charge, with an emergency operations centre. Teams did active case-finding and gave antibiotics to contacts. Treatment units were set up, including intensive care units.
+"This is WHO's own epidemic curve, with weeks of 2022 along the bottom. For the first half of the year there are only a few suspected cases a week. From about week 33 the bars climb steeply, peak around week 42 at roughly thirty cases in a week, and stay high with further peaks in the following weeks before settling at the end of the year. The rise takes about twenty weeks and has several peaks, which fits a person-to-person outbreak, not a single event. That is our reading of the curve, not WHO's. I am reading the weekly values by eye, so I will say roughly.
 
-The numbers on top: in November, 8,500 children under five were vaccinated in Ibb. WHO delivered 1,000 vials of antitoxin and about 200,000 US dollars of antibiotics. A larger campaign was planned: 2.1 million pentavalent doses and 9 million tetanus-diphtheria doses, three rounds each. One encouraging detail: community acceptance of vaccines was still very high.
+On the right, where it happened: 74.4 percent of suspected cases were in Khyber Pakhtunkhwa, 16 percent in Sindh, 8 percent in Punjab and 1.4 percent in Balochistan. Three in four cases in one province.
 
-WHO rated the risk very high nationally and high regionally, because of the conflict, cholera, disrupted services, unpaid health workers, limited antitoxin supply worldwide, and no laboratory reagents in the country.
+Along the bottom: 351 suspected cases, 36 laboratory-confirmed, 46 deaths, and a reported case fatality of 13.11 percent. That fatality figure is the highest of our three outbreaks, though case definitions differ, so we compare it cautiously."
 
-The two remaining boxes close the Yemen section. Limitations: no laboratory confirmation, so cases were classified clinically; onset dates were missing for 31 cases and 10 deaths; and the report is a snapshot at the 21 December 2017 cutoff. Lessons, from WHO's own advice: keep antitoxin, antibiotics and laboratory testing available nationally or regionally, strengthen surveillance for early detection, and vaccinate high-risk groups with catch-up campaigns."
+***Transition:** "And what did the response and WHO's conclusions say?"*
+
+---
+
+## Page 15: Pakistan, response, recommendations and lessons (about 2 minutes)
+
+"The response, from the report: WHO supported both the federal and provincial ministries of health across all response pillars: coordination, surveillance, case management, contact tracing and provision of diphtheria antitoxin.
+
+WHO's recommendations are the report's conclusion. Appropriate prophylactic treatment saves lives and limits transmission, and targeted vaccination campaigns in the most affected districts are crucial to interrupt transmission.
+
+Limitations. Most cases were suspected, with only 36 of 351 confirmed by a laboratory. This is one annual summary, not a stand-alone outbreak report. And for this outbreak it gives no vaccination status or coverage, only that most cases were over five years old, so we cannot say how many were unvaccinated.
+
+Lessons, from WHO's own advice: give prophylaxis to contacts and get antitoxin to patients early, and run targeted vaccination campaigns in the worst-affected districts."
 
 ***Transition:** "Now let's put the three outbreaks side by side."*
 
@@ -218,9 +220,9 @@ The two remaining boxes close the Yemen section. Limitations: no laboratory conf
 
 "Read across a row to compare, and down a column to follow one outbreak.
 
-First, the source row, because it tells you how far to trust each number. Nigeria has two Disease Outbreak News reports built on data from its national public health agency, plus the 2026 regional bulletin. Guinea is one report based on the Ministry of Health and treatment-centre records. Yemen is one report from the Ministry of Public Health and Population.
+First, the source row, because it tells you how far to trust each number. Nigeria has two Disease Outbreak News reports built on data from its national public health agency, plus the 2026 regional bulletin. Guinea is one report based on the Ministry of Health and treatment-centre records. Pakistan comes from a WHO Eastern Mediterranean regional report summarizing 2022 outbreaks, so it is a different kind of source.
 
-Now the differences. Scale runs from 333 cases in Yemen to almost 17,000 in Nigeria in 2026 alone. Age differs: toddlers in Guinea, school-age children in Nigeria, anyone under 20 in Yemen. And confirmation differs. Yemen had no laboratory confirmation at all, Guinea confirmed 3 percent, and Nigeria 3.6 percent in 2023 and 0.4 percent in 2026. So every one of these counts is mostly suspected cases.
+Now the differences. Scale runs from 351 suspected cases in Pakistan to almost 17,000 in Nigeria in 2026 alone. Age differs: toddlers in Guinea, school-age children in Nigeria, and most cases over five years old in Pakistan. And confirmation differs. Pakistan had 36 laboratory-confirmed cases out of 351, Guinea confirmed 3 percent, and Nigeria 3.6 percent in 2023 and 0.4 percent in 2026. So every one of these counts is mostly suspected cases.
 
 The similarities are the real finding. Every outbreak involved low or fading immunity, a fragile setting, and thin laboratory capacity. And the reports repeatedly point to limited care and antitoxin, but they do not measure how much those affect fatality. Case definitions, denominators and reporting periods also differ, so we compare the outbreaks cautiously."
 
@@ -230,7 +232,7 @@ The similarities are the real finding. Every outbreak involved low or fading imm
 
 ## Page 17: Limitations, conclusions and lessons learned (about 3 minutes)
 
-"First, our limitations. Most cases in these reports are suspected or clinical diagnoses. Only 5.7 percent of suspected cases were laboratory-confirmed in the Africa 2025 report, 0.4 percent in Nigeria in 2026, 3 percent in Guinea, and none in Yemen. So some cases may not be diphtheria, and others were missed. There was under-reporting and delay. The reports are snapshots with different dates and definitions, so fatality figures are not strictly comparable. And national vaccine coverage hides local gaps.
+"First, our limitations. Most cases in these reports are suspected or clinical diagnoses. Only 5.7 percent of suspected cases were laboratory-confirmed in the Africa 2025 report, 0.4 percent in Nigeria in 2026, 3 percent in Guinea, and 36 of 351 in Pakistan. So some cases may not be diphtheria, and others were missed. There was under-reporting and delay. The reports are snapshots with different dates and definitions, so fatality figures are not strictly comparable. And national vaccine coverage hides local gaps.
 
 Conclusions. Every outbreak followed low coverage or fading immunity in a fragile or conflict-affected setting. The burden fell on children and young adults, and the immunity gap now extends past early childhood. WHO identified delayed care and limited antitoxin as concerns, but these reports do not isolate their effect on fatality. Nigeria's reported fatality was 13 percent in April 2023 and 6.1 percent in September, Guinea reached 25.8 percent in 2025, and in 2026 Nigeria's weekly fatality rose from 2.9 to 7.9 percent even as cases fell. Case definitions and reporting periods differ, so we compare these figures cautiously. And resistance among tested isolates informed treatment choices in Nigeria.
 
@@ -244,7 +246,7 @@ If you remember one thing: diphtheria is not a mystery disease. We know how to p
 
 ## Reference slide
 
-Leave this on screen during questions. Seven sources: five WHO Disease Outbreak News reports (Africa 2025, Nigeria twice in 2023, Guinea 2023 and Yemen 2017), one WHO rapid risk assessment (16 March 2026) and one WHO regional bulletin (week 34 of 2026).
+Leave this on screen during questions. Seven sources: five WHO Disease Outbreak News reports (Africa 2025, Nigeria twice in 2023 and Guinea 2023), one WHO rapid risk assessment (16 March 2026) and one WHO regional bulletin (week 34 of 2026).
 
 ---
 
@@ -257,7 +259,7 @@ No. It is a propagated, person-to-person outbreak. A point-source curve has a si
 The reports do not isolate the causes. Possible factors include access to antitoxin and care, patient age and severity, how cases are defined and counted, and reporting completeness. For example, WHO says Nigeria's reported fatality dropped in 2023 partly because of increased access to antitoxin, and Guinea's treatment centres lacked staff and materials, but neither report measures the size of those effects.
 
 **Why use suspected cases, not confirmed ones?**
-Laboratory confirmation is rare in these settings (5.7% in Africa 2025, 3% in Guinea, 0.4% in Nigeria 2026, none in Yemen), so suspected counts are the best available. We flag this as a limitation.
+Laboratory confirmation is rare in these settings (5.7% in Africa 2025, 3% in Guinea, 0.4% in Nigeria 2026, 36 of 351 in Pakistan), so suspected counts are the best available. We flag this as a limitation.
 
 **What is antitoxin, and why is it scarce?**
 Diphtheria antitoxin neutralizes the toxin already in the body. Few manufacturers make it, and WHO says supply cannot meet the demand from large outbreaks in several regions at once.
@@ -266,7 +268,7 @@ Diphtheria antitoxin neutralizes the toxin already in the body. Few manufacturer
 WHO rates global risk as low because most countries have strong immunization programs, but it says international spread through travel of susceptible people cannot be ruled out.
 
 **Are vaccinated people protected?**
-Vaccination protects against disease, but it does not prevent carriage, and immunity can fade. That is why WHO recommends boosters and why the Yemen report cites waning immunity.
+Vaccination protects against disease, but it does not prevent carriage, and immunity can fade. That is why WHO recommends boosters.
 
 **Is the Nigeria outbreak over?**
 No. WHO's regional bulletin for the week of 23 August 2026 reports 16,997 cases and 596 deaths since January, in repeated waves, with over 90% of cases in five northern states. Weekly fatality rose from about 2.9% to about 7.9%. Only 0.4% of classified cases were laboratory-confirmed, so the numbers are uncertain.
@@ -275,13 +277,13 @@ No. WHO's regional bulletin for the week of 23 August 2026 reports 16,997 cases 
 We found no new Disease Outbreak News report on Nigeria for 2026. The WHO regional bulletin is the most recent official WHO source we could access, so we use it and label it clearly.
 
 **Why did the data sources differ?**
-WHO writes each report from what national authorities send it. Nigeria's report draws on its national public health agency and reference laboratory, Guinea's on the Ministry of Health and treatment centres, and Yemen's on the Ministry of Public Health and Population. That is why detail and confirmation differ.
+WHO writes each report from what national authorities send it. Nigeria's report draws on its national public health agency and reference laboratory, Guinea's on the Ministry of Health and treatment centres, and Pakistan's on a WHO Eastern Mediterranean regional report. That is why detail and confirmation differ.
 
 **Why are Nigeria and Guinea both in a presentation that also covers Africa as a whole?**
-Page 4 gives the regional picture in one slide. Nigeria and Guinea are two countries inside it, chosen because Nigeria carries the most cases and Guinea had the highest fatality. Yemen is outside Africa, in Western Asia.
+Page 4 gives the regional picture in one slide. Nigeria and Guinea are two countries inside it, chosen because Nigeria carries the most cases and Guinea had the highest fatality. Pakistan is outside Africa, in South Asia.
 
 **Why did you choose these outbreaks?**
-Nigeria for scale and the richest data, Guinea for the highest fatality and a population with no vaccination, and Yemen as the one outbreak outside Africa, in a conflict setting. They show the same pattern in different contexts.
+Nigeria for scale and the richest data, Guinea for the highest fatality and a population with no vaccination, and Pakistan as the one outbreak outside Africa, with its own WHO epidemic curve. They show some of the same patterns in different contexts.
 
 ## Delivery tips
 
