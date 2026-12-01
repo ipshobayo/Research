@@ -1,9 +1,9 @@
 # Diphtheria Outbreak Presentation: Speaking Script
 
-Target: about 30 to 33 minutes, 15 content slides. Page numbers match the number printed on each slide (the title slide is page 1).
+Target: about 30 to 33 minutes, 16 content slides. Page numbers match the number printed on each slide (the title slide is page 1).
 Lines in **bold italics** are transitions: say them as you move to the next slide.
 
-Structure: problem and agent (pages 2 to 3), the African regional picture (page 4), then three outbreaks: Nigeria (pages 5 to 8), Guinea (pages 9 to 11), Yemen (pages 12 to 14), then the comparison (page 15), conclusions (page 16) and references (page 17).
+Structure: problem and agent (pages 2 to 3), the African regional picture (page 4), then three outbreaks: Nigeria (pages 5 to 8), Guinea (pages 9 to 12), Yemen (pages 13 to 15), then the comparison (page 16), conclusions (page 17) and references (page 18).
 
 ## The story in one sentence
 
@@ -19,10 +19,10 @@ Every slide supports one of three ideas. Return to them often:
 | Presenter | Pages | Section |
 |---|---|---|
 | A | Title, 2 to 4, then 5 to 8 | Introduction, Africa overview and Nigeria |
-| B | 9 to 11 | Guinea |
-| C | 12 to 16 | Yemen, comparison and conclusions |
+| B | 9 to 12 | Guinea |
+| C | 13 to 17 | Yemen, comparison and conclusions |
 
-(Guinea has the lightest section, so it is a good place for whoever wants a shorter part. Adjust to who is covering which outbreak.)
+(Guinea has four slides, so it is a reasonable size for one presenter. Adjust to who is covering which outbreak.)
 
 ---
 
@@ -130,43 +130,51 @@ Also note that only 0.4 percent of classified cases were laboratory-confirmed. A
 
 ---
 
-## Page 9: Guinea 2023, overview (about 2.5 minutes)
+## Page 9: Guinea 2023, overview (about 2 minutes)
 
-"On 4 July 2023, two children, aged 2 and 4, arrived at the hospital in Siguiri with breathing difficulty, fever and cough. On 5 September Guinea's Ministry of Health notified WHO of a diphtheria outbreak. By 13 October there were 538 cases, 520 suspected and 18 confirmed, and 58 deaths, a fatality of 11 percent, with 461 contacts being followed. WHO published its report on 18 October.
+"On 4 July 2023, two young children arrived at the hospital in Siguiri with breathing difficulty, fever and cough. On 5 September Guinea's Ministry of Health notified WHO of a diphtheria outbreak. By 13 October there were 538 reported cases, 520 suspected and 18 confirmed, and 58 deaths, a fatality of 11 percent across all cases. Four of the five prefectures in the Kankan region reported cases, and 461 contacts were being followed up.
 
-The map is WHO's. Purple circles are suspected cases, and the largest is Siguiri with 510 cases, 95 percent of the total. Mandiana and Kankan had 13 each and Kouroussa had 2. So four of the five prefectures in the Kankan region had cases, and only Kérouané had none.
+WHO rated the risk high nationally, moderate regionally and low globally, and noted that persistent gaps in immunization increased vulnerability."
 
-The number to remember is the last box: none of the 538 cases was vaccinated. Not most, none. This is the clearest example of an immunity gap in our whole presentation."
-
-***Transition:** "And the people who paid the price were very young."*
+***Transition:** "So where exactly were the cases, and who were they?"*
 
 ---
 
-## Page 10: Guinea, who was affected and deaths (about 2 minutes)
+## Page 10: Siguiri accounted for 95% of cases (about 2 minutes)
 
-"Children aged 1 to 4 made up 82 percent of cases. Children under 12 months were another 7 percent. About 62 percent of cases were female.
+"Siguiri prefecture had 510 of the 538 cases, 95 percent. Mandiana and Kankan had 13 each, Kouroussa had 2, and Kérouané reported none.
 
-The curve on the left, from WHO, shows a spike in week 29, a quiet period, and then steady growth to a peak around weeks 37 and 38.
+Look at the boxes on the right. 82 percent of cases were children aged 1 to 4, as WHO reported, and 62 percent of cases were female. This is a disease of very young children here."
 
-Now the boxes at the bottom. In the Siguiri treatment centres, 37 of 363 admitted patients died, 10 percent. In Kankan, 12 of 15 died, 80 percent. Be careful with that second number: 15 patients is a small sample, and patient severity may differ between the two sites, so we should not read it as one centre being 'worse' than the other. But WHO says the treatment centres lacked staff and materials, and that antitoxin supply was very constrained worldwide. This shows what happens when treatment access fails."
-
-***Transition:** "So why was Guinea so vulnerable, and what happened next?"*
+***Transition:** "Why did so many young children get sick?"*
 
 ---
 
-## Page 11: Why Guinea was vulnerable (about 2 minutes)
+## Page 11: Immunization gaps (about 2 minutes)
 
-"The chart compares three numbers. Experts say roughly 80 to 85 percent third-dose coverage is needed for community protection. Guinea nationally had 47 percent in 2022, and had been under 50 percent since 2014. In the affected region, a 2023 household survey found 36 percent.
+"The key number is on the first bullet: none of the 538 reported cases had been vaccinated. Not most, none.
 
-Beyond vaccination, WHO lists an overcrowded Siguiri district, mining-related population movement, an under-staffed health system, other outbreaks including pertussis, polio and rabies, and a global antitoxin shortage. The response included contact tracing, isolation, antibiotics for patients and contacts, free care supported by Médecins Sans Frontières, and community engagement.
+The chart shows why. WHO says roughly 80 to 85 percent coverage with the third dose of the diphtheria vaccine is needed for community protection. Guinea nationally had 47 percent in 2022, and national coverage has been below 50 percent since 2014. In the Kankan region, a 2023 household survey found 36 percent.
 
-Now the box at the bottom, which is why this matters beyond 2023. The 2025 Africa report, which we saw on page 4, shows diphtheria returning to the same area from June 2025: 476 suspected cases and 123 deaths, a fatality of 25.8 percent. Outbreaks that are not followed by lasting vaccination come back. The lesson for Guinea is the one on the slide: prioritize catch-up vaccination, timely diagnosis and access to antitoxin."
+Two more points on the right: treatment centres lacked enough staff and supplies, and the global supply of antitoxin was constrained."
+
+***Transition:** "What happened to the patients, and how did the response work?"*
+
+---
+
+## Page 12: Response, deaths and lessons (about 2.5 minutes)
+
+"On the left: 461 contacts were being monitored. Among patients admitted to treatment centres, 37 of 363 died in Siguiri, 10 percent, and 12 of 15 died in Kankan, 80 percent. Be careful with that second number: 15 patients is a small sample, and patient severity may differ between sites, so we should not read it as one centre being worse than the other.
+
+The response included better reporting, contact tracing and isolation planning, antibiotic treatment and prophylaxis, free care supported by Médecins Sans Frontières, and community outreach. The limits were few confirmed cases and limited clinical resources.
+
+The lesson in the box at the bottom: prioritize catch-up vaccination, timely diagnosis and access to antitoxin. And Guinea's story did not end in 2023. The Africa report on page 4 shows the highest fatality in the region, 25.8 percent, in 2025."
 
 ***Transition:** "Our last outbreak is older and in a different part of the world, which lets us test whether these lessons hold elsewhere."*
 
 ---
 
-## Page 12: Yemen 2017, overview (about 2 minutes)
+## Page 13: Yemen 2017, overview (about 2 minutes)
 
 "Yemen is in Western Asia, so this is our one outbreak outside Africa. Follow the dates. The reporting period for suspected cases begins on 13 August 2017. On 29 October, WHO's team in Sana'a received reports of suspected diphtheria from Ibb governorate. In November, 8,500 children under five were vaccinated in Ibb. By the data cutoff on 21 December there were 333 suspected cases and 35 deaths from 20 governorates, and WHO published its report the next day.
 
@@ -176,7 +184,7 @@ On the right, why it was hard to control. There was no laboratory confirmation, 
 
 ---
 
-## Page 13: Yemen, who was affected (about 1.5 minutes)
+## Page 14: Yemen, who was affected (about 1.5 minutes)
 
 "79 percent of suspected cases were under 20 years old, and 19 percent were under 5. Men and women were affected about equally. And 61 percent had never received any diphtheria vaccine.
 
@@ -188,7 +196,7 @@ WHO's interpretation is at the bottom and it is the same message we have heard a
 
 ---
 
-## Page 14: Yemen, response and risk (about 2 minutes)
+## Page 15: Yemen, response and risk (about 2 minutes)
 
 "A task force of the Ministry, WHO and UNICEF took charge, with an emergency operations centre. Teams did active case-finding and gave antibiotics to contacts. Treatment units were set up, including intensive care units.
 
@@ -200,7 +208,7 @@ WHO rated the risk very high nationally and high regionally, because of the conf
 
 ---
 
-## Page 15: Cross-outbreak comparison (about 2 minutes)
+## Page 16: Cross-outbreak comparison (about 2 minutes)
 
 "Read across a row to compare, and down a column to follow one outbreak.
 
@@ -214,7 +222,7 @@ The similarities are the real finding. Every outbreak involved low or fading imm
 
 ---
 
-## Page 16: Limitations, conclusions and lessons learned (about 3 minutes)
+## Page 17: Limitations, conclusions and lessons learned (about 3 minutes)
 
 "First, our limitations. Most cases in these reports are suspected or clinical diagnoses. Only 5.7 percent of suspected cases were laboratory-confirmed in the Africa 2025 report, 0.4 percent in Nigeria in 2026, 3 percent in Guinea, and none in Yemen. So some cases may not be diphtheria, and others were missed. There was under-reporting and delay. The reports are snapshots with different dates and definitions, so fatality figures are not strictly comparable. And national vaccine coverage hides local gaps.
 
@@ -275,4 +283,4 @@ Nigeria for scale and the richest data, Guinea for the highest fatality and a po
 - On chart slides, point at one thing first (the tallest bar, the sharpest spike), then state the meaning. Do not read the numbers.
 - Pause after a striking number: "none of the 538 cases was vaccinated", "37 of 363 versus 12 of 15".
 - Keep the small-sample caution on Kankan. It shows you read the data critically, which the rubric rewards under limitations.
-- If you are running long, trim the response details on pages 6, 11 and 14 first. Do not trim the outcome data, because that is worth the most marks.
+- If you are running long, trim the response details on pages 6, 12 and 15 first. Do not trim the outcome data, because that is worth the most marks.
