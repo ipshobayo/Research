@@ -66,7 +66,7 @@ Treatment is antitoxin plus antibiotics and supportive care. Prevention is a ful
 
 "This slide summarizes the whole region, so our three outbreaks have context. It is based on WHO's November 2025 report. From January to 2 November 2025, eight countries reported 20,412 suspected cases and 1,252 deaths, a case fatality of about 6 percent. The countries are Algeria, Chad, Guinea, Mali, Mauritania, Niger, Nigeria and South Africa.
 
-The chart shows how unevenly the cases fall. Nigeria alone had 12,150, about 60 percent. Chad had 4,462 and Niger 1,926. Guinea had far fewer cases, 476, but the highest fatality at 25.8 percent. That already hints at our third idea: fatality is not just about case numbers.
+The map is WHO's and shades the eight affected countries in orange. The chart beside it shows how unevenly the cases fall. Nigeria alone had 12,150, about 60 percent. Chad had 4,462 and Niger 1,926. Guinea had far fewer cases, 476, but the highest fatality at 25.8 percent. That already hints at our third idea: fatality is not just about case numbers.
 
 Only 5.7 percent of suspected cases were confirmed by a laboratory, so the true picture is uncertain.
 
@@ -83,6 +83,8 @@ Now we zoom in. We chose Nigeria because it carries the most cases, Guinea becau
 "Follow the dates down the left. On 1 December 2022, Nigeria's public health agency was notified of suspected outbreaks in Kano and Lagos. In January 2023, confirmed cases peaked above 150 a week. WHO's first report came on 27 April 2023, covering 14 May 2022 to 9 April 2023: 1,439 suspected cases across 21 states. Then in July 2023 a much bigger surge began, and WHO published its second report on 13 September. The last line shows the outbreak was still running in 2026, which we will come back to.
 
 On the right is the first wave. Of the 1,439 suspected cases, 557, or 39 percent, were confirmed, and 73 confirmed patients died, a fatality of 13 percent. Kano alone had 1,188 suspected cases, well over 80 percent of the total.
+
+The map on the right is WHO's. Yellow states had confirmed cases, green states only suspected cases, white states reported nothing, and the red dots are confirmed cases. Notice how they cluster in Kano, with only a few in Lagos and Osun.
 
 Why was Nigeria so exposed? Third-dose pentavalent vaccine coverage was only 57 percent in 2021. There was insecurity in the northeast, and Nigeria was also dealing with Lassa fever, cholera, mpox and meningitis at the same time."
 
