@@ -19,21 +19,21 @@ Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't
 
 Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He looked at Atkins, South Beach, the Zone and others, and says each person should find their own carb level, anywhere from about 20 grams a day on the strict end to about 100 on the moderate end. For comparison, the RDA is 130 grams, the amount set to cover the brain's daily need for glucose. You eat chicken, fish, eggs, vegetables, nuts and healthy fats. You limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was to stay under 100 grams a day. I also skipped breakfast every day. That isn't part of the diet, but it cut out one carb-heavy meal.
 
-## Slide 3: Day 1: started strong, then pounded yam happened (1:05–1:35)
+## Slide 3: Day 1: a small swallow to stay under (1:05–1:35)
 
-Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Then dinner: pounded yam with egusi soup. Pounded yam is almost pure carbohydrate, and that one meal pushed me over my limit. About 110 grams for the day, by my estimate.
+Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Dinner was pounded yam with egusi soup. Pounded yam is almost pure carbohydrate, so I ate about half my usual portion. About 95 grams for the day, by my estimate. Under the limit, but only just.
 
-## Slide 4: Day 2: the “healthy” bowl that wasn't low carb (1:35–2:05)
+## Slide 4: Day 2: half scoops of rice, twice (1:35–2:05)
 
-Day two, I thought I'd found the safe choice: a grain bowl with chickpeas, chicken and vegetables. Healthy, yes. Low carb, no. Brown rice is still rice. Dinner was chicken stew with rice and broccoli. About 115 grams.
+Day two, lunch was a grain bowl with chickpeas, chicken and vegetables. Brown rice is still rice, so I kept the scoop small. Dinner was chicken stew with rice and broccoli, and again, a small scoop of rice. About 90 grams. I stayed under, but I finished both meals still wanting more.
 
-## Slide 5: Day 3: my one day under the limit (2:05–2:30)
+## Slide 5: Day 3: my easiest day (2:05–2:30)
 
-Day three was my best. A grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. About 65 grams. The only day I actually stayed on the plan.
+Day three was my easiest. A grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. About 65 grams. With no rice or yam on the plate, there was nothing to ration.
 
-## Slide 6: How close did I get? (2:30–2:50)
+## Slide 6: Did I stay under? (2:30–2:50)
 
-So, how close did I get? One day out of three under the line. The day I made it was built around protein and vegetables. Every other day, a plate of rice or yam took me over. These are my estimates from typical portion sizes.
+So, did I stay under? Yes: three days out of three. But look at how close Days 1 and 2 are to the line. The only way I stayed under was by cutting my rice and yam to small portions, and that's where the hunger came from. These are my estimates from typical portion sizes.
 
 ## Slide 7: How it felt (2:50–3:35)
 
@@ -53,7 +53,7 @@ Here are some myths I had to unlearn. Carbs make you fat: myth; weight gain come
 
 ## Slide 11: Thumbs down. Not for me. (5:45–6:30)
 
-So, can a Yoruba girl quit carbs? Not on this diet. My verdict is thumbs down. One: it left me full, but never satisfied. Two: I couldn't stick with it, and research says sticking with a diet matters more than which diet it is. Three: it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'm keeping: less added sugar, and more vegetables and protein on my plate.
+So, can a Yoruba girl quit carbs? Not on this diet. My verdict is thumbs down. One: it left me full, but never satisfied. Two: I stayed under the limit for three days, but I couldn't keep eating this way for long, and research says sticking with a diet matters more than which diet it is. Three: it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'm keeping: less added sugar, and more vegetables and protein on my plate.
 
 ## Slide 12: References
 
@@ -68,4 +68,5 @@ Thank you. I'm happy to take questions.
 ### If someone asks
 - **"Is palm oil bad because of cholesterol?"** Palm oil itself has no cholesterol; only animal foods do. But it's high in saturated fat, and saturated fat is what raises blood LDL cholesterol.
 - **"How did you count carbs?"** These are estimates from typical portion sizes, not weighed amounts.
+- **"How did you stay under with pounded yam and rice?"** Small portions: about half my usual pounded yam on Day 1, and small scoops of rice on Day 2. That's exactly why I felt full but not satisfied.
 - **"Would you try it again?"** Not the strict version. I'd keep the parts that worked: less added sugar, more vegetables and protein.

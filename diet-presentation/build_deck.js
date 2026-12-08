@@ -109,18 +109,18 @@ async function icon(Comp, color) {
   // 3-5. Days
   pres.addSection({ title: "My three days" });
   const days = [
-    { title: "Day 1: started strong, then pounded yam happened", carbs: 110,
+    { title: "Day 1: a small swallow to stay under", carbs: 95,
       photos: [["day1_chicken_caesar.jpg", "Lunch: chicken Caesar salad"], ["day1_pounded_yam_egusi.jpg", "Dinner: pounded yam with egusi soup"]],
-      story: "Lunch was easy: chicken, lettuce, parmesan, almost no carbs. Then dinner came. Pounded yam is almost pure starch, and one bowl pushed me past my limit.",
-      notes: "Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Then dinner: pounded yam with egusi soup. Pounded yam is almost pure carbohydrate, and that one meal pushed me over my limit. About 110 grams for the day, by my estimate." },
-    { title: "Day 2: the “healthy” bowl that wasn't low carb", carbs: 115,
+      story: "Lunch was easy: chicken, lettuce, parmesan, almost no carbs. Dinner was pounded yam, almost pure starch, so I ate about half my usual portion. I stayed under, just.",
+      notes: "Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Dinner was pounded yam with egusi soup. Pounded yam is almost pure carbohydrate, so I ate about half my usual portion. About 95 grams for the day, by my estimate. Under the limit, but only just." },
+    { title: "Day 2: half scoops of rice, twice", carbs: 90,
       photos: [["day2_grain_bowl.jpg", "Grain bowl with chickpeas, chicken and brown rice"], ["day2_chicken_stew.jpg", "Chicken stew with rice and broccoli"]],
-      story: "I thought a grain bowl was the safe choice. It was healthy, but brown rice is still rice. Then dinner was stew with rice, and I was over again.",
-      notes: "Day two, I thought I'd found the safe choice: a grain bowl with chickpeas, chicken and vegetables. Healthy, yes. Low carb, no. Brown rice is still rice. Dinner was chicken stew with rice and broccoli. About 115 grams." },
-    { title: "Day 3: my one day under the limit", carbs: 65,
+      story: "Brown rice is still rice, so I kept the scoop small in my grain bowl. Then stew with rice for dinner, a small scoop again. Under the limit, and still wanting more.",
+      notes: "Day two, lunch was a grain bowl with chickpeas, chicken and vegetables. Brown rice is still rice, so I kept the scoop small. Dinner was chicken stew with rice and broccoli, and again, a small scoop of rice. About 90 grams. I stayed under, but I finished both meals still wanting more." },
+    { title: "Day 3: my easiest day", carbs: 65,
       photos: [["day3_chicken_salad.jpg", "Grilled chicken salad with a fruit cup"], ["day3_moin_moin.jpg", "Moin moin (steamed bean pudding)"]],
-      story: "Finally. A grilled chicken salad and moin moin, a steamed bean pudding full of protein and fiber. My only day on the plan.",
-      notes: "Day three was my best. A grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. About 65 grams. The only day I actually stayed on the plan." },
+      story: "A grilled chicken salad and moin moin, a steamed bean pudding full of protein and fiber. No rice or yam to ration, so this day felt easy.",
+      notes: "Day three was my easiest. A grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. About 65 grams. With no rice or yam on the plate, there was nothing to ration." },
   ];
   for (const [i, d] of days.entries()) {
     s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
@@ -147,14 +147,14 @@ async function icon(Comp, color) {
 
   // 6. Scoreboard
   s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
-  s.addText("How close did I get?", { placeholder: "title" });
+  s.addText("Did I stay under?", { placeholder: "title" });
   // Plain bar chart (a combined bar + line chart made PowerPoint ask to repair the file).
   // The 100 g limit is drawn as a dashed line over a fixed plot area.
   const CH = { x: 0.6, y: 1.5, w: 7.6, h: 5.2 }, PL = { x: 0.04, y: 0.06, w: 0.92, h: 0.82 }, VMAX = 140;
-  s.addChart(pres.ChartType.bar, [{ name: "My carbs (g, estimate)", labels: ["Day 1", "Day 2", "Day 3"], values: [110, 115, 65] }], {
+  s.addChart(pres.ChartType.bar, [{ name: "My carbs (g, estimate)", labels: ["Day 1", "Day 2", "Day 3"], values: [95, 90, 65] }], {
     ...CH, layout: PL,
-    chartColors: [HEX.accent1, HEX.accent1, HEX.accent2], barGapWidthPct: 70,
-    showValue: true, dataLabelPosition: "outEnd", dataLabelFontSize: 16, dataLabelFontBold: true, dataLabelColor: HEX.dk1, dataLabelFontFace: "+mn-lt",
+    chartColors: [HEX.accent2, HEX.accent2, HEX.accent2], barGapWidthPct: 70,
+    showValue: true, dataLabelPosition: "inEnd", dataLabelFontSize: 18, dataLabelFontBold: true, dataLabelColor: "FFFFFF", dataLabelFontFace: "+mn-lt",
     dataLabelFormatCode: '0" g"',
     catAxisLabelColor: HEX.dk1, catAxisLabelFontSize: 14, catAxisLabelFontFace: "+mn-lt",
     valAxisHidden: true, valAxisMaxVal: VMAX, valAxisMinVal: 0, valGridLine: { style: "none" }, catGridLine: { style: "none" },
@@ -164,11 +164,11 @@ async function icon(Comp, color) {
   const limY = CH.y + CH.h * (PL.y + PL.h * (1 - 100 / VMAX));
   s.addShape(pres.ShapeType.line, { x: CH.x + CH.w * PL.x, y: limY, w: CH.w * PL.w, h: 0, line: { color: HEX.dk1, width: 2, dashType: "dash" }, objectName: "Limit line" });
   tb(s, "100 g limit", { x: CH.x + CH.w * (PL.x + PL.w) - 1.6, y: limY - 0.4, w: 1.6, h: 0.35, align: "right", fontSize: 13, bold: true, color: C.text1, objectName: "Limit label" });
-  tb(s, "1 of 3", { x: 8.8, y: 1.7, w: 4.0, h: 1.2, fontSize: 66, bold: true, fontFace: "Cambria", color: C.accent1, objectName: "Score" });
+  tb(s, "3 of 3", { x: 8.8, y: 1.7, w: 4.0, h: 1.2, fontSize: 66, bold: true, fontFace: "Cambria", color: C.accent2, objectName: "Score" });
   tb(s, "days under the limit", { x: 8.8, y: 2.95, w: 4.0, h: 0.4, fontSize: 18, color: C.text1, objectName: "Score label" });
-  tb(s, "The one day I made it, Day 3, was built around protein and vegetables. Every other day, a plate of rice or yam took me over.", { x: 8.8, y: 3.8, w: 3.95, h: 2.0, fontSize: 17, color: C.accent5, objectName: "Score note" });
+  tb(s, "I stayed under every day, but only by cutting my rice and yam to small portions. That's where the hunger came from.", { x: 8.8, y: 3.8, w: 3.95, h: 2.0, fontSize: 17, color: C.accent5, objectName: "Score note" });
   tb(s, "Carb amounts are my estimates from typical portions.", { x: 8.8, y: 6.3, w: 3.95, h: 0.4, fontSize: 11, italic: true, color: C.accent5, objectName: "Estimate note" });
-  s.addNotes("So, how close did I get? One day out of three under the line. The day I made it was built around protein and vegetables. Every other day, a plate of rice or yam took me over. These are my estimates from typical portion sizes.");
+  s.addNotes("So, did I stay under? Yes: three days out of three. But look at how close Days 1 and 2 are to the line. The only way I stayed under was by cutting my rice and yam to small portions, and that's where the hunger came from. These are my estimates from typical portion sizes.");
 
   // 7. How it felt
   s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
@@ -255,7 +255,7 @@ async function icon(Comp, color) {
   s.addText("Thumbs down. Not for me.", { placeholder: "title" });
   const reasons = [
     "It left me full, but never satisfied.",
-    t("I couldn't stick with it, and sticking with it is what matters most.", "2"),
+    t("I stayed under, but I couldn't keep this up long term.", "2"),
     t("It pushed me toward saturated fat, against my cholesterol goals.", "6"),
     t("At 12 months it does no better than low fat.", "2"),
   ];
@@ -267,7 +267,7 @@ async function icon(Comp, color) {
   tb(s, [{ text: "What I'm keeping: ", options: { bold: true, color: C.accent3 } }, { text: "less added sugar, and more vegetables and protein on my plate.", options: { color: C.background1 } }],
     { x: 0.6, y: 6.15, w: 8.4, h: 0.7, fontSize: 18, objectName: "Keeping" });
   s.addImage({ data: await icon(fa.FaThumbsDown, HEX.accent1), x: 9.7, y: 2.2, w: 2.8, h: 2.8, objectName: "Thumbs down" });
-  s.addNotes("So, can a Yoruba girl quit carbs? Not on this diet. My verdict is thumbs down. One: it left me full, but never satisfied. Two: I couldn't stick with it, and research says sticking with a diet matters more than which diet it is. Three: it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'm keeping: less added sugar, and more vegetables and protein on my plate.");
+  s.addNotes("So, can a Yoruba girl quit carbs? Not on this diet. My verdict is thumbs down. One: it left me full, but never satisfied. Two: I stayed under the limit for three days, but I couldn't keep eating this way for long, and research says sticking with a diet matters more than which diet it is. Three: it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'm keeping: less added sugar, and more vegetables and protein on my plate.");
 
   // 12. References
   pres.addSection({ title: "References" });
