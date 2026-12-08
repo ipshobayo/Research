@@ -49,6 +49,7 @@ const REFS = [
   "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2026). Dietary Guidelines for Americans, 2025\u20132030. https://www.dietaryguidelines.gov",
   "Kreitzman, S. N., Coxon, A. Y., & Szaz, K. F. (1992). Glycogen storage: Illusions of easy weight loss, excessive weight regain, and distortions in estimates of body composition. American Journal of Clinical Nutrition, 56(1 Suppl), 292S\u2013293S. https://doi.org/10.1093/ajcn/56.1.292S",
   "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727. https://doi.org/10.1053/j.gastro.2017.01.052",
+  "Weigle, D. S., et al. (2005). A high-protein diet induces sustained reductions in appetite, ad libitum caloric intake, and body weight despite compensatory changes in diurnal plasma leptin and ghrelin concentrations. American Journal of Clinical Nutrition, 82(1), 41\u201348. https://doi.org/10.1093/ajcn/82.1.41",
 ];
 // t("text", "1,2") -> runs with a superscript citation
 const t = (text, cite, opts = {}) => {
@@ -204,11 +205,11 @@ async function icon(Comp, color) {
   s.addText(bulletRuns([
     "I skipped breakfast every day. That isn't part of the diet, but it cut out a carb-heavy meal",
     "Low-carb wins: chicken Caesar salad, grilled chicken salad, moin moin (protein and fiber), broccoli",
-    "I got hungry. Even when I was full, I wasn't satisfied; I kept wanting my usual carbs",
+    t("I got hungry. Protein made me physically full, as research predicts, but I wasn't satisfied; I kept wanting my usual carbs", "9"),
     "As a Yoruba Nigerian, most of my meals are built on carbs: rice, yam, pounded yam. Only Day 3 came close to the target",
-    "It clashed with my own heart-health habits: cutting carbs meant more meat and soups made with red palm oil, which is high in saturated fat and which I usually limit",
+    t("It clashed with my own heart-health habits: cutting carbs meant more meat and soups made with red palm oil, which is high in saturated fat and which I usually limit", "6"),
   ]), { x: 1.9, y: 1.8, w: 10.5, h: 4.7, fontSize: 18, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 12, isTextBox: true, objectName: "Experience list" });
-  s.addNotes("I'll be honest: I didn't like this plan. I skipped breakfast every day, which isn't part of the diet but did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, and broccoli. But I got hungry, and even when I was full I wasn't satisfied; I kept wanting my usual carbs. As a Yoruba Nigerian, most of my meals are built on carbs, like rice, yam and pounded yam. By my estimates only Day 3 came close to the diet's target. It also clashed with habits I already had. I normally limit soups made with red palm oil, because palm oil is high in saturated fat, which raises LDL cholesterol. Cutting carbs pushed me toward more meat and more of those soups.");
+  s.addNotes("I'll be honest: I didn't like this plan. I skipped breakfast every day, which isn't part of the diet but did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, and broccoli. But I got hungry. Protein made me physically full, which matches research showing high-protein diets reduce appetite, but I wasn't satisfied; I kept wanting my usual carbs. As a Yoruba Nigerian, most of my meals are built on carbs, like rice, yam and pounded yam. By my estimates only Day 3 came close to the diet's target. It also clashed with habits I already had. I normally limit soups made with red palm oil, because palm oil is high in saturated fat, which raises LDL cholesterol. Cutting carbs pushed me toward more meat and more of those soups.");
 
   // 8. Claims
   pres.addSection({ title: "Claims" });

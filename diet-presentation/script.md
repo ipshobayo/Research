@@ -38,7 +38,7 @@ I'll be honest: I didn't like this plan.
 
 I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin and broccoli.
 
-But I got hungry. Even when I was full, I wasn't satisfied. I kept wanting my usual carbs.
+But I got hungry. Protein made me physically full, which matches research showing that high-protein diets reduce appetite. But I wasn't satisfied. I kept wanting my usual carbs.
 
 I'm a Yoruba Nigerian, and most of our meals are built on carbs: rice, yam, pounded yam. Only Day 3 came close to the diet's target.
 
