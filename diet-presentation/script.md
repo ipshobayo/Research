@@ -1,75 +1,90 @@
-# Intermittent Fasting (16:8): Speaker Script (HLTH 640)
+# Living Low Carb: Speaker Script (HLTH 640)
 
-**Target length:** about 6 minutes (about 850 words at a relaxed pace). Times are approximate.
-**Before class:** fill in the **[brackets]**, add your meal photos to slide 4, and copy `Intermittent_Fasting.pptx` to your jump drive.
+**Target length:** about 6 minutes. Times are approximate. The same text is in each slide's speaker notes.
+**Before class:**
+1. Fill in every **[bracket]**: your name and ID, the table on slide 3, the photo captions, and how you felt.
+2. Add your meal photos to slides 4 to 6. Click the picture icon in each frame.
+3. Delete the grey hint line at the bottom of slide 3.
+4. Copy `Living_Low_Carb.pptx` to your jump drive.
 
 ---
 
-## Slide 1: Title (0:00 to 0:20)
+## Slide 1: Title (0:00 to 0:15)
 
-Hi, I'm [name]. For my diet project I tried **intermittent fasting** for three days, using the 16:8 method. I'll explain how it works, how my three days went, what the diet claims, and whether the evidence backs those claims up. Then I'll give my verdict.
+Hi, I'm [name]. For my diet project I tried **Living Low Carb** for three days. I'll explain what the diet is, how my three days went, what the diet claims, whether the evidence backs those claims up, and my verdict.
 
-## Slide 2: What is intermittent fasting? (0:20 to 1:05)
+## Slide 2: What is Living Low Carb? (0:15 to 1:00) *(Diet description: 10 points)*
 
-Intermittent fasting, or IF, is different from most diets. It controls **when** you eat, not **what** you eat. No foods are banned, and you don't count anything.
+Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. Instead of one fixed menu, he reviews the popular low-carb diets, like Atkins, South Beach and the Zone, and says each person should find their own carb level.
 
-There are a few versions. With 16:8, which is the one I did, you fast for 16 hours and eat within an 8-hour window. My window was [12 pm to 8 pm]. With 5:2, you eat normally five days a week and eat about 500 to 600 calories on the other two. With alternate-day fasting, you fast or nearly fast every other day.
+You eat meat, fish, eggs, non-starchy vegetables, nuts, olive oil, avocado and berries. You limit sugar, white flour, rice, potatoes, soda and processed snacks.
 
-During the fast you can only have water, black coffee or plain tea. As the chart shows, that means two-thirds of my day was fasting.
+The chart shows how big a change that is. A typical American eats around 250 grams of carbs a day, and the RDA is 130 grams. This diet ranges from about 100 grams down to 20.
 
-## Slide 3: My 3 days (1:05 to 2:05) *(10 points: give detail)*
+## Slide 3: My three days (1:00 to 1:20)
 
-[Describe the fasting hours. When was it hardest: mornings, late at night? Were you hungry, tired, irritable, or did you have headaches? Did you drink coffee or water to get through? Did it get easier by day 3? Did you weigh yourself?]
+Here's an overview of my three days. I skipped breakfast every day, so I only ate lunch, dinner and snacks. *(Point to one or two things in the table.)* The next three slides show what I actually ate.
 
-Inside my window, I ate the foods I normally eat. Some meals were balanced. I had oats with almond milk and moin moin, which is a bean pudding with protein and fiber. I also had a grilled chicken salad, a chicken Caesar salad, a grain bowl with chickpeas, broccoli and brown rice, and chicken stew with rice and broccoli.
+## Slides 4 to 6: What I ate, Days 1 to 3 (1:20 to 2:20) *(Experience: 10 points)*
 
-Other meals were heavier: jollof rice with chicken and plantain, fried rice, rice with beef, and pounded yam with egusi soup. I also had an açaí bowl and some homemade cake.
+About 20 seconds per day. For each day, describe:
+- each meal in the photos;
+- roughly how many carbs that was;
+- how you felt that day.
 
-My biggest lesson: IF let me keep my cultural foods, which made it easy to follow. But because it doesn't tell you **what** to eat, food quality was completely up to me.
+Example for one day: "Day 2, I skipped breakfast again. Lunch was a grilled chicken salad with greens and pumpkin seeds, which fit the diet well. Dinner was jollof rice with chicken and plantain, which definitely didn't. By the evening I felt [ ]."
 
-## Slide 4: My plates (2:05 to 2:25)
+## Slide 7: My experience (2:20 to 3:00)
 
-Here's what my plates actually looked like. *(Point to one balanced meal and one heavy meal.)* Both fit inside the window, and IF treats them the same. That's both its strength and its weakness.
+I'll be honest: this was hard for me.
 
-## Slide 5: Claims vs. evidence (2:25 to 3:35) *(5 points: judge each claim's accuracy)*
+I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were chicken salads, moin moin, and chicken stew with broccoli.
+
+But the foods I eat every day are carbs. Jollof rice, fried rice, pounded yam and plantain kept creeping in, plus an açaí bowl and some cake.
+
+[Add how you felt: hunger, cravings, energy, mood, whether it got easier, and any change on the scale.]
+
+My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.
+
+## Slide 8: Claims made by the diet (3:00 to 4:00) *(Claims: 5 points)*
 
 The diet makes five main claims.
 
-1. **You'll lose weight without counting calories.** Partly true. A shorter window usually means you eat less. But a 12-month study in the *New England Journal of Medicine* (Liu, 2022) found that when calories were equal, IF lost no more weight than regular dieting.
-2. **It flips a "metabolic switch" to burn fat.** Partly true. After about 12 hours without food, the body does use more fat for fuel. But total fat loss still depends on the calorie deficit.
-3. **It boosts your metabolism.** Misleading. Short fasts don't meaningfully raise metabolic rate.
-4. **It improves insulin sensitivity and blood pressure.** Mostly true. One study (Sutton, 2018) found improvements even without weight loss, but only when the eating window ended early in the afternoon.
-5. **It triggers autophagy and helps you live longer.** Unproven. The strong data comes from animals, not people.
+1. **Cutting carbs lowers insulin and unlocks fat burning.** Insulin does fall. But in a controlled study by Kevin Hall, low carb did not burn more body fat when calories were equal. Partly supported.
+2. **You lose weight without counting calories.** Protein and fat are filling, so people eat less. But calories still count. Partly supported.
+3. **Fast results in the first week.** Misleading. That's mostly water, because each gram of glycogen holds about 3 grams of water.
+4. **Better blood sugar, triglycerides and HDL.** Supported, especially for type 2 diabetes. LDL can rise for some people, though.
+5. **One size doesn't fit all.** Reasonable, but overstated. The DIETFITS study found low carb and low fat gave about the same weight loss after 12 months.
 
-## Slide 6: Positives and negatives (3:35 to 4:45) *(15 points: tie each point to class material)*
+## Slide 9: Positives and negatives (4:00 to 5:00) *(Positives and negatives using class material: 15 points)*
 
-**Positives:** It's simple. Nothing is banned, and there's nothing to count or buy. It fits cultural foods, so it's easier to keep up, and adherence is one of the biggest factors in long-term success. It cuts late-night snacking, which lowers total calories. It may improve insulin sensitivity and blood pressure. And the weight loss is similar to standard calorie restriction.
+**Positives:** The diet cuts added sugar and highly processed food, which the 2025–2030 Dietary Guidelines tell us to limit. It's built on whole foods. More protein means more fullness. It helps blood sugar and triglycerides. And it's flexible, with nothing special to buy.
 
-**Negatives:** It gives no guidance on food quality. You can still miss the Dietary Guidelines' goals for fruit, vegetables and fiber, or go over 10% of calories from added sugar. Hunger, irritability and headaches are common, and people often overeat when the window opens. Eating fewer meals can make it harder to meet protein and calcium needs. And it isn't safe for everyone: not during pregnancy, not with a history of eating disorders, not for teens, and not for people taking diabetes medications that can cause low blood sugar.
+**Negatives:** Strict levels fall below the AMDR of 45 to 65% of calories from carbohydrate, and below the 130-gram RDA. It's hard to meet fiber goals without grains, beans and fruit: 25 grams a day for women and 38 for men. It's easy to overdo saturated fat. Many people get "low-carb flu" at first. And for me, it was hard to fit with cultural staples like rice, yam and plantain.
 
-## Slide 7: Myths and truths (4:45 to 5:35) *(15 points: show you know the facts)*
+## Slide 10: Myths and facts (5:00 to 5:40) *(Dieting truths and myths: 15 points)*
 
-Here are some myths I heard while I researched this diet.
+- **"Carbs make you fat."** Myth. Weight gain comes from eating more calories than you burn, not from one nutrient.
+- **"I lost 5 pounds of fat in 3 days."** Myth. That's mostly glycogen and water.
+- **"On low carb, fat is unlimited."** Myth. Fat has 9 calories per gram.
+- **"Skipping breakfast boosts fat burning."** Myth. Total calories over the day matter more than meal timing.
+- **The best diet is the one you can stick to.** Fact.
 
-- **"Fasting puts you in starvation mode."** Myth. A 16-hour fast doesn't slow your metabolism. That takes days of severe restriction.
-- **"In your window, you can eat anything."** Myth. Calories and nutrients still count. Cake in the window is still cake.
-- **"IF burns more fat than dieting."** Myth. With equal calories, fat loss is about the same.
-- **Weight loss needs a calorie deficit.** True. IF is just one way to create one, by shrinking the time you have to eat.
-- **The best diet is the one you can stick to.** True. Long-term studies show adherence matters more than the method.
+## Slide 11: Verdict (5:40 to 6:15)
 
-## Slide 8: Verdict (5:35 to 6:15)
+My verdict is **thumbs down**.
 
-My verdict is a **thumbs up, with conditions**.
+First, it's hard to stick with. My cultural staples are carbs, and adherence is the biggest predictor of success. Second, the strict versions cut fiber-rich foods like beans, oats and fruit, which our class material encourages. Third, at 12 months it does no better than low fat, because weight loss comes down to calories.
 
-It was easy to follow, and I didn't have to give up my cultural foods. It works by cutting calories, and it does that about as well as regular dieting. But it's only healthy if you fill your window with good food, because IF alone won't fix what you eat. And it's not for everyone, so talk to a doctor first if you're pregnant, have diabetes, or have a history of disordered eating. Thank you. I'm happy to take questions.
+What I'll keep from it: less added sugar, and more vegetables and protein. Thank you. I'm happy to take questions.
 
-## Slide 9: References
+## Slide 12: References
 
-Leave this slide up during questions.
+Leave this slide up during questions. The small numbers on the slides match this list.
 
 ---
 
 ### Delivery tips (10 points for timing)
-- Practice once with a timer. If you run over 7 minutes, shorten slide 5 to three claims. If you run under 5 minutes, add more detail to your experience on slide 3.
+- Practice once with a timer. If you run over 7 minutes, shorten slide 8 to three claims. If you run under 5 minutes, say more on the day slides.
 - Don't read the slides. Glance at them and talk to the class.
-- If your fasting hours were miserable and you'd give IF a thumbs down, change slide 8 and this section to match. The verdict has to be yours.
+- The verdict has to be yours. If you'd rather give it a thumbs up, change slide 11 and this section to match.

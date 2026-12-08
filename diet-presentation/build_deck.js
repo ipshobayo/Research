@@ -6,18 +6,36 @@ const fa = require("react-icons/fa");
 const { applyTheme } = require("/root/.claude/skills/synced/2e12ce6f-91f7-4a9d-b0a8-3f2aed8499c7_3b13abfd-4169-4c7b-bd99-bb694e978893/pptx/scripts/apply_theme.js");
 
 const OUT = process.argv[2];
-
 const THEME = {
-  name: "Intermittent Fasting",
+  name: "Living Low Carb",
   headFontFace: "Cambria",
   bodyFontFace: "Calibri",
   colors: {
-    dk1: "1F2033", lt1: "FFFFFF", dk2: "2B2D5C", lt2: "EEF0F8",
-    accent1: "3E4A9E", accent2: "F2A541", accent3: "9AA5E0", accent4: "F2C14E",
-    accent5: "5F6275", accent6: "B23A3A", hlink: "3E4A9E", folHlink: "5F6275",
+    dk1: "1E2B22", lt1: "FFFFFF", dk2: "1F4D36", lt2: "EEF4EE",
+    accent1: "2E7D4F", accent2: "E07A5F", accent3: "8DB580", accent4: "F2C14E",
+    accent5: "5B6B61", accent6: "B23A3A", hlink: "2E7D4F", folHlink: "5B6B61",
   },
 };
 const HEX = THEME.colors;
+const NEG_FILL = "FBEDE8";
+
+// Numbered references, cited as superscripts
+const REFS = [
+  "Bowden, J. (2013). Living Low Carb: Controlled-Carbohydrate Eating for Long-Term Weight Loss (rev. ed.). Sterling.",
+  "Gardner, C. D., et al. (2018). Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults (DIETFITS). JAMA, 319(7), 667\u2013679.",
+  "Hall, K. D., et al. (2015). Calorie for calorie, dietary fat restriction results in more body fat loss than carbohydrate restriction in people with obesity. Cell Metabolism, 22(3), 427\u2013436.",
+  "Evert, A. B., et al. (2019). Nutrition therapy for adults with diabetes or prediabetes: A consensus report. Diabetes Care, 42(5), 731\u2013754.",
+  "Institute of Medicine. (2005). Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press.",
+  "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2026). Dietary Guidelines for Americans, 2025\u20132030.",
+  "Kreitzman, S. N., Coxon, A. Y., & Szaz, K. F. (1992). Glycogen storage: Illusions of easy weight loss, excessive weight regain, and distortions in estimates of body composition. American Journal of Clinical Nutrition, 56(1 Suppl), 292S\u2013293S.",
+  "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727.",
+];
+// t("text", "1,2") -> runs with a superscript citation
+const t = (text, cite, opts = {}) => {
+  const runs = [{ text, options: { ...opts } }];
+  if (cite) runs.push({ text: cite, options: { ...opts, superscript: true } });
+  return runs;
+};
 
 async function icon(Comp, color) {
   const svg = RDS.renderToStaticMarkup(React.createElement(Comp, { color: "#" + color, size: 256 }));
@@ -27,56 +45,30 @@ async function icon(Comp, color) {
 
 (async () => {
   const pres = new pptxgen();
-  pres.layout = "LAYOUT_WIDE"; // 13.333 x 7.5
+  pres.layout = "LAYOUT_WIDE";
   pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
-  pres.title = "Intermittent Fasting: Diet Presentation";
+  pres.title = "Living Low Carb: Diet Presentation";
   const C = pres.SchemeColor;
 
+  const titlePh = { placeholder: { options: { name: "title", type: "title", x: 0.6, y: 0.4, w: 12.1, h: 0.9, fontSize: 36, bold: true, color: C.text2, valign: "middle", margin: 0 }, text: "" } };
+  const slideNum = { x: 12.3, y: 6.95, w: 0.6, h: 0.35, fontSize: 11, color: C.accent5, align: "right" };
   pres.defineSlideMaster({
-    title: "Title Dark",
-    background: { color: C.text2 },
+    title: "Title Dark", background: { color: C.text2 },
     objects: [
-      { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 2.2, w: 8.2, h: 1.6, fontSize: 44, bold: true, color: C.background1, valign: "bottom", align: "left", margin: 0 }, text: "" } },
+      { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 2.0, w: 8.2, h: 1.8, fontSize: 44, bold: true, color: C.background1, valign: "bottom", align: "left", margin: 0 }, text: "" } },
       { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 4.0, w: 8.2, h: 2.4, fontSize: 20, align: "left", color: C.background2, valign: "top", margin: 0 }, text: "" } },
     ],
   });
-  pres.defineSlideMaster({
-    title: "Content",
-    background: { color: C.background1 },
-    slideNumber: { x: 12.3, y: 6.95, w: 0.6, h: 0.35, fontSize: 11, color: C.accent5, align: "right" },
-    objects: [
-      { placeholder: { options: { name: "title", type: "title", x: 0.6, y: 0.4, w: 12.1, h: 0.9, fontSize: 36, bold: true, color: C.text2, valign: "middle", margin: 0 }, text: "" } },
-    ],
-  });
+  pres.defineSlideMaster({ title: "Content", background: { color: C.background1 }, slideNumber: slideNum, objects: [titlePh] });
+  const dayPics = [0, 1, 2].map((i) => ({ placeholder: { options: { name: "photo" + (i + 1), type: "pic", x: 0.6 + i * 4.15, y: 1.5, w: 3.85, h: 3.2, color: C.accent5 }, text: "Meal photo" } }));
+  pres.defineSlideMaster({ title: "Day Photos", background: { color: C.background1 }, slideNumber: slideNum, objects: [titlePh, ...dayPics] });
 
-  pres.defineSlideMaster({
-    title: "Photos",
-    background: { color: C.background1 },
-    slideNumber: { x: 12.3, y: 6.95, w: 0.6, h: 0.35, fontSize: 11, color: C.accent5, align: "right" },
-    objects: [
-      { placeholder: { options: { name: "title", type: "title", x: 0.6, y: 0.4, w: 12.1, h: 0.9, fontSize: 36, bold: true, color: C.text2, valign: "middle", margin: 0 }, text: "" } },
-      { placeholder: { options: { name: "photo1", type: "pic", x: 0.60, y: 1.50, w: 3.85, h: 2.5, color: C.accent5 }, text: "Meal photo" } },
-      { placeholder: { options: { name: "photo2", type: "pic", x: 4.75, y: 1.50, w: 3.85, h: 2.5, color: C.accent5 }, text: "Meal photo" } },
-      { placeholder: { options: { name: "photo3", type: "pic", x: 8.90, y: 1.50, w: 3.85, h: 2.5, color: C.accent5 }, text: "Meal photo" } },
-      { placeholder: { options: { name: "photo4", type: "pic", x: 0.60, y: 4.20, w: 3.85, h: 2.5, color: C.accent5 }, text: "Meal photo" } },
-      { placeholder: { options: { name: "photo5", type: "pic", x: 4.75, y: 4.20, w: 3.85, h: 2.5, color: C.accent5 }, text: "Meal photo" } },
-      { placeholder: { options: { name: "photo6", type: "pic", x: 8.90, y: 4.20, w: 3.85, h: 2.5, color: C.accent5 }, text: "Meal photo" } },
-    ],
-  });
   const ic = {
-    leaf: await icon(fa.FaLeaf, HEX.lt1),
-    cal: await icon(fa.FaCalendarDay, HEX.lt1),
-    bull: await icon(fa.FaBullhorn, HEX.lt1),
-    plus: await icon(fa.FaPlus, HEX.lt1),
-    minus: await icon(fa.FaMinus, HEX.lt1),
-    check: await icon(fa.FaCheck, HEX.lt1),
-    times: await icon(fa.FaTimes, HEX.lt1),
-    up: await icon(fa.FaThumbsUp, HEX.dk2),
-    down: await icon(fa.FaThumbsDown, HEX.lt1),
-    clock: await icon(fa.FaClock, HEX.lt1),
-    plate: await icon(fa.FaUtensils, HEX.lt1),
-    moon: await icon(fa.FaMoon, HEX.lt1),
-    book: await icon(fa.FaBook, HEX.lt1),
+    leaf: await icon(fa.FaLeaf, HEX.lt1), down: await icon(fa.FaThumbsDown, HEX.lt1), cal: await icon(fa.FaCalendarDay, HEX.lt1),
+    plus: await icon(fa.FaPlus, HEX.lt1), minus: await icon(fa.FaMinus, HEX.lt1),
+    check: await icon(fa.FaCheck, HEX.lt1), times: await icon(fa.FaTimes, HEX.lt1),
+    up: await icon(fa.FaThumbsUp, HEX.dk2), book: await icon(fa.FaBook, HEX.lt1),
+    heart: await icon(fa.FaHeartbeat, HEX.lt1),
   };
   const circleIcon = (s, data, x, y, d, fill, name) => {
     s.addShape(pres.ShapeType.ellipse, { x, y, w: d, h: d, fill: { color: fill }, line: { color: fill }, objectName: name + " circle" });
@@ -85,175 +77,197 @@ async function icon(Comp, color) {
   };
   const card = (s, x, y, w, h, fill, name) =>
     s.addShape(pres.ShapeType.roundRect, { x, y, w, h, rectRadius: 0.12, fill: { color: fill }, line: { color: fill }, objectName: name });
+  const bulletRuns = (items, opts = {}) => {
+    const out = [];
+    items.forEach((it, i) => {
+      const runs = Array.isArray(it) ? it : [{ text: it, options: {} }];
+      runs.forEach((r, j) => {
+        const o = { ...opts, ...r.options };
+        if (j === 0) o.bullet = true;
+        if (j === runs.length - 1 && i < items.length - 1) o.breakLine = true;
+        out.push({ text: r.text, options: o });
+      });
+    });
+    return out;
+  };
+  const hdr = (x) => ({ text: x, options: { bold: true, color: C.background1, fill: { color: C.text2 } } });
+  const cell = (text, cite, o = {}) => ({ text: t(text, cite, o) });
 
   // 1. Title
   pres.addSection({ title: "Intro" });
   let s = pres.addSlide({ masterName: "Title Dark", sectionTitle: "Intro" });
-  s.addText("Intermittent Fasting (16:8)", { placeholder: "title" });
-  s.addText("Eat during an 8-hour window, fast for 16 hours\nMy 3-day trial, the claims, the evidence, and my verdict", { placeholder: "body" });
-  s.addShape(pres.ShapeType.ellipse, { x: 9.6, y: 1.9, w: 3.0, h: 3.0, fill: { color: C.accent2 }, line: { color: C.accent2 }, objectName: "Hero circle" });
-  s.addImage({ data: await icon(fa.FaClock, HEX.dk2), x: 10.35, y: 2.65, w: 1.5, h: 1.5, objectName: "Hero icon" });
-  s.addText("HLTH 640 \u00b7 Diet Presentation \u00b7 [Your name]", { x: 0.8, y: 6.5, w: 8, h: 0.4, fontSize: 14, color: C.accent3, margin: 0, isTextBox: true, objectName: "Byline" });
-  s.addNotes("See script.md for full speaker notes.");
+  s.addText("Living Low Carb", { placeholder: "title" });
+  s.addText("[Your name]\n[Student ID]\nHLTH 640", { placeholder: "body" });
+  s.addShape(pres.ShapeType.ellipse, { x: 9.6, y: 1.9, w: 3.0, h: 3.0, fill: { color: C.accent3 }, line: { color: C.accent3 }, objectName: "Hero circle" });
+  s.addImage({ data: await icon(fa.FaLeaf, HEX.dk2), x: 10.35, y: 2.65, w: 1.5, h: 1.5, objectName: "Hero icon" });
+  s.addNotes("Hi, I'm [name]. For my diet project I tried Living Low Carb for three days. I'll explain what the diet is, how my three days went, what the diet claims, whether the evidence backs those claims up, and my verdict.");
 
-  // 2. What is the diet
+  // 2. What is it
   pres.addSection({ title: "The diet" });
   s = pres.addSlide({ masterName: "Content", sectionTitle: "The diet" });
-  s.addText("What is intermittent fasting?", { placeholder: "title" });
-  circleIcon(s, ic.clock, 0.6, 1.6, 0.7, C.accent1, "Description");
-  s.addText([
-    { text: "It sets when you eat, not what you eat.", options: { bold: true, breakLine: true } },
-    { text: "No foods are banned and nothing has to be counted.", options: { breakLine: true } },
-    { text: " ", options: { breakLine: true, fontSize: 8 } },
-    { text: "16:8 (what I did): ", options: { bold: true, color: C.accent1 } },
-    { text: "fast for 16 hours, eat within 8 [e.g., 12 pm to 8 pm]", options: { breakLine: true } },
-    { text: "5:2: ", options: { bold: true, color: C.text2 } },
-    { text: "eat normally 5 days, about 500 to 600 kcal on 2 days", options: { breakLine: true } },
-    { text: "Alternate-day: ", options: { bold: true, color: C.text2 } },
-    { text: "fast or nearly fast every other day", options: { breakLine: true } },
-    { text: "During the fast: ", options: { bold: true, color: C.accent6 } },
-    { text: "water, black coffee and plain tea only" },
-  ], { x: 1.5, y: 1.55, w: 5.6, h: 4.8, fontSize: 18, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 8, isTextBox: true, objectName: "Description text" });
-  s.addChart(pres.ChartType.doughnut, [{ name: "Hours", labels: ["Fasting: 16 hours", "Eating window: 8 hours"], values: [16, 8] }], {
-    x: 7.4, y: 1.5, w: 5.4, h: 5.0, holeSize: 55,
-    showTitle: true, title: "A 16:8 day (hours)", titleFontSize: 14, titleColor: HEX.dk2, titleFontFace: "+mn-lt",
-    chartColors: [HEX.dk2, HEX.accent2],
-    showValue: false, showPercent: false, showLabel: false, dataLabelColor: HEX.lt1, dataLabelFontSize: 16, dataLabelFontBold: true, dataLabelFontFace: "+mn-lt",
-    showLegend: true, legendPos: "b", legendFontSize: 16, legendColor: HEX.dk1, legendFontFace: "+mn-lt",
-    objectName: "Fasting clock chart",
+  s.addText("What is Living Low Carb?", { placeholder: "title" });
+  circleIcon(s, ic.leaf, 0.6, 1.6, 0.7, C.accent1, "Description");
+  s.addText(bulletRuns([
+    t("Book by Jonny Bowden, PhD, a certified nutrition specialist", "1"),
+    t("Reviews the major low-carb diets (Atkins, South Beach, Zone) and says each person should find their own carb level", "1"),
+    [{ text: "Eat: ", options: { bold: true, color: C.accent1 } }, ...t("meat, fish, eggs, non-starchy vegetables, nuts, olive oil, avocado, berries", "1")],
+    [{ text: "Limit: ", options: { bold: true, color: C.accent6 } }, ...t("sugar, white flour, rice, potatoes, soda, juice, processed snacks", "1")],
+    [{ text: "Carbs: ", options: { bold: true } }, ...t("about 20 g/day (strict) up to about 100 g (moderate)", "1")],
+  ]), { x: 1.5, y: 1.55, w: 5.7, h: 5.0, fontSize: 17, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 10, isTextBox: true, objectName: "Description text" });
+  s.addChart(pres.ChartType.bar, [{ name: "Carbs (g/day)", labels: ["Typical U.S. adult", "RDA minimum", "Living Low Carb (moderate)", "Living Low Carb (strict)"], values: [250, 130, 100, 20] }], {
+    x: 7.4, y: 1.5, w: 5.4, h: 4.9, barDir: "bar",
+    showTitle: true, title: "Daily carbohydrate (grams, approx.)", titleFontSize: 14, titleColor: HEX.dk2, titleFontFace: "+mn-lt",
+    chartColors: [HEX.accent5, HEX.accent4, HEX.accent3, HEX.accent1],
+    showValue: true, dataLabelPosition: "outEnd", dataLabelFontSize: 12, dataLabelColor: HEX.dk1, dataLabelFontFace: "+mn-lt",
+    catAxisLabelColor: HEX.dk1, catAxisLabelFontSize: 12, catAxisLabelFontFace: "+mn-lt", catAxisOrientation: "maxMin",
+    valAxisHidden: true, valGridLine: { style: "none" }, catGridLine: { style: "none" }, showLegend: false, valAxisMaxVal: 300,
+    objectName: "Carb comparison chart",
   });
+  s.addText("RDA and AMDR from the Institute of Medicine (2005); typical intake is an approximate U.S. average.", { x: 7.4, y: 6.45, w: 5.4, h: 0.35, fontSize: 10, color: C.accent5, margin: 0, isTextBox: true, objectName: "Chart source" });
+  s.addNotes("Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. Instead of one fixed menu, he reviews the popular low-carb diets, like Atkins, South Beach and the Zone, and says each person should find their own carb level. You eat meat, fish, eggs, non-starchy vegetables, nuts, olive oil, avocado and berries. You limit sugar, white flour, rice, potatoes, soda and processed snacks. The chart shows how big a change that is: a typical American eats around 250 grams of carbs a day, the RDA is 130 grams, and this diet ranges from about 100 grams down to 20.");
 
-  // 3. Experience
+  // 3. Meal plan table
   pres.addSection({ title: "My experience" });
   s = pres.addSlide({ masterName: "Content", sectionTitle: "My experience" });
-  s.addText("My 3 days: what I ate in my window", { placeholder: "title" });
-  const expCol = (x, fill, iconData, head, headCol, items, name) => {
-    card(s, x, 1.5, 5.95, 3.95, fill, name + " card");
-    circleIcon(s, iconData, x + 0.3, 1.7, 0.6, headCol, name);
-    s.addText(head, { x: x + 1.05, y: 1.7, w: 4.7, h: 0.6, fontSize: 20, bold: true, color: headCol, valign: "middle", margin: 0, isTextBox: true, objectName: name + " heading" });
-    s.addText(items.map((t, i) => ({ text: t, options: { bullet: true, breakLine: i < items.length - 1 } })),
-      { x: x + 0.3, y: 2.5, w: 5.35, h: 2.8, fontSize: 18, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 10, isTextBox: true, objectName: name + " list" });
-  };
-  expCol(0.6, C.background2, ic.check, "Balanced meals", C.accent1, [
-    "Oats with almond milk; moin moin (bean pudding)",
-    "Grilled chicken salad; chicken Caesar salad",
-    "Grain bowl: chickpeas, broccoli, brown rice",
-    "Chicken stew, rice and a big side of broccoli",
-  ], "Balanced");
-  expCol(6.8, "FBEDE8", ic.plate, "Heavy meals and treats", C.accent6, [
-    "Jollof rice with chicken and plantain",
-    "Fried rice; rice with beef",
-    "Pounded yam with egusi soup",
-    "An a\u00e7a\u00ed bowl and homemade cake",
-  ], "Heavy");
-  card(s, 0.6, 5.65, 12.15, 1.05, C.text2, "Takeaway card");
-  s.addText([{ text: "Bottom line: ", options: { bold: true, color: C.accent4 } }, { text: "I could keep my usual foods, but IF doesn't say what to eat, so food quality was up to me. [How the fasting hours felt]", options: { color: C.background1 } }],
-    { x: 0.9, y: 5.65, w: 11.6, h: 1.05, fontSize: 16, valign: "middle", margin: 0, isTextBox: true, objectName: "Takeaway text" });
-  s.addNotes("See script.md for full speaker notes.");
+  s.addText("My three days", { placeholder: "title" });
+  const rowLbl = (x) => ({ text: x, options: { bold: true, fill: { color: C.background2 } } });
+  const skip = { text: "Skipped (no breakfast)", options: { italic: true, color: C.accent5 } };
+  s.addTable([
+    [hdr(""), hdr("Day 1"), hdr("Day 2"), hdr("Day 3")],
+    [rowLbl("Morning"), skip, { ...skip }, { ...skip }],
+    [rowLbl("Lunch"), "[ ]", "[ ]", "[ ]"],
+    [rowLbl("Dinner"), "[ ]", "[ ]", "[ ]"],
+    [rowLbl("Snacks / drinks"), "[ ]", "[ ]", "[ ]"],
+    [rowLbl("Approx. carbs"), "[__ g]", "[__ g]", "[__ g]"],
+  ], {
+    x: 0.6, y: 1.5, w: 12.15, colW: [2.25, 3.3, 3.3, 3.3], rowH: [0.55, 0.7, 1.0, 1.0, 0.85, 0.7],
+    fontSize: 14, color: C.text1, valign: "middle", margin: 0.1,
+    border: { type: "solid", pt: 0.75, color: HEX.lt2 }, fill: { color: C.background1 }, objectName: "Meal plan table",
+  });
+  s.addText("Meals I photographed: oats with almond milk, moin moin, grilled chicken salad, chicken Caesar salad, grain bowl, chicken stew with rice and broccoli, jollof rice with chicken and plantain, fried rice, rice with beef, pounded yam with egusi soup, a\u00e7a\u00ed bowl, homemade cake",
+    { x: 0.6, y: 6.5, w: 11.5, h: 0.5, fontSize: 11, italic: true, color: C.accent5, margin: 0, isTextBox: true, objectName: "Meal list hint" });
+  s.addNotes("Here's an overview of my three days. I skipped breakfast every day, so I ate lunch, dinner and snacks. [Walk through the table briefly; the next three slides show the photos.] (Delete the grey hint line at the bottom once the table is filled in.)");
 
-  // 3b. Photos
-  s = pres.addSlide({ masterName: "Photos", sectionTitle: "My experience" });
-  s.addText("My plates", { placeholder: "title" });
-  for (let i = 0; i < 6; i++) {
-    const fx = 0.6 + (i % 3) * 4.15, fy = 1.5 + Math.floor(i / 3) * 2.7;
-    card(s, fx, fy, 3.85, 2.5, C.background2, "Photo frame " + (i + 1));
-    s.addText("Click the picture icon to add a meal photo, then delete this frame", { x: fx + 0.3, y: fy + 0.3, w: 3.25, h: 1.9, fontSize: 12, color: C.accent5, align: "center", valign: "middle", margin: 0, isTextBox: true, objectName: "Photo hint " + (i + 1) });
+  // 4-6. Day photo slides
+  for (const d of [1, 2, 3]) {
+    s = pres.addSlide({ masterName: "Day Photos", sectionTitle: "My experience" });
+    s.addText("What I ate: Day " + d, { placeholder: "title" });
+    for (let i = 0; i < 3; i++) {
+      const fx = 0.6 + i * 4.15;
+      card(s, fx, 1.5, 3.85, 3.2, C.background2, `Day ${d} frame ${i + 1}`);
+      s.addText("Click the picture icon to add a photo, then delete this frame", { x: fx + 0.3, y: 1.8, w: 3.25, h: 2.6, fontSize: 12, color: C.accent5, align: "center", valign: "middle", margin: 0, isTextBox: true, objectName: `Day ${d} hint ${i + 1}` });
+      s.addText(`[Meal ${i + 1}: what it was]`, { x: fx, y: 4.85, w: 3.85, h: 0.7, fontSize: 14, color: C.text1, valign: "top", margin: 0, isTextBox: true, objectName: `Day ${d} caption ${i + 1}` });
+    }
+    card(s, 0.6, 5.75, 12.15, 0.85, C.background2, `Day ${d} window card`);
+    circleIcon(s, ic.cal, 0.8, 5.87, 0.6, C.accent1, `Day ${d}`);
+    s.addText([{ text: "Carbs that day: ", options: { bold: true, color: C.accent1 } }, { text: "[about __ g]    ", options: {} }, { text: "How I felt: ", options: { bold: true, color: C.accent1 } }, { text: "[hunger, energy, mood]", options: {} }],
+      { x: 1.6, y: 5.75, w: 10.9, h: 0.85, fontSize: 16, color: C.text1, valign: "middle", margin: 0, isTextBox: true, objectName: `Day ${d} window text` });
+    s.addText("Photos: author's own meals, [dates].", { x: 0.6, y: 6.85, w: 8, h: 0.35, fontSize: 10, italic: true, color: C.accent5, margin: 0, isTextBox: true, objectName: `Day ${d} photo credit` });
+    s.addNotes(`Day ${d}. I skipped breakfast again. [Describe each meal in the photos, roughly how many carbs, and how you felt that day.]`);
   }
 
-  // 4. Claims
+  // 7. My experience
+  s = pres.addSlide({ masterName: "Content", sectionTitle: "My experience" });
+  s.addText("My experience", { placeholder: "title" });
+  card(s, 0.6, 1.5, 12.15, 5.2, C.background2, "Experience card");
+  circleIcon(s, ic.heart, 0.9, 1.8, 0.7, C.accent1, "Experience");
+  s.addText(bulletRuns([
+    "I skipped breakfast every day. That isn't part of the diet, but it cut out a carb-heavy meal",
+    "Low-carb wins: chicken salads, moin moin (protein and fiber), chicken stew with broccoli",
+    "Hard part: my everyday foods are carbs. Jollof rice, fried rice, pounded yam and plantain kept creeping in, plus an a\u00e7a\u00ed bowl and cake",
+    "[Hunger: was skipping breakfast hard? Cravings?]",
+    "[Energy, focus and mood; any headaches or tiredness?]",
+    "[Did it get easier by day 3? Any change on the scale?]",
+  ]), { x: 1.9, y: 1.8, w: 10.5, h: 4.7, fontSize: 18, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 12, isTextBox: true, objectName: "Experience list" });
+  s.addNotes("I'll be honest: this was hard for me. I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were chicken salads, moin moin, and chicken stew with broccoli. But the foods I eat every day are carbs, so jollof rice, fried rice, pounded yam and plantain kept creeping in, plus an acai bowl and some cake. [Add how you felt: hunger, cravings, energy, mood, whether it got easier, any change on the scale.] My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.");
+
+  // 8. Claims
   pres.addSection({ title: "Claims" });
   s = pres.addSlide({ masterName: "Content", sectionTitle: "Claims" });
-  s.addText("What IF claims, and what the evidence says", { placeholder: "title" });
-  const hdr = (t) => ({ text: t, options: { bold: true, color: C.background1, fill: { color: C.text2 } } });
-  const verdict = (t, col) => ({ text: t, options: { bold: true, color: col } });
-  const rows = [
-    [hdr("Claim"), hdr("Evidence"), hdr("Accurate?")],
-    ["Lose weight without counting calories", "Works because a shorter window means eating less. With equal calories, IF lost no more weight than regular dieting over 12 months (Liu 2022)", verdict("Partly", C.accent2)],
-    ["Flips a \u201cmetabolic switch\u201d to burn fat", "After about 12 hours, the body does use more fat for fuel. Total fat loss still depends on the calorie deficit", verdict("Partly", C.accent2)],
-    ["Boosts your metabolism", "Short fasts don't meaningfully raise metabolic rate. Results match ordinary calorie cutting", verdict("Misleading", C.accent6)],
-    ["Improves insulin sensitivity and blood pressure", "Shown even without weight loss when eating ended early in the day (Sutton 2018)", verdict("Mostly true", C.accent1)],
-    ["Triggers autophagy and longer life", "Strong data in animals; not yet proven in humans", verdict("Unproven", C.accent6)],
-  ];
-  s.addTable(rows, {
-    x: 0.6, y: 1.5, w: 12.15, colW: [3.6, 6.75, 1.8], fontSize: 14, color: C.text1, valign: "middle",
-    border: { type: "solid", pt: 0.75, color: HEX.lt2 }, fill: { color: C.background1 }, rowH: [0.5, 0.9, 0.85, 0.85, 0.85, 0.85], margin: 0.08,
-    objectName: "Claims table",
+  s.addText("Claims made by the diet", { placeholder: "title" });
+  const v = (x, col) => ({ text: x, options: { bold: true, color: col } });
+  s.addTable([
+    [hdr("Claim"), hdr("What the evidence shows"), hdr("Verdict")],
+    [cell("Cutting carbs lowers insulin, which unlocks fat burning", "1"), cell("Insulin does fall, but with equal calories, low carb did not burn more body fat in a controlled study", "3"), v("Partly supported", C.accent2)],
+    [cell("Lose weight without counting calories", "1"), cell("Protein and fat are filling, so people eat less. Calories still count", "8"), v("Partly supported", C.accent2)],
+    [cell("Fast results in the first week", "1"), cell("Mostly water: each gram of stored glycogen holds about 3 g of water", "7"), v("Misleading", C.accent6)],
+    [cell("Better blood sugar, triglycerides and HDL", "1"), cell("Supported, especially in type 2 diabetes; LDL may rise for some", "4"), v("Supported", C.accent1)],
+    [cell("One size does not fit all", "1"), cell("Reasonable, but low carb and low fat gave about the same weight loss at 12 months", "2"), v("Overstated", C.accent2)],
+  ], {
+    x: 0.6, y: 1.5, w: 12.15, colW: [3.9, 6.25, 2.0], rowH: [0.5, 0.9, 0.85, 0.85, 0.85, 0.85], fontSize: 14, color: C.text1, valign: "middle", margin: 0.08,
+    border: { type: "solid", pt: 0.75, color: HEX.lt2 }, fill: { color: C.background1 }, objectName: "Claims table",
   });
+  s.addNotes("The diet makes five main claims. One: cutting carbs lowers insulin and unlocks fat burning. Insulin does fall, but in a controlled study by Kevin Hall, with equal calories, low carb did not burn more body fat. Partly supported. Two: you lose weight without counting calories. Protein and fat are filling, so people eat less, but calories still count. Three: fast results in the first week. Misleading; that's mostly water, because each gram of glycogen holds about 3 grams of water. Four: better blood sugar, triglycerides and HDL. Supported, especially for type 2 diabetes, though LDL can rise. Five: one size doesn't fit all. Reasonable, but the DIETFITS study found low carb and low fat gave about the same weight loss after 12 months.");
 
-  // 5. Positives & negatives
+  // 9. Positives & negatives
   pres.addSection({ title: "Evaluation" });
   s = pres.addSlide({ masterName: "Content", sectionTitle: "Evaluation" });
-  s.addText("Positives and negatives, using class material", { placeholder: "title" });
+  s.addText("Positives and negatives", { placeholder: "title" });
   const col = (x, fill, iconData, head, headCol, items, name) => {
-    card(s, x, 1.55, 5.95, 5.15, fill, name + " card");
-    circleIcon(s, iconData, x + 0.3, 1.8, 0.65, headCol, name);
-    s.addText(head, { x: x + 1.1, y: 1.8, w: 4.6, h: 0.65, fontSize: 22, bold: true, color: headCol, valign: "middle", margin: 0, isTextBox: true, objectName: name + " heading" });
-    s.addText(items.map((t, i) => ({ text: t, options: { bullet: true, breakLine: i < items.length - 1 } })),
-      { x: x + 0.3, y: 2.65, w: 5.35, h: 3.9, fontSize: 15, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 8, isTextBox: true, objectName: name + " list" });
+    card(s, x, 1.5, 5.95, 5.2, fill, name + " card");
+    circleIcon(s, iconData, x + 0.3, 1.75, 0.65, headCol, name);
+    s.addText(head, { x: x + 1.1, y: 1.75, w: 4.6, h: 0.65, fontSize: 22, bold: true, color: headCol, valign: "middle", margin: 0, isTextBox: true, objectName: name + " heading" });
+    s.addText(bulletRuns(items), { x: x + 0.3, y: 2.6, w: 5.35, h: 4.0, fontSize: 17, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 12, isTextBox: true, objectName: name + " list" });
   };
   col(0.6, C.background2, ic.plus, "Positives", C.accent1, [
-    "Simple: no foods banned, nothing to count or buy",
-    "Fits cultural foods, so it's easier to keep up",
-    "Cuts late-night snacking, which lowers total calories",
-    "Can improve insulin sensitivity and blood pressure",
-    "Weight loss similar to standard calorie restriction",
+    t("Cuts added sugar and highly processed food, as the 2025\u20132030 Dietary Guidelines advise", "6"),
+    t("Built on whole foods: vegetables, protein, nuts, healthy fats", "1,6"),
+    t("More protein means more fullness and less hunger", "8"),
+    t("Helps blood sugar control and triglycerides", "4"),
+    t("Flexible carb level; no special products to buy", "1"),
   ], "Positives");
-  col(6.8, "FBEDE8", ic.minus, "Negatives", C.accent6, [
-    "No guidance on food quality: you can still miss fruit, vegetable and fiber goals, or go over 10% of calories from added sugar",
-    "Hunger, irritability and headaches; overeating when the window opens",
-    "Fewer meals make it harder to meet protein and calcium needs",
-    "Not for pregnancy, eating-disorder history, teens, or diabetes medications",
+  col(6.8, NEG_FILL, ic.minus, "Negatives", C.accent6, [
+    t("Strict levels fall below the AMDR (45 to 65% of calories from carbs) and the 130 g RDA", "5"),
+    t("Hard to meet fiber goals (25 g women, 38 g men) without grains, beans and fruit", "5"),
+    t("Easy to overdo saturated fat (limit: under 10% of calories)", "6"),
+    t("\u201cLow-carb flu\u201d early on: headache, fatigue, constipation", "1"),
+    "Hard to fit with cultural staples like rice, yam and plantain (personal trial)",
   ], "Negatives");
+  s.addNotes("Positives: it cuts added sugar and highly processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit. It's built on whole foods. More protein means more fullness. It helps blood sugar and triglycerides. And it's flexible, with nothing special to buy. Negatives: strict levels fall below the AMDR of 45 to 65 percent of calories from carbohydrate and below the 130-gram RDA. It's hard to meet fiber goals, 25 grams for women and 38 for men, without grains, beans and fruit. It's easy to overdo saturated fat. Many people get low-carb flu at first. And for me, it was hard to fit with cultural staples like rice, yam and plantain.");
 
-  // 6. Myths & truths
+  // 10. Myths
   pres.addSection({ title: "Myths" });
   s = pres.addSlide({ masterName: "Content", sectionTitle: "Myths" });
-  s.addText("Dieting myths and truths", { placeholder: "title" });
+  s.addText("Dieting myths and facts", { placeholder: "title" });
   const mt = [
-    [false, "\u201cFasting puts you in starvation mode\u201d", "A 16-hour fast doesn't slow metabolism. That takes days of severe restriction"],
-    [false, "\u201cIn your window, eat anything\u201d", "Calories and nutrients still count. Cake in the window is still cake"],
-    [false, "\u201cIF burns more fat than dieting\u201d", "With equal calories, fat loss is about the same (Liu 2022)"],
-    [true, "Weight loss needs a calorie deficit", "IF is one way to create it, by shrinking the time you have to eat"],
-    [true, "The best diet is the one you can stick to", "Long-term studies show adherence matters more than the method"],
+    [false, "\u201cCarbs make you fat\u201d", "Weight gain comes from a sustained calorie surplus, not one macronutrient", "8"],
+    [false, "\u201cI lost 5 lb of fat in 3 days\u201d", "Early weight change is mostly glycogen and water; fat loss takes weeks", "7"],
+    [false, "\u201cOn low carb, fat is unlimited\u201d", "Fat has 9 kcal per gram, more than double carbs or protein (4 kcal)", "5"],
+    [false, "\u201cSkipping breakfast boosts fat burning\u201d", "Total calories over the day matter more than meal timing", "8"],
+    [true, "The best diet is the one you can stick to", "Adherence predicts results more than the carb-to-fat ratio", "2"],
   ];
-  mt.forEach(([isTrue, head, body], i) => {
+  mt.forEach(([isTrue, head, body, cite], i) => {
     const y = 1.5 + i * 1.04;
     const colr = isTrue ? C.accent1 : C.accent6;
     card(s, 0.6, y, 12.15, 0.9, i % 2 ? C.background1 : C.background2, "Row " + (i + 1) + " card");
     circleIcon(s, isTrue ? ic.check : ic.times, 0.8, y + 0.15, 0.6, colr, "Row " + (i + 1));
-    s.addText(isTrue ? "TRUTH" : "MYTH", { x: 1.6, y, w: 1.2, h: 0.9, fontSize: 14, bold: true, color: colr, valign: "middle", margin: 0, isTextBox: true, objectName: "Row " + (i + 1) + " tag" });
-    s.addText(head, { x: 2.8, y, w: 4.3, h: 0.9, fontSize: 16, bold: true, color: C.text1, valign: "middle", margin: 0, isTextBox: true, objectName: "Row " + (i + 1) + " myth" });
-    s.addText(body, { x: 7.2, y, w: 5.35, h: 0.9, fontSize: 14, color: C.text1, valign: "middle", margin: 0, isTextBox: true, objectName: "Row " + (i + 1) + " fact" });
+    s.addText(isTrue ? "FACT" : "MYTH", { x: 1.6, y, w: 1.0, h: 0.9, fontSize: 14, bold: true, color: colr, valign: "middle", margin: 0, isTextBox: true, objectName: "Row " + (i + 1) + " tag" });
+    s.addText(head, { x: 2.6, y, w: 4.5, h: 0.9, fontSize: 16, bold: true, color: C.text1, valign: "middle", margin: 0, isTextBox: true, objectName: "Row " + (i + 1) + " myth" });
+    s.addText(t(body, cite), { x: 7.2, y, w: 5.35, h: 0.9, fontSize: 14, color: C.text1, valign: "middle", margin: 0, isTextBox: true, objectName: "Row " + (i + 1) + " fact" });
   });
+  s.addNotes("Some myths I heard while researching. Carbs make you fat: myth; weight gain comes from a calorie surplus, not one nutrient. I lost five pounds of fat in three days: myth; that's mostly glycogen and water. On low carb, fat is unlimited: myth; fat has 9 calories per gram. Skipping breakfast boosts fat burning: myth; total calories over the day matter more than timing. And a fact: the best diet is the one you can stick to.");
 
-  // 7. Verdict
+  // 11. Verdict
   pres.addSection({ title: "Verdict" });
   s = pres.addSlide({ masterName: "Title Dark", sectionTitle: "Verdict" });
-  s.addText("My verdict: thumbs up, with conditions", { placeholder: "title" });
-  s.addText([
-    { text: "Easy to follow, and I kept my cultural foods", options: { bullet: true, breakLine: true } },
-    { text: "Works by cutting calories, about as well as regular dieting", options: { bullet: true, breakLine: true } },
-    { text: "Only healthy if the window is filled with good food", options: { bullet: true, breakLine: true } },
-    { text: "Not for everyone: check with a doctor first", options: { bullet: true } },
-  ], { placeholder: "body", paraSpaceAfter: 6 });
+  s.addText("Verdict: thumbs down", { placeholder: "title" });
+  s.addText(bulletRuns([
+    t("Hard to stick with: my cultural staples are carbs, and adherence matters most", "2"),
+    t("Strict versions cut fiber-rich foods like beans, oats and fruit", "5,6"),
+    t("No better than low fat at 12 months; weight loss comes from calories", "2,8"),
+    "What I'll keep: less added sugar, more vegetables and protein",
+  ]), { placeholder: "body", paraSpaceAfter: 6 });
   s.addShape(pres.ShapeType.ellipse, { x: 9.6, y: 1.9, w: 3.0, h: 3.0, fill: { color: C.accent2 }, line: { color: C.accent2 }, objectName: "Verdict circle" });
-  s.addImage({ data: ic.up, x: 10.35, y: 2.6, w: 1.5, h: 1.5, objectName: "Thumbs up icon" });
+  s.addImage({ data: ic.down, x: 10.35, y: 2.75, w: 1.5, h: 1.5, objectName: "Thumbs down icon" });
+  s.addNotes("My verdict is thumbs down. First, it's hard to stick with. My cultural staples are carbs, and adherence is the biggest predictor of success. Second, the strict versions cut fiber-rich foods like beans, oats and fruit, which our class material encourages. Third, at 12 months it does no better than low fat, because weight loss comes down to calories. What I'll keep: less added sugar, and more vegetables and protein. Thank you. I'm happy to take questions.");
 
-  // 8. References
+  // 12. References
   pres.addSection({ title: "References" });
   s = pres.addSlide({ masterName: "Content", sectionTitle: "References" });
   s.addText("References", { placeholder: "title" });
-  const refs = [
-    "de Cabo, R., & Mattson, M. P. (2019). Effects of intermittent fasting on health, aging, and disease. New England Journal of Medicine, 381(26), 2541\u20132551.",
-    "Liu, D., et al. (2022). Calorie restriction with or without time-restricted eating in weight loss. New England Journal of Medicine, 386(16), 1495\u20131504.",
-    "Lowe, D. A., et al. (2020). Effects of time-restricted eating on weight loss (TREAT trial). JAMA Internal Medicine, 180(11), 1491\u20131499.",
-    "Sutton, E. F., et al. (2018). Early time-restricted feeding improves insulin sensitivity, blood pressure, and oxidative stress even without weight loss in men with prediabetes. Cell Metabolism, 27(6), 1212\u20131221.",
-    "Trepanowski, J. F., et al. (2017). Effect of alternate-day fasting vs daily calorie restriction on weight loss. JAMA Internal Medicine, 177(7), 930\u2013938.",
-    "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2020). Dietary Guidelines for Americans, 2020\u20132025.",
-  ];
   circleIcon(s, ic.book, 0.6, 1.55, 0.65, C.accent1, "References");
-  s.addText(refs.map((t, i) => ({ text: t, options: { breakLine: i < refs.length - 1, indentLevel: 0 } })),
-    { x: 1.5, y: 1.5, w: 11.2, h: 5.2, fontSize: 14, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 8, isTextBox: true, objectName: "Reference list" });
+  s.addText(REFS.map((r, i) => ({ text: r, options: { bullet: { type: "number" }, breakLine: i < REFS.length - 1 } })),
+    { x: 1.5, y: 1.5, w: 11.2, h: 5.3, fontSize: 12, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 6, isTextBox: true, objectName: "Reference list" });
 
   await pres.writeFile({ fileName: OUT });
   await applyTheme(OUT, THEME);
