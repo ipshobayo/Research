@@ -72,7 +72,7 @@ async function icon(Comp, color) {
   // 1. Cover
   pres.addSection({ title: "Intro" });
   let s = pres.addSlide({ masterName: "Photo Cover", sectionTitle: "Intro" });
-  s.addImage({ path: P("day1_pounded_yam_egusi.jpg"), x: 5.833, y: 0, w: 7.5, h: 7.5, altText: "Pounded yam with egusi soup", objectName: "Cover photo" });
+  s.addImage({ path: P("day2_chicken_stew.jpg"), x: 5.833, y: 0, w: 7.5, h: 7.5, altText: "Chicken stew with rice and broccoli", objectName: "Cover photo" });
   s.addText("Can a Yoruba girl quit carbs?", { placeholder: "title" });
   s.addText([
     { text: "Three days on the Living Low Carb diet", options: { breakLine: true } },
@@ -109,10 +109,10 @@ async function icon(Comp, color) {
   // 3-5. Days
   pres.addSection({ title: "My three days" });
   const days = [
-    { title: "Day 1: a small swallow to stay under", carbs: 95,
-      photos: [["day1_chicken_caesar.jpg", "Lunch: chicken Caesar salad"], ["day1_pounded_yam_egusi.jpg", "Dinner: pounded yam with egusi soup"]],
-      story: "Lunch was easy: chicken, lettuce, parmesan, almost no carbs. Dinner was pounded yam, almost pure starch, so I ate about half my usual portion. I stayed under, just.",
-      notes: "Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Dinner was pounded yam with egusi soup. Pounded yam is almost pure carbohydrate, so I ate about half my usual portion. About 95 grams for the day, by my estimate. Under the limit, but only just." },
+    { title: "Day 1: salad, then bread and eggs", carbs: 45,
+      photos: [["day1_chicken_caesar.jpg", "Lunch: chicken Caesar salad"], [null, "Dinner: wheat bread and eggs"]],
+      story: "Lunch was chicken, lettuce and parmesan, almost no carbs. Dinner was wheat bread and eggs instead of my usual Nigerian dinner. Easy to stay under, but I went to bed wanting more.",
+      notes: "Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. For dinner, instead of my usual Nigerian dinner, I had wheat bread and eggs. The bread was most of my carbs for the day; the eggs were protein. About 45 grams, by my estimate. Easy to stay under, but I went to bed wanting more." },
     { title: "Day 2: half scoops of rice, twice", carbs: 90,
       photos: [["day2_grain_bowl.jpg", "Grain bowl with chickpeas, chicken and brown rice"], ["day2_chicken_stew.jpg", "Chicken stew with rice and broccoli"]],
       story: "Brown rice is still rice, so I kept the scoop small in my grain bowl. Then stew with rice for dinner, a small scoop again. Under the limit, and still wanting more.",
@@ -125,11 +125,17 @@ async function icon(Comp, color) {
   for (const [i, d] of days.entries()) {
     s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
     s.addText(d.title, { placeholder: "title" });
-    d.photos.forEach(([f, cap], j) => {
+    for (const [j, [f, cap]] of d.photos.entries()) {
       const x = 0.6 + j * 4.1;
-      s.addImage({ path: P(f), x, y: 1.55, w: 3.9, h: 3.9, altText: cap, objectName: `Day ${i + 1} photo ${j + 1}` });
+      if (f) {
+        s.addImage({ path: P(f), x, y: 1.55, w: 3.9, h: 3.9, altText: cap, objectName: `Day ${i + 1} photo ${j + 1}` });
+      } else { // no photo of this meal: a tinted tile with icons
+        s.addShape(pres.ShapeType.rect, { x, y: 1.55, w: 3.9, h: 3.9, fill: { color: C.background2 }, line: { color: C.background2 }, objectName: `Day ${i + 1} tile ${j + 1}` });
+        s.addImage({ data: await icon(fa.FaBreadSlice, HEX.accent3), x: x + 0.55, y: 2.75, w: 1.3, h: 1.3, altText: "Bread", objectName: `Day ${i + 1} bread icon` });
+        s.addImage({ data: await icon(fa.FaEgg, HEX.accent5), x: x + 2.05, y: 2.75, w: 1.3, h: 1.3, altText: "Egg", objectName: `Day ${i + 1} egg icon` });
+      }
       tb(s, cap, { x, y: 5.55, w: 3.9, h: 0.6, fontSize: 14, color: C.accent5, objectName: `Day ${i + 1} caption ${j + 1}` });
-    });
+    }
     const over = d.carbs > 100;
     const col = over ? C.accent1 : C.accent2;
     tb(s, `~${d.carbs} g`, { x: 9.1, y: 1.45, w: 3.7, h: 1.0, fontSize: 54, bold: true, fontFace: "Cambria", color: col, objectName: `Day ${i + 1} carbs` });
@@ -151,7 +157,7 @@ async function icon(Comp, color) {
   // Plain bar chart (a combined bar + line chart made PowerPoint ask to repair the file).
   // The 100 g limit is drawn as a dashed line over a fixed plot area.
   const CH = { x: 0.6, y: 1.5, w: 7.6, h: 5.2 }, PL = { x: 0.04, y: 0.06, w: 0.92, h: 0.82 }, VMAX = 140;
-  s.addChart(pres.ChartType.bar, [{ name: "My carbs (g, estimate)", labels: ["Day 1", "Day 2", "Day 3"], values: [95, 90, 65] }], {
+  s.addChart(pres.ChartType.bar, [{ name: "My carbs (g, estimate)", labels: ["Day 1", "Day 2", "Day 3"], values: [45, 90, 65] }], {
     ...CH, layout: PL,
     chartColors: [HEX.accent2, HEX.accent2, HEX.accent2], barGapWidthPct: 70,
     showValue: true, dataLabelPosition: "inEnd", dataLabelFontSize: 18, dataLabelFontBold: true, dataLabelColor: "FFFFFF", dataLabelFontFace: "+mn-lt",
@@ -166,9 +172,9 @@ async function icon(Comp, color) {
   tb(s, "100 g limit", { x: CH.x + CH.w * (PL.x + PL.w) - 1.6, y: limY - 0.4, w: 1.6, h: 0.35, align: "right", fontSize: 13, bold: true, color: C.text1, objectName: "Limit label" });
   tb(s, "3 of 3", { x: 8.8, y: 1.7, w: 4.0, h: 1.2, fontSize: 66, bold: true, fontFace: "Cambria", color: C.accent2, objectName: "Score" });
   tb(s, "days under the limit", { x: 8.8, y: 2.95, w: 4.0, h: 0.4, fontSize: 18, color: C.text1, objectName: "Score label" });
-  tb(s, "I stayed under every day, but only by cutting my rice and yam to small portions. That's where the hunger came from.", { x: 8.8, y: 3.8, w: 3.95, h: 2.0, fontSize: 17, color: C.accent5, objectName: "Score note" });
+  tb(s, "I stayed under every day, but only by swapping my usual dinner for bread and eggs and keeping rice to small scoops. That's where the hunger came from.", { x: 8.8, y: 3.8, w: 3.95, h: 2.0, fontSize: 17, color: C.accent5, objectName: "Score note" });
   tb(s, "Carb amounts are my estimates from typical portions.", { x: 8.8, y: 6.3, w: 3.95, h: 0.4, fontSize: 11, italic: true, color: C.accent5, objectName: "Estimate note" });
-  s.addNotes("So, did I stay under? Yes: three days out of three. But look at how close Days 1 and 2 are to the line. The only way I stayed under was by cutting my rice and yam to small portions, and that's where the hunger came from. These are my estimates from typical portion sizes.");
+  s.addNotes("So, did I stay under? Yes: three days out of three. But look at how close Day 2 is to the line. The only way I stayed under was by swapping my usual dinner for bread and eggs and keeping rice to small scoops, and that's where the hunger came from. These are my estimates from typical portion sizes.");
 
   // 7. How it felt
   s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });

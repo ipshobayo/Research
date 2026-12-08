@@ -19,9 +19,9 @@ Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't
 
 Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He looked at Atkins, South Beach, the Zone and others, and says each person should find their own carb level, anywhere from about 20 grams a day on the strict end to about 100 on the moderate end. For comparison, the RDA is 130 grams, the amount set to cover the brain's daily need for glucose. You eat chicken, fish, eggs, vegetables, nuts and healthy fats. You limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was to stay under 100 grams a day. I also skipped breakfast every day. That isn't part of the diet, but it cut out one carb-heavy meal.
 
-## Slide 3: Day 1: a small swallow to stay under (1:05–1:35)
+## Slide 3: Day 1: salad, then bread and eggs (1:05–1:35)
 
-Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Dinner was pounded yam with egusi soup. Pounded yam is almost pure carbohydrate, so I ate about half my usual portion. About 95 grams for the day, by my estimate. Under the limit, but only just.
+Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. For dinner, instead of my usual Nigerian dinner, I had wheat bread and eggs. The bread was most of my carbs for the day; the eggs were protein. About 45 grams, by my estimate. Easy to stay under, but I went to bed wanting more.
 
 ## Slide 4: Day 2: half scoops of rice, twice (1:35–2:05)
 
@@ -33,7 +33,7 @@ Day three was my easiest. A grilled chicken salad with a fruit cup, and moin moi
 
 ## Slide 6: Did I stay under? (2:30–2:50)
 
-So, did I stay under? Yes: three days out of three. But look at how close Days 1 and 2 are to the line. The only way I stayed under was by cutting my rice and yam to small portions, and that's where the hunger came from. These are my estimates from typical portion sizes.
+So, did I stay under? Yes: three days out of three. But look at how close Day 2 is to the line. The only way I stayed under was by swapping my usual dinner for bread and eggs and keeping rice to small scoops, and that's where the hunger came from. These are my estimates from typical portion sizes.
 
 ## Slide 7: How it felt (2:50–3:35)
 
@@ -68,5 +68,5 @@ Thank you. I'm happy to take questions.
 ### If someone asks
 - **"Is palm oil bad because of cholesterol?"** Palm oil itself has no cholesterol; only animal foods do. But it's high in saturated fat, and saturated fat is what raises blood LDL cholesterol.
 - **"How did you count carbs?"** These are estimates from typical portion sizes, not weighed amounts.
-- **"How did you stay under with pounded yam and rice?"** Small portions: about half my usual pounded yam on Day 1, and small scoops of rice on Day 2. That's exactly why I felt full but not satisfied.
+- **"How did you stay under?"** On Day 1 I swapped my usual dinner for wheat bread and eggs, and on Day 2 I kept the rice to small scoops. That's exactly why I felt full but not satisfied.
 - **"Would you try it again?"** Not the strict version. I'd keep the parts that worked: less added sugar, more vegetables and protein.
