@@ -16,8 +16,9 @@ const DAYS = {
     { caption: "Pounded yam with egusi soup", photo: "day1_pounded_yam_egusi.jpg" },
   ],
   2: [
-    { caption: "Moin moin (bean pudding)", photo: null },
-    { caption: "Jollof rice with chicken, plantain and pasta", photo: "day2_jollof_rice.jpg" },
+    { caption: "A\u00e7a\u00ed bowl with banana, coconut and chia", photo: "day2_acai_bowl.jpg" },
+    { caption: "Grain bowl: chickpeas, chicken, vegetables, brown rice", photo: "day2_grain_bowl.jpg" },
+    { caption: "Rice with beef", photo: "day2_rice_beef.jpg" },
   ],
   3: [
     { caption: "Grilled chicken salad with a fruit cup", photo: "day3_chicken_salad.jpg" },
@@ -154,10 +155,11 @@ async function icon(Comp, color) {
     [rowLbl("Morning"), skip, { ...skip }, { ...skip }],
     [rowLbl("Meal 1"), DAYS[1][0].caption, DAYS[2][0].caption, DAYS[3][0].caption],
     [rowLbl("Meal 2"), DAYS[1][1].caption, DAYS[2][1].caption, DAYS[3][1].caption],
+    [rowLbl("Meal 3"), "\u2014", DAYS[2][2].caption, "\u2014"],
     [rowLbl("Snacks / drinks"), "[ ]", "[ ]", "[ ]"],
     [rowLbl("Approx. carbs"), "[__ g]", "[__ g]", "[__ g]"],
   ], {
-    x: 0.6, y: 1.5, w: 12.15, colW: [2.25, 3.3, 3.3, 3.3], rowH: [0.55, 0.7, 1.0, 1.0, 0.85, 0.7],
+    x: 0.6, y: 1.5, w: 12.15, colW: [2.25, 3.3, 3.3, 3.3], rowH: [0.55, 0.65, 0.85, 0.85, 0.85, 0.75, 0.65],
     fontSize: 14, color: C.text1, valign: "middle", margin: 0.1,
     border: { type: "solid", pt: 0.75, color: HEX.lt2 }, fill: { color: C.background1 }, objectName: "Meal plan table",
   });
@@ -195,13 +197,13 @@ async function icon(Comp, color) {
   circleIcon(s, ic.heart, 0.9, 1.8, 0.7, C.accent1, "Experience");
   s.addText(bulletRuns([
     "I skipped breakfast every day. That isn't part of the diet, but it cut out a carb-heavy meal",
-    "Low-carb wins: chicken Caesar salad, grilled chicken salad, moin moin (protein and fiber), broccoli",
-    "Hard part: my everyday foods are carbs. Pounded yam, jollof rice, plantain, pasta and white rice showed up every day",
+    "Low-carb wins: chicken Caesar salad, grilled chicken salad, the protein and vegetables in my grain bowl, broccoli",
+    "Hard part: my everyday foods are carbs. Pounded yam and rice showed up every day, and the a\u00e7a\u00ed bowl was mostly fruit sugar",
     "[Hunger: was skipping breakfast hard? Cravings?]",
     "[Energy, focus and mood; any headaches or tiredness?]",
     "[Did it get easier by day 3? Any change on the scale?]",
   ]), { x: 1.9, y: 1.8, w: 10.5, h: 4.7, fontSize: 18, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 12, isTextBox: true, objectName: "Experience list" });
-  s.addNotes("I'll be honest: this was hard for me. I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, and the broccoli with my stew. But the foods I eat every day are carbs, so pounded yam, jollof rice, plantain, pasta and white rice showed up every single day. [Add how you felt: hunger, cravings, energy, mood, whether it got easier, any change on the scale.] My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.");
+  s.addNotes("I'll be honest: this was hard for me. I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, the chicken and vegetables in my grain bowl, and the broccoli with my stew. But the foods I eat every day are carbs, so pounded yam and rice showed up every single day, and the acai bowl was mostly fruit sugar. [Add how you felt: hunger, cravings, energy, mood, whether it got easier, any change on the scale.] My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.");
 
   // 8. Claims
   pres.addSection({ title: "Claims" });
@@ -243,9 +245,9 @@ async function icon(Comp, color) {
     t("Hard to meet fiber goals (25 g women, 38 g men) without grains, beans and fruit", "5"),
     t("Easy to overdo saturated fat (limit: under 10% of calories)", "6"),
     t("\u201cLow-carb flu\u201d early on: headache, fatigue, constipation", "1"),
-    "Hard to fit with cultural staples like rice, yam and plantain (personal trial)",
+    "Hard to fit with cultural staples like rice and yam (personal trial)",
   ], "Negatives");
-  s.addNotes("Positives: it cuts added sugar and highly processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit. It's built on whole foods. More protein means more fullness. It helps blood sugar and triglycerides. And it's flexible, with nothing special to buy. Negatives: strict levels fall below the AMDR of 45 to 65 percent of calories from carbohydrate and below the 130-gram RDA. It's hard to meet fiber goals, 25 grams for women and 38 for men, without grains, beans and fruit. It's easy to overdo saturated fat. Many people get low-carb flu at first. And for me, it was hard to fit with cultural staples like rice, yam and plantain.");
+  s.addNotes("Positives: it cuts added sugar and highly processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit. It's built on whole foods. More protein means more fullness. It helps blood sugar and triglycerides. And it's flexible, with nothing special to buy. Negatives: strict levels fall below the AMDR of 45 to 65 percent of calories from carbohydrate and below the 130-gram RDA. It's hard to meet fiber goals, 25 grams for women and 38 for men, without grains, beans and fruit. It's easy to overdo saturated fat. Many people get low-carb flu at first. And for me, it was hard to fit with cultural staples like rice and yam.");
 
   // 10. Myths
   pres.addSection({ title: "Myths" });

@@ -29,16 +29,16 @@ Here's an overview of my three days. I skipped breakfast every day, so I only at
 About 20 seconds per day. Say roughly how many carbs it was and how you felt.
 
 - **Day 1:** "I skipped breakfast. I had a chicken Caesar salad, which fit the diet well, and then pounded yam with egusi soup. Pounded yam is almost all carbohydrate. That day I felt [ ]."
-- **Day 2:** "I skipped breakfast again. I had moin moin, a bean pudding with protein and fiber, and then jollof rice with chicken, plantain and pasta. That's three carb foods on one plate. I felt [ ]."
+- **Day 2:** "I skipped breakfast again. First I had an açaí bowl with banana, coconut and chia. It looks healthy, but it's mostly fruit sugar. Then a grain bowl with chickpeas, chicken, vegetables and brown rice, and at night, rice with beef. I felt [ ]."
 - **Day 3:** "I had a grilled chicken salad with a fruit cup, then chicken stew with rice and broccoli. The salad and broccoli fit the diet; the rice didn't. By day 3 I felt [ ]."
 
 ## Slide 7: My experience (2:20 to 3:00)
 
 I'll be honest: this was hard for me.
 
-I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, and the broccoli with my stew.
+I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, the chicken and vegetables in my grain bowl, and the broccoli with my stew.
 
-But the foods I eat every day are carbs. Pounded yam, jollof rice, plantain, pasta and white rice showed up every single day.
+But the foods I eat every day are carbs. Pounded yam and rice showed up every single day, and the açaí bowl was mostly fruit sugar.
 
 [Add how you felt: hunger, cravings, energy, mood, whether it got easier, and any change on the scale.]
 
@@ -58,7 +58,7 @@ The diet makes five main claims.
 
 **Positives:** The diet cuts added sugar and highly processed food, which the 2025–2030 Dietary Guidelines tell us to limit. It's built on whole foods. More protein means more fullness. It helps blood sugar and triglycerides. And it's flexible, with nothing special to buy.
 
-**Negatives:** Strict levels fall below the AMDR of 45 to 65% of calories from carbohydrate, and below the 130-gram RDA. It's hard to meet fiber goals without grains, beans and fruit: 25 grams a day for women and 38 for men. It's easy to overdo saturated fat. Many people get "low-carb flu" at first. And for me, it was hard to fit with cultural staples like rice, yam and plantain.
+**Negatives:** Strict levels fall below the AMDR of 45 to 65% of calories from carbohydrate, and below the 130-gram RDA. It's hard to meet fiber goals without grains, beans and fruit: 25 grams a day for women and 38 for men. It's easy to overdo saturated fat. Many people get "low-carb flu" at first. And for me, it was hard to fit with cultural staples like rice and yam.
 
 ## Slide 10: Myths and facts (5:00 to 5:40) *(Dieting truths and myths: 15 points)*
 
