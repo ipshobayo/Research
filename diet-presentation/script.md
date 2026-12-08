@@ -74,11 +74,15 @@ My verdict is **thumbs down**.
 
 First, it's hard to stick with. My cultural staples are carbs, and adherence is the biggest predictor of success. Second, the strict versions cut fiber-rich foods like beans, oats and fruit, which our class material encourages. Third, at 12 months it does no better than low fat, because weight loss comes down to calories.
 
-What I'll keep from it: less added sugar, and more vegetables and protein. Thank you. I'm happy to take questions.
+What I'll keep from it: less added sugar, and more vegetables and protein.
 
 ## Slide 12: References
 
-Leave this slide up during questions. The small numbers on the slides match this list.
+Skip over this quickly. The small numbers on the slides match this list.
+
+## Slide 13: Thank you
+
+Thank you. I'm happy to take questions.
 
 ---
 

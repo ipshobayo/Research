@@ -40,13 +40,13 @@ const NEG_FILL = "FBEDE8";
 // Numbered references, cited as superscripts
 const REFS = [
   "Bowden, J. (2013). Living Low Carb: Controlled-Carbohydrate Eating for Long-Term Weight Loss (rev. ed.). Sterling.",
-  "Gardner, C. D., et al. (2018). Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults (DIETFITS). JAMA, 319(7), 667\u2013679.",
-  "Hall, K. D., et al. (2015). Calorie for calorie, dietary fat restriction results in more body fat loss than carbohydrate restriction in people with obesity. Cell Metabolism, 22(3), 427\u2013436.",
-  "Evert, A. B., et al. (2019). Nutrition therapy for adults with diabetes or prediabetes: A consensus report. Diabetes Care, 42(5), 731\u2013754.",
-  "Institute of Medicine. (2005). Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press.",
-  "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2026). Dietary Guidelines for Americans, 2025\u20132030.",
-  "Kreitzman, S. N., Coxon, A. Y., & Szaz, K. F. (1992). Glycogen storage: Illusions of easy weight loss, excessive weight regain, and distortions in estimates of body composition. American Journal of Clinical Nutrition, 56(1 Suppl), 292S\u2013293S.",
-  "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727.",
+  "Gardner, C. D., et al. (2018). Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults (DIETFITS). JAMA, 319(7), 667\u2013679. https://doi.org/10.1001/jama.2018.0245",
+  "Hall, K. D., et al. (2015). Calorie for calorie, dietary fat restriction results in more body fat loss than carbohydrate restriction in people with obesity. Cell Metabolism, 22(3), 427\u2013436. https://doi.org/10.1016/j.cmet.2015.07.021",
+  "Evert, A. B., et al. (2019). Nutrition therapy for adults with diabetes or prediabetes: A consensus report. Diabetes Care, 42(5), 731\u2013754. https://doi.org/10.2337/dci19-0014",
+  "Institute of Medicine. (2005). Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press. https://doi.org/10.17226/10490",
+  "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2026). Dietary Guidelines for Americans, 2025\u20132030. https://www.dietaryguidelines.gov",
+  "Kreitzman, S. N., Coxon, A. Y., & Szaz, K. F. (1992). Glycogen storage: Illusions of easy weight loss, excessive weight regain, and distortions in estimates of body composition. American Journal of Clinical Nutrition, 56(1 Suppl), 292S\u2013293S. https://doi.org/10.1093/ajcn/56.1.292S",
+  "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727. https://doi.org/10.1053/j.gastro.2017.01.052",
 ];
 // t("text", "1,2") -> runs with a superscript citation
 const t = (text, cite, opts = {}) => {
@@ -289,7 +289,15 @@ async function icon(Comp, color) {
   s.addText("References", { placeholder: "title" });
   circleIcon(s, ic.book, 0.6, 1.55, 0.65, C.accent1, "References");
   s.addText(REFS.map((r, i) => ({ text: r, options: { bullet: { type: "number" }, breakLine: i < REFS.length - 1 } })),
-    { x: 1.5, y: 1.5, w: 11.2, h: 5.3, fontSize: 12, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 6, isTextBox: true, objectName: "Reference list" });
+    { x: 1.5, y: 1.5, w: 11.2, h: 5.3, fontSize: 11, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 5, isTextBox: true, objectName: "Reference list" });
+
+  // 13. Thank you
+  s = pres.addSlide({ masterName: "Title Dark", sectionTitle: "References" });
+  s.addText("Thank you", { placeholder: "title" });
+  s.addText("Questions?", { placeholder: "body" });
+  s.addShape(pres.ShapeType.ellipse, { x: 9.6, y: 1.9, w: 3.0, h: 3.0, fill: { color: C.accent3 }, line: { color: C.accent3 }, objectName: "Closing circle" });
+  s.addImage({ data: await icon(fa.FaLeaf, HEX.dk2), x: 10.35, y: 2.65, w: 1.5, h: 1.5, objectName: "Closing icon" });
+  s.addNotes("Thank you. I'm happy to take questions.");
 
   await pres.writeFile({ fileName: OUT });
   await applyTheme(OUT, THEME);
