@@ -2,7 +2,7 @@
 
 **Target length:** about 6 minutes. Times are approximate. The same text is in each slide's speaker notes.
 **Before class:**
-1. Fill in every **[bracket]**: your name and ID, snacks on slide 3, and the photo dates.
+1. Fill in every **[bracket]**: your name, student ID and the photo dates.
 2. Any meal photos still missing go in the empty frames on slides 4 to 6. Drag each photo in, then delete the frame.
 3. Copy `Living_Low_Carb.pptx` to your jump drive.
 
@@ -29,7 +29,7 @@ Here's an overview of my three days. I skipped breakfast every day, so I only at
 About 20 seconds per day. The carb numbers are my rough estimates from typical portions; say "about".
 
 - **Day 1 (about 110 g):** "I skipped breakfast. I had a chicken Caesar salad, which fit the diet well, and then pounded yam with egusi soup. Pounded yam is almost all carbohydrate, so I went over the 100-gram limit with one meal."
-- **Day 2 (about 180 g):** "Day 2 was my worst. I had an açaí bowl with banana, coconut and chia. It looks healthy, but it's mostly fruit sugar. Then a grain bowl with chickpeas, chicken and brown rice, and chicken stew with rice and broccoli. That was about 180 grams, nearly double the limit."
+- **Day 2 (about 115 g):** "I skipped breakfast again. I had a grain bowl with chickpeas, chicken, vegetables and brown rice, then chicken stew with rice and broccoli. The protein and vegetables fit the diet, but the rice pushed me over 100 grams again."
 - **Day 3 (about 65 g):** "Day 3 was my best. I had a grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. That was the only day I stayed under 100 grams."
 
 ## Slide 7: My experience (2:20 to 3:00)
@@ -73,8 +73,9 @@ The diet makes five main claims.
 My verdict is **thumbs down**.
 
 - **It left me hungry.** I was full but never satisfied.
-- **It doesn't fit my food culture.** Yoruba meals are built on carbs, and research shows that sticking with a diet matters more than which diet it is.
+- **It's hard to stick with.** My cultural staples are carbs, and adherence is the biggest predictor of success.
 - **It pushed me toward saturated fat** from meat and palm-oil soups. That works against my own cholesterol goals and the Dietary Guidelines' limit of under 10% of calories.
+- **The strict versions cut fiber-rich foods** like beans, oats and fruit, which our class material encourages.
 - **It's no better long term.** At 12 months, low carb does no better than low fat, because weight loss comes down to calories.
 
 What I'll keep from it: less added sugar, and more vegetables and protein.

@@ -11,14 +11,13 @@ const path = require("path");
 const PHOTO_DIR = "/home/user/Research/diet-presentation/photos/clean";
 // photo: file in PHOTO_DIR (empty frame until it exists); null = no photo was taken
 // rough carb estimates (g) from typical portions
-const CARBS = { 1: "about 110 g", 2: "about 180 g", 3: "about 65 g" };
+const CARBS = { 1: "about 110 g", 2: "about 115 g", 3: "about 65 g" };
 const DAYS = {
   1: [
     { caption: "Chicken Caesar salad", photo: "day1_chicken_caesar.jpg" },
     { caption: "Pounded yam with egusi soup", photo: "day1_pounded_yam_egusi.jpg" },
   ],
   2: [
-    { caption: "A\u00e7a\u00ed bowl with banana, coconut and chia", photo: "day2_acai_bowl.jpg" },
     { caption: "Grain bowl: chickpeas, chicken, vegetables, brown rice", photo: "day2_grain_bowl.jpg" },
     { caption: "Chicken stew with rice and broccoli", photo: "day2_chicken_stew.jpg" },
   ],
@@ -78,6 +77,13 @@ async function icon(Comp, color) {
     objects: [
       { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 2.0, w: 8.2, h: 1.8, fontSize: 44, bold: true, color: C.background1, valign: "bottom", align: "left", margin: 0 }, text: "" } },
       { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 4.0, w: 8.2, h: 2.4, fontSize: 20, align: "left", color: C.background2, valign: "top", margin: 0 }, text: "" } },
+    ],
+  });
+  pres.defineSlideMaster({
+    title: "Verdict Dark", background: { color: C.text2 },
+    objects: [
+      { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 1.1, w: 8.2, h: 1.1, fontSize: 40, bold: true, color: C.background1, valign: "bottom", align: "left", margin: 0 }, text: "" } },
+      { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 2.5, w: 8.2, h: 4.4, fontSize: 19, align: "left", color: C.background2, valign: "top", margin: 0 }, text: "" } },
     ],
   });
   pres.defineSlideMaster({ title: "Content", background: { color: C.background1 }, slideNumber: slideNum, objects: [titlePh] });
@@ -157,11 +163,9 @@ async function icon(Comp, color) {
     [rowLbl("Morning"), skip, { ...skip }, { ...skip }],
     [rowLbl("Meal 1"), DAYS[1][0].caption, DAYS[2][0].caption, DAYS[3][0].caption],
     [rowLbl("Meal 2"), DAYS[1][1].caption, DAYS[2][1].caption, DAYS[3][1].caption],
-    [rowLbl("Meal 3"), "\u2014", DAYS[2][2].caption, "\u2014"],
-    [rowLbl("Snacks / drinks"), "[ ]", "[ ]", "[ ]"],
     [rowLbl("Approx. carbs (estimate)"), CARBS[1], CARBS[2], CARBS[3]],
   ], {
-    x: 0.6, y: 1.5, w: 12.15, colW: [2.25, 3.3, 3.3, 3.3], rowH: [0.55, 0.65, 0.85, 0.85, 0.85, 0.75, 0.65],
+    x: 0.6, y: 1.5, w: 12.15, colW: [2.25, 3.3, 3.3, 3.3], rowH: [0.55, 0.75, 1.1, 1.1, 0.8],
     fontSize: 14, color: C.text1, valign: "middle", margin: 0.1,
     border: { type: "solid", pt: 0.75, color: HEX.lt2 }, fill: { color: C.background1 }, objectName: "Meal plan table",
   });
@@ -274,17 +278,19 @@ async function icon(Comp, color) {
 
   // 11. Verdict
   pres.addSection({ title: "Verdict" });
-  s = pres.addSlide({ masterName: "Title Dark", sectionTitle: "Verdict" });
+  s = pres.addSlide({ masterName: "Verdict Dark", sectionTitle: "Verdict" });
   s.addText("Verdict: thumbs down", { placeholder: "title" });
   s.addText(bulletRuns([
     "Left me hungry: full, but never satisfied (personal trial)",
-    t("Doesn't fit my Yoruba food culture, and adherence matters most", "2"),
+    t("Hard to stick with: my cultural staples are carbs, and adherence matters most", "2"),
     t("Pushed me toward saturated fat, against my cholesterol goals", "6"),
+    t("Strict versions cut fiber-rich foods like beans, oats and fruit", "5,6"),
     t("No better than low fat at 12 months; weight loss comes from calories", "2,8"),
-  ]), { placeholder: "body", paraSpaceAfter: 6 });
-  s.addShape(pres.ShapeType.ellipse, { x: 9.6, y: 1.9, w: 3.0, h: 3.0, fill: { color: C.accent2 }, line: { color: C.accent2 }, objectName: "Verdict circle" });
-  s.addImage({ data: ic.down, x: 10.35, y: 2.75, w: 1.5, h: 1.5, objectName: "Thumbs down icon" });
-  s.addNotes("My verdict is thumbs down. First, it left me hungry: I was full but never satisfied. Second, it doesn't fit my Yoruba food culture, which is built on carbs, and the research says sticking with a diet is what matters most. Third, it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. And at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'll keep: less added sugar, and more vegetables and protein.");
+    [{ text: "What I'll keep: ", options: { bold: true, color: C.accent4 } }, { text: "less added sugar, more vegetables and protein", options: {} }],
+  ]), { placeholder: "body", paraSpaceAfter: 14 });
+  s.addShape(pres.ShapeType.ellipse, { x: 9.6, y: 2.25, w: 3.0, h: 3.0, fill: { color: C.accent2 }, line: { color: C.accent2 }, objectName: "Verdict circle" });
+  s.addImage({ data: ic.down, x: 10.35, y: 3.1, w: 1.5, h: 1.5, objectName: "Thumbs down icon" });
+  s.addNotes("My verdict is thumbs down. First, it left me hungry: I was full but never satisfied. Second, it's hard to stick with, because my cultural staples are carbs, and adherence is the biggest predictor of success. Third, it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. Fourth, the strict versions cut fiber-rich foods like beans, oats and fruit, which our class material encourages. And at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'll keep: less added sugar, and more vegetables and protein.");
 
   // 12. References
   pres.addSection({ title: "References" });
