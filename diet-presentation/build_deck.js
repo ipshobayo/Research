@@ -148,17 +148,22 @@ async function icon(Comp, color) {
   // 6. Scoreboard
   s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
   s.addText("How close did I get?", { placeholder: "title" });
-  s.addChart([
-    { type: pres.ChartType.bar, data: [{ name: "My carbs (g, estimate)", labels: ["Day 1", "Day 2", "Day 3"], values: [110, 115, 65] }], options: { chartColors: [HEX.accent1], barGapWidthPct: 70 } },
-    { type: pres.ChartType.line, data: [{ name: "Diet limit (100 g)", labels: ["Day 1", "Day 2", "Day 3"], values: [100, 100, 100] }], options: { chartColors: [HEX.dk1], lineSize: 2, lineDash: "dash", lineDataSymbol: "none", showValue: false } },
-  ], {
-    x: 0.6, y: 1.5, w: 7.6, h: 5.2,
-    showValue: true, dataLabelPosition: "outEnd", dataLabelFontSize: 14, dataLabelColor: HEX.dk1, dataLabelFontFace: "+mn-lt",
+  // Plain bar chart (a combined bar + line chart made PowerPoint ask to repair the file).
+  // The 100 g limit is drawn as a dashed line over a fixed plot area.
+  const CH = { x: 0.6, y: 1.5, w: 7.6, h: 5.2 }, PL = { x: 0.04, y: 0.06, w: 0.92, h: 0.82 }, VMAX = 140;
+  s.addChart(pres.ChartType.bar, [{ name: "My carbs (g, estimate)", labels: ["Day 1", "Day 2", "Day 3"], values: [110, 115, 65] }], {
+    ...CH, layout: PL,
+    chartColors: [HEX.accent1, HEX.accent1, HEX.accent2], barGapWidthPct: 70,
+    showValue: true, dataLabelPosition: "outEnd", dataLabelFontSize: 16, dataLabelFontBold: true, dataLabelColor: HEX.dk1, dataLabelFontFace: "+mn-lt",
+    dataLabelFormatCode: '0" g"',
     catAxisLabelColor: HEX.dk1, catAxisLabelFontSize: 14, catAxisLabelFontFace: "+mn-lt",
-    valAxisHidden: true, valAxisMaxVal: 140, valAxisMinVal: 0, valGridLine: { style: "none" }, catGridLine: { style: "none" },
-    showLegend: true, legendPos: "b", legendFontSize: 13, legendColor: HEX.dk1, legendFontFace: "+mn-lt",
+    valAxisHidden: true, valAxisMaxVal: VMAX, valAxisMinVal: 0, valGridLine: { style: "none" }, catGridLine: { style: "none" },
+    showLegend: false,
     objectName: "Carbs by day chart",
   });
+  const limY = CH.y + CH.h * (PL.y + PL.h * (1 - 100 / VMAX));
+  s.addShape(pres.ShapeType.line, { x: CH.x + CH.w * PL.x, y: limY, w: CH.w * PL.w, h: 0, line: { color: HEX.dk1, width: 2, dashType: "dash" }, objectName: "Limit line" });
+  tb(s, "100 g limit", { x: CH.x + CH.w * (PL.x + PL.w) - 1.6, y: limY - 0.4, w: 1.6, h: 0.35, align: "right", fontSize: 13, bold: true, color: C.text1, objectName: "Limit label" });
   tb(s, "1 of 3", { x: 8.8, y: 1.7, w: 4.0, h: 1.2, fontSize: 66, bold: true, fontFace: "Cambria", color: C.accent1, objectName: "Score" });
   tb(s, "days under the limit", { x: 8.8, y: 2.95, w: 4.0, h: 0.4, fontSize: 18, color: C.text1, objectName: "Score label" });
   tb(s, "The one day I made it, Day 3, was built around protein and vegetables. Every other day, a plate of rice or yam took me over.", { x: 8.8, y: 3.8, w: 3.95, h: 2.0, fontSize: 17, color: C.accent5, objectName: "Score note" });
