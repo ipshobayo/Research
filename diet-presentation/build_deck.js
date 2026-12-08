@@ -186,7 +186,7 @@ async function icon(Comp, color) {
     circleIcon(s, ic.cal, 0.8, 5.87, 0.6, C.accent1, `Day ${d}`);
     s.addText([{ text: "Carbs that day: ", options: { bold: true, color: C.accent1 } }, { text: "[about __ g]    ", options: {} }, { text: "How I felt: ", options: { bold: true, color: C.accent1 } }, { text: "[hunger, energy, mood]", options: {} }],
       { x: 1.6, y: 5.75, w: 10.9, h: 0.85, fontSize: 16, color: C.text1, valign: "middle", margin: 0, isTextBox: true, objectName: `Day ${d} window text` });
-    s.addText(d === 3 ? "Photos: author's own meals, [dates]. [Moin moin photo: yours, or give its source]" : "Photos: author's own meals, [dates].", { x: 0.6, y: 6.85, w: 8, h: 0.35, fontSize: 10, italic: true, color: C.accent5, margin: 0, isTextBox: true, objectName: `Day ${d} photo credit` });
+    s.addText("Photos: author's own meals, [dates].", { x: 0.6, y: 6.85, w: 8, h: 0.35, fontSize: 10, italic: true, color: C.accent5, margin: 0, isTextBox: true, objectName: `Day ${d} photo credit` });
     s.addNotes(`Day ${d}. I skipped breakfast again. [Describe each meal in the photos, roughly how many carbs, and how you felt that day.]`);
   }
 
