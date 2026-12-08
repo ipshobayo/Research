@@ -10,6 +10,8 @@ const fs = require("fs");
 const path = require("path");
 const PHOTO_DIR = "/home/user/Research/diet-presentation/photos/clean";
 // photo: file in PHOTO_DIR (empty frame until it exists); null = no photo was taken
+// rough carb estimates (g) from typical portions
+const CARBS = { 1: "about 110 g", 2: "about 180 g", 3: "about 65 g" };
 const DAYS = {
   1: [
     { caption: "Chicken Caesar salad", photo: "day1_chicken_caesar.jpg" },
@@ -157,7 +159,7 @@ async function icon(Comp, color) {
     [rowLbl("Meal 2"), DAYS[1][1].caption, DAYS[2][1].caption, DAYS[3][1].caption],
     [rowLbl("Meal 3"), "\u2014", DAYS[2][2].caption, "\u2014"],
     [rowLbl("Snacks / drinks"), "[ ]", "[ ]", "[ ]"],
-    [rowLbl("Approx. carbs"), "[__ g]", "[__ g]", "[__ g]"],
+    [rowLbl("Approx. carbs (estimate)"), CARBS[1], CARBS[2], CARBS[3]],
   ], {
     x: 0.6, y: 1.5, w: 12.15, colW: [2.25, 3.3, 3.3, 3.3], rowH: [0.55, 0.65, 0.85, 0.85, 0.85, 0.75, 0.65],
     fontSize: 14, color: C.text1, valign: "middle", margin: 0.1,
@@ -184,7 +186,7 @@ async function icon(Comp, color) {
     });
     card(s, 0.6, 5.75, 12.15, 0.85, C.background2, `Day ${d} window card`);
     circleIcon(s, ic.cal, 0.8, 5.87, 0.6, C.accent1, `Day ${d}`);
-    s.addText([{ text: "Carbs that day: ", options: { bold: true, color: C.accent1 } }, { text: "[about __ g]    ", options: {} }, { text: "How I felt: ", options: { bold: true, color: C.accent1 } }, { text: "[hunger, energy, mood]", options: {} }],
+    s.addText([{ text: "Carbs that day (my estimate): ", options: { bold: true, color: C.accent1 } }, { text: CARBS[d], options: {} }, { text: "    Diet target: ", options: { bold: true, color: C.accent1 } }, { text: "20 to 100 g", options: {} }],
       { x: 1.6, y: 5.75, w: 10.9, h: 0.85, fontSize: 16, color: C.text1, valign: "middle", margin: 0, isTextBox: true, objectName: `Day ${d} window text` });
     s.addText("Photos: author's own meals, [dates].", { x: 0.6, y: 6.85, w: 8, h: 0.35, fontSize: 10, italic: true, color: C.accent5, margin: 0, isTextBox: true, objectName: `Day ${d} photo credit` });
     s.addNotes(`Day ${d}. I skipped breakfast again. [Describe each meal in the photos, roughly how many carbs, and how you felt that day.]`);
@@ -198,12 +200,11 @@ async function icon(Comp, color) {
   s.addText(bulletRuns([
     "I skipped breakfast every day. That isn't part of the diet, but it cut out a carb-heavy meal",
     "Low-carb wins: chicken Caesar salad, grilled chicken salad, moin moin (protein and fiber), broccoli",
-    "Hard part: my everyday foods are carbs. Pounded yam and rice showed up every day, and the a\u00e7a\u00ed bowl was mostly fruit sugar",
-    "[Hunger: was skipping breakfast hard? Cravings?]",
-    "[Energy, focus and mood; any headaches or tiredness?]",
-    "[Did it get easier by day 3? Any change on the scale?]",
+    "I got hungry. Even when I was full, I wasn't satisfied; I kept wanting my usual carbs",
+    "As a Yoruba Nigerian, most of my meals are built on carbs: rice, yam, pounded yam. Only Day 3 came close to the target",
+    "It clashed with my own heart-health habits: cutting carbs meant more meat and soups made with red palm oil, which is high in saturated fat and which I usually limit",
   ]), { x: 1.9, y: 1.8, w: 10.5, h: 4.7, fontSize: 18, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 12, isTextBox: true, objectName: "Experience list" });
-  s.addNotes("I'll be honest: this was hard for me. I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, which is a bean pudding with protein and fiber, and the broccoli with my stew. But the foods I eat every day are carbs, so pounded yam and rice showed up every single day, and the acai bowl was mostly fruit sugar. [Add how you felt: hunger, cravings, energy, mood, whether it got easier, any change on the scale.] My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.");
+  s.addNotes("I'll be honest: I didn't like this plan. I skipped breakfast every day, which isn't part of the diet but did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, and broccoli. But I got hungry, and even when I was full I wasn't satisfied; I kept wanting my usual carbs. As a Yoruba Nigerian, most of my meals are built on carbs, like rice, yam and pounded yam. By my estimates only Day 3 came close to the diet's target. It also clashed with habits I already had. I normally limit soups made with red palm oil, because palm oil is high in saturated fat, which raises LDL cholesterol. Cutting carbs pushed me toward more meat and more of those soups.");
 
   // 8. Claims
   pres.addSection({ title: "Claims" });
@@ -276,14 +277,14 @@ async function icon(Comp, color) {
   s = pres.addSlide({ masterName: "Title Dark", sectionTitle: "Verdict" });
   s.addText("Verdict: thumbs down", { placeholder: "title" });
   s.addText(bulletRuns([
-    t("Hard to stick with: my cultural staples are carbs, and adherence matters most", "2"),
-    t("Strict versions cut fiber-rich foods like beans, oats and fruit", "5,6"),
+    "Left me hungry: full, but never satisfied (personal trial)",
+    t("Doesn't fit my Yoruba food culture, and adherence matters most", "2"),
+    t("Pushed me toward saturated fat, against my cholesterol goals", "6"),
     t("No better than low fat at 12 months; weight loss comes from calories", "2,8"),
-    "What I'll keep: less added sugar, more vegetables and protein",
   ]), { placeholder: "body", paraSpaceAfter: 6 });
   s.addShape(pres.ShapeType.ellipse, { x: 9.6, y: 1.9, w: 3.0, h: 3.0, fill: { color: C.accent2 }, line: { color: C.accent2 }, objectName: "Verdict circle" });
   s.addImage({ data: ic.down, x: 10.35, y: 2.75, w: 1.5, h: 1.5, objectName: "Thumbs down icon" });
-  s.addNotes("My verdict is thumbs down. First, it's hard to stick with. My cultural staples are carbs, and adherence is the biggest predictor of success. Second, the strict versions cut fiber-rich foods like beans, oats and fruit, which our class material encourages. Third, at 12 months it does no better than low fat, because weight loss comes down to calories. What I'll keep: less added sugar, and more vegetables and protein. Thank you. I'm happy to take questions.");
+  s.addNotes("My verdict is thumbs down. First, it left me hungry: I was full but never satisfied. Second, it doesn't fit my Yoruba food culture, which is built on carbs, and the research says sticking with a diet is what matters most. Third, it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. And at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'll keep: less added sugar, and more vegetables and protein.");
 
   // 12. References
   pres.addSection({ title: "References" });

@@ -2,7 +2,7 @@
 
 **Target length:** about 6 minutes. Times are approximate. The same text is in each slide's speaker notes.
 **Before class:**
-1. Fill in every **[bracket]**: your name and ID, snacks and carbs on slide 3, and how you felt.
+1. Fill in every **[bracket]**: your name and ID, snacks on slide 3, and the photo dates.
 2. Any meal photos still missing go in the empty frames on slides 4 to 6. Drag each photo in, then delete the frame.
 3. Copy `Living_Low_Carb.pptx` to your jump drive.
 
@@ -26,23 +26,23 @@ Here's an overview of my three days. I skipped breakfast every day, so I only at
 
 ## Slides 4 to 6: What I ate, Days 1 to 3 (1:20 to 2:20) *(Experience: 10 points)*
 
-About 20 seconds per day. Say roughly how many carbs it was and how you felt.
+About 20 seconds per day. The carb numbers are my rough estimates from typical portions; say "about".
 
-- **Day 1:** "I skipped breakfast. I had a chicken Caesar salad, which fit the diet well, and then pounded yam with egusi soup. Pounded yam is almost all carbohydrate. That day I felt [ ]."
-- **Day 2:** "I skipped breakfast again. I had an açaí bowl with banana, coconut and chia. It looks healthy, but it's mostly fruit sugar. Then a grain bowl with chickpeas, chicken, vegetables and brown rice, and chicken stew with rice and broccoli. The protein and vegetables fit the diet; the rice didn't. I felt [ ]."
-- **Day 3:** "I had a grilled chicken salad with a fruit cup, my most low-carb meal, and moin moin, a steamed bean pudding with protein and fiber. By day 3 I felt [ ]."
+- **Day 1 (about 110 g):** "I skipped breakfast. I had a chicken Caesar salad, which fit the diet well, and then pounded yam with egusi soup. Pounded yam is almost all carbohydrate, so I went over the 100-gram limit with one meal."
+- **Day 2 (about 180 g):** "Day 2 was my worst. I had an açaí bowl with banana, coconut and chia. It looks healthy, but it's mostly fruit sugar. Then a grain bowl with chickpeas, chicken and brown rice, and chicken stew with rice and broccoli. That was about 180 grams, nearly double the limit."
+- **Day 3 (about 65 g):** "Day 3 was my best. I had a grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. That was the only day I stayed under 100 grams."
 
 ## Slide 7: My experience (2:20 to 3:00)
 
-I'll be honest: this was hard for me.
+I'll be honest: I didn't like this plan.
 
-I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, which is a bean pudding with protein and fiber, and the broccoli with my stew.
+I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin and broccoli.
 
-But the foods I eat every day are carbs. Pounded yam and rice showed up every single day, and the açaí bowl was mostly fruit sugar.
+But I got hungry. Even when I was full, I wasn't satisfied. I kept wanting my usual carbs.
 
-[Add how you felt: hunger, cravings, energy, mood, whether it got easier, and any change on the scale.]
+I'm a Yoruba Nigerian, and most of our meals are built on carbs: rice, yam, pounded yam. Only Day 3 came close to the diet's target.
 
-My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.
+It also clashed with habits I already had. I normally limit soups made with red palm oil. Palm oil has no cholesterol itself, because it's a plant oil, but it's very high in saturated fat, which raises LDL cholesterol. Cutting carbs pushed me toward more meat and more of those soups.
 
 ## Slide 8: Claims made by the diet (3:00 to 4:00) *(Claims: 5 points)*
 
@@ -72,7 +72,10 @@ The diet makes five main claims.
 
 My verdict is **thumbs down**.
 
-First, it's hard to stick with. My cultural staples are carbs, and adherence is the biggest predictor of success. Second, the strict versions cut fiber-rich foods like beans, oats and fruit, which our class material encourages. Third, at 12 months it does no better than low fat, because weight loss comes down to calories.
+- **It left me hungry.** I was full but never satisfied.
+- **It doesn't fit my food culture.** Yoruba meals are built on carbs, and research shows that sticking with a diet matters more than which diet it is.
+- **It pushed me toward saturated fat** from meat and palm-oil soups. That works against my own cholesterol goals and the Dietary Guidelines' limit of under 10% of calories.
+- **It's no better long term.** At 12 months, low carb does no better than low fat, because weight loss comes down to calories.
 
 What I'll keep from it: less added sugar, and more vegetables and protein.
 
@@ -89,4 +92,4 @@ Thank you. I'm happy to take questions.
 ### Delivery tips (10 points for timing)
 - Practice once with a timer. If you run over 7 minutes, shorten slide 8 to three claims. If you run under 5 minutes, say more on the day slides.
 - Don't read the slides. Glance at them and talk to the class.
-- The verdict has to be yours. If you'd rather give it a thumbs up, change slide 11 and this section to match.
+- **If someone asks about palm oil:** it has no cholesterol (only animal foods do), but it's about half saturated fat, and saturated fat is what raises blood LDL cholesterol.
