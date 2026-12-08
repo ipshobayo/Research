@@ -1,6 +1,38 @@
 {
-  "day1_pounded_yam_egusi.jpg": [0.0, 0.10, 1.0, 0.6625],
-  "day1_chicken_caesar.jpg": [0.03, 0.27, 0.97, 0.80],
-  "day2_grain_bowl.jpg": [0.0, 0.13, 1.0, 0.6925],
-  "day2_chicken_stew.jpg": [0.0, 0.25, 1.0, 0.8125]
+  "day1_pounded_yam_egusi.jpg": [
+    0.0,
+    0.1,
+    1.0,
+    0.6625
+  ],
+  "day1_chicken_caesar.jpg": [
+    0.03,
+    0.27,
+    0.97,
+    0.8
+  ],
+  "day2_grain_bowl.jpg": [
+    0.0,
+    0.13,
+    1.0,
+    0.6925
+  ],
+  "day2_chicken_stew.jpg": [
+    0.0,
+    0.25,
+    1.0,
+    0.8125
+  ],
+  "day3_chicken_salad.jpg": [
+    0.06,
+    0.1,
+    0.99,
+    0.97
+  ],
+  "day3_moin_moin.webp": [
+    0.1,
+    0.0,
+    0.88,
+    1.0
+  ]
 }

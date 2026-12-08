@@ -22,7 +22,7 @@ const DAYS = {
   ],
   3: [
     { caption: "Grilled chicken salad with a fruit cup", photo: "day3_chicken_salad.jpg" },
-    { caption: "[Meal 2: what it was]", photo: "day3_meal2.jpg" },
+    { caption: "Moin moin (bean pudding)", photo: "day3_moin_moin.jpg" },
   ],
 };
 const THEME = {
@@ -186,7 +186,7 @@ async function icon(Comp, color) {
     circleIcon(s, ic.cal, 0.8, 5.87, 0.6, C.accent1, `Day ${d}`);
     s.addText([{ text: "Carbs that day: ", options: { bold: true, color: C.accent1 } }, { text: "[about __ g]    ", options: {} }, { text: "How I felt: ", options: { bold: true, color: C.accent1 } }, { text: "[hunger, energy, mood]", options: {} }],
       { x: 1.6, y: 5.75, w: 10.9, h: 0.85, fontSize: 16, color: C.text1, valign: "middle", margin: 0, isTextBox: true, objectName: `Day ${d} window text` });
-    s.addText("Photos: author's own meals, [dates].", { x: 0.6, y: 6.85, w: 8, h: 0.35, fontSize: 10, italic: true, color: C.accent5, margin: 0, isTextBox: true, objectName: `Day ${d} photo credit` });
+    s.addText(d === 3 ? "Photos: author's own meals, [dates]. [Moin moin photo: yours, or give its source]" : "Photos: author's own meals, [dates].", { x: 0.6, y: 6.85, w: 8, h: 0.35, fontSize: 10, italic: true, color: C.accent5, margin: 0, isTextBox: true, objectName: `Day ${d} photo credit` });
     s.addNotes(`Day ${d}. I skipped breakfast again. [Describe each meal in the photos, roughly how many carbs, and how you felt that day.]`);
   }
 
@@ -197,13 +197,13 @@ async function icon(Comp, color) {
   circleIcon(s, ic.heart, 0.9, 1.8, 0.7, C.accent1, "Experience");
   s.addText(bulletRuns([
     "I skipped breakfast every day. That isn't part of the diet, but it cut out a carb-heavy meal",
-    "Low-carb wins: chicken Caesar salad, grilled chicken salad, the protein and vegetables in my grain bowl, broccoli",
+    "Low-carb wins: chicken Caesar salad, grilled chicken salad, moin moin (protein and fiber), broccoli",
     "Hard part: my everyday foods are carbs. Pounded yam and rice showed up every day, and the a\u00e7a\u00ed bowl was mostly fruit sugar",
     "[Hunger: was skipping breakfast hard? Cravings?]",
     "[Energy, focus and mood; any headaches or tiredness?]",
     "[Did it get easier by day 3? Any change on the scale?]",
   ]), { x: 1.9, y: 1.8, w: 10.5, h: 4.7, fontSize: 18, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 12, isTextBox: true, objectName: "Experience list" });
-  s.addNotes("I'll be honest: this was hard for me. I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, the chicken and vegetables in my grain bowl, and the broccoli with my stew. But the foods I eat every day are carbs, so pounded yam and rice showed up every single day, and the acai bowl was mostly fruit sugar. [Add how you felt: hunger, cravings, energy, mood, whether it got easier, any change on the scale.] My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.");
+  s.addNotes("I'll be honest: this was hard for me. I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, which is a bean pudding with protein and fiber, and the broccoli with my stew. But the foods I eat every day are carbs, so pounded yam and rice showed up every single day, and the acai bowl was mostly fruit sugar. [Add how you felt: hunger, cravings, energy, mood, whether it got easier, any change on the scale.] My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.");
 
   // 8. Claims
   pres.addSection({ title: "Claims" });

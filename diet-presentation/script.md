@@ -30,13 +30,13 @@ About 20 seconds per day. Say roughly how many carbs it was and how you felt.
 
 - **Day 1:** "I skipped breakfast. I had a chicken Caesar salad, which fit the diet well, and then pounded yam with egusi soup. Pounded yam is almost all carbohydrate. That day I felt [ ]."
 - **Day 2:** "I skipped breakfast again. I had an açaí bowl with banana, coconut and chia. It looks healthy, but it's mostly fruit sugar. Then a grain bowl with chickpeas, chicken, vegetables and brown rice, and chicken stew with rice and broccoli. The protein and vegetables fit the diet; the rice didn't. I felt [ ]."
-- **Day 3:** "I had a grilled chicken salad with a fruit cup, which was my most low-carb meal, then [meal 2]. By day 3 I felt [ ]."
+- **Day 3:** "I had a grilled chicken salad with a fruit cup, my most low-carb meal, and moin moin, a steamed bean pudding with protein and fiber. By day 3 I felt [ ]."
 
 ## Slide 7: My experience (2:20 to 3:00)
 
 I'll be honest: this was hard for me.
 
-I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, the chicken and vegetables in my grain bowl, and the broccoli with my stew.
+I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, which is a bean pudding with protein and fiber, and the broccoli with my stew.
 
 But the foods I eat every day are carbs. Pounded yam and rice showed up every single day, and the açaí bowl was mostly fruit sugar.
 
