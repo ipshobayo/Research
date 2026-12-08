@@ -6,6 +6,24 @@ const fa = require("react-icons/fa");
 const { applyTheme } = require("/root/.claude/skills/synced/2e12ce6f-91f7-4a9d-b0a8-3f2aed8499c7_3b13abfd-4169-4c7b-bd99-bb694e978893/pptx/scripts/apply_theme.js");
 
 const OUT = process.argv[2];
+const fs = require("fs");
+const path = require("path");
+const PHOTO_DIR = "/home/user/Research/diet-presentation/photos/clean";
+// photo: file in PHOTO_DIR (empty frame until it exists); null = no photo was taken
+const DAYS = {
+  1: [
+    { caption: "Chicken Caesar salad", photo: "day1_chicken_caesar.jpg" },
+    { caption: "Pounded yam with egusi soup", photo: "day1_pounded_yam_egusi.jpg" },
+  ],
+  2: [
+    { caption: "Moin moin (bean pudding)", photo: null },
+    { caption: "Jollof rice with chicken, plantain and pasta", photo: "day2_jollof_rice.jpg" },
+  ],
+  3: [
+    { caption: "Grilled chicken salad with a fruit cup", photo: "day3_chicken_salad.jpg" },
+    { caption: "Chicken stew with rice and broccoli", photo: "day3_chicken_stew.jpg" },
+  ],
+};
 const THEME = {
   name: "Living Low Carb",
   headFontFace: "Cambria",
@@ -60,8 +78,7 @@ async function icon(Comp, color) {
     ],
   });
   pres.defineSlideMaster({ title: "Content", background: { color: C.background1 }, slideNumber: slideNum, objects: [titlePh] });
-  const dayPics = [0, 1, 2].map((i) => ({ placeholder: { options: { name: "photo" + (i + 1), type: "pic", x: 0.6 + i * 4.15, y: 1.5, w: 3.85, h: 3.2, color: C.accent5 }, text: "Meal photo" } }));
-  pres.defineSlideMaster({ title: "Day Photos", background: { color: C.background1 }, slideNumber: slideNum, objects: [titlePh, ...dayPics] });
+  pres.defineSlideMaster({ title: "Day Photos", background: { color: C.background1 }, slideNumber: slideNum, objects: [titlePh] });
 
   const ic = {
     leaf: await icon(fa.FaLeaf, HEX.lt1), down: await icon(fa.FaThumbsDown, HEX.lt1), cal: await icon(fa.FaCalendarDay, HEX.lt1),
@@ -135,8 +152,8 @@ async function icon(Comp, color) {
   s.addTable([
     [hdr(""), hdr("Day 1"), hdr("Day 2"), hdr("Day 3")],
     [rowLbl("Morning"), skip, { ...skip }, { ...skip }],
-    [rowLbl("Lunch"), "[ ]", "[ ]", "[ ]"],
-    [rowLbl("Dinner"), "[ ]", "[ ]", "[ ]"],
+    [rowLbl("Meal 1"), DAYS[1][0].caption, DAYS[2][0].caption, DAYS[3][0].caption],
+    [rowLbl("Meal 2"), DAYS[1][1].caption, DAYS[2][1].caption, DAYS[3][1].caption],
     [rowLbl("Snacks / drinks"), "[ ]", "[ ]", "[ ]"],
     [rowLbl("Approx. carbs"), "[__ g]", "[__ g]", "[__ g]"],
   ], {
@@ -144,20 +161,25 @@ async function icon(Comp, color) {
     fontSize: 14, color: C.text1, valign: "middle", margin: 0.1,
     border: { type: "solid", pt: 0.75, color: HEX.lt2 }, fill: { color: C.background1 }, objectName: "Meal plan table",
   });
-  s.addText("Meals I photographed: oats with almond milk, moin moin, grilled chicken salad, chicken Caesar salad, grain bowl, chicken stew with rice and broccoli, jollof rice with chicken and plantain, fried rice, rice with beef, pounded yam with egusi soup, a\u00e7a\u00ed bowl, homemade cake",
-    { x: 0.6, y: 6.5, w: 11.5, h: 0.5, fontSize: 11, italic: true, color: C.accent5, margin: 0, isTextBox: true, objectName: "Meal list hint" });
-  s.addNotes("Here's an overview of my three days. I skipped breakfast every day, so I ate lunch, dinner and snacks. [Walk through the table briefly; the next three slides show the photos.] (Delete the grey hint line at the bottom once the table is filled in.)");
+  s.addNotes("Here's an overview of my three days. I skipped breakfast every day, so I ate lunch, dinner and snacks. [Walk through the table briefly; the next three slides show the photos.]");
 
   // 4-6. Day photo slides
   for (const d of [1, 2, 3]) {
     s = pres.addSlide({ masterName: "Day Photos", sectionTitle: "My experience" });
     s.addText("What I ate: Day " + d, { placeholder: "title" });
-    for (let i = 0; i < 3; i++) {
-      const fx = 0.6 + i * 4.15;
-      card(s, fx, 1.5, 3.85, 3.2, C.background2, `Day ${d} frame ${i + 1}`);
-      s.addText("Click the picture icon to add a photo, then delete this frame", { x: fx + 0.3, y: 1.8, w: 3.25, h: 2.6, fontSize: 12, color: C.accent5, align: "center", valign: "middle", margin: 0, isTextBox: true, objectName: `Day ${d} hint ${i + 1}` });
-      s.addText(`[Meal ${i + 1}: what it was]`, { x: fx, y: 4.85, w: 3.85, h: 0.7, fontSize: 14, color: C.text1, valign: "top", margin: 0, isTextBox: true, objectName: `Day ${d} caption ${i + 1}` });
-    }
+    const meals = DAYS[d];
+    const SZ = 3.3, GAP = 0.5, total = meals.length * SZ + (meals.length - 1) * GAP;
+    meals.forEach((m, i) => {
+      const fx = (13.333 - total) / 2 + i * (SZ + GAP);
+      const photo = m.photo && path.join(PHOTO_DIR, m.photo);
+      if (photo && fs.existsSync(photo)) {
+        s.addImage({ path: photo, x: fx, y: 1.45, w: SZ, h: SZ, rounding: false, altText: m.caption, objectName: `Day ${d} photo ${i + 1}` });
+      } else {
+        card(s, fx, 1.45, SZ, SZ, C.background2, `Day ${d} frame ${i + 1}`);
+        s.addText(m.photo === null ? "No photo" : "Drag a photo here, then delete this frame", { x: fx + 0.3, y: 1.75, w: SZ - 0.6, h: SZ - 0.6, fontSize: 12, color: C.accent5, align: "center", valign: "middle", margin: 0, isTextBox: true, objectName: `Day ${d} hint ${i + 1}` });
+      }
+      s.addText(m.caption, { x: fx, y: 4.85, w: SZ, h: 0.7, fontSize: 15, color: C.text1, align: "center", valign: "top", margin: 0, isTextBox: true, objectName: `Day ${d} caption ${i + 1}` });
+    });
     card(s, 0.6, 5.75, 12.15, 0.85, C.background2, `Day ${d} window card`);
     circleIcon(s, ic.cal, 0.8, 5.87, 0.6, C.accent1, `Day ${d}`);
     s.addText([{ text: "Carbs that day: ", options: { bold: true, color: C.accent1 } }, { text: "[about __ g]    ", options: {} }, { text: "How I felt: ", options: { bold: true, color: C.accent1 } }, { text: "[hunger, energy, mood]", options: {} }],
@@ -173,13 +195,13 @@ async function icon(Comp, color) {
   circleIcon(s, ic.heart, 0.9, 1.8, 0.7, C.accent1, "Experience");
   s.addText(bulletRuns([
     "I skipped breakfast every day. That isn't part of the diet, but it cut out a carb-heavy meal",
-    "Low-carb wins: chicken salads, moin moin (protein and fiber), chicken stew with broccoli",
-    "Hard part: my everyday foods are carbs. Jollof rice, fried rice, pounded yam and plantain kept creeping in, plus an a\u00e7a\u00ed bowl and cake",
+    "Low-carb wins: chicken Caesar salad, grilled chicken salad, moin moin (protein and fiber), broccoli",
+    "Hard part: my everyday foods are carbs. Pounded yam, jollof rice, plantain, pasta and white rice showed up every day",
     "[Hunger: was skipping breakfast hard? Cravings?]",
     "[Energy, focus and mood; any headaches or tiredness?]",
     "[Did it get easier by day 3? Any change on the scale?]",
   ]), { x: 1.9, y: 1.8, w: 10.5, h: 4.7, fontSize: 18, color: C.text1, valign: "top", margin: 0, paraSpaceAfter: 12, isTextBox: true, objectName: "Experience list" });
-  s.addNotes("I'll be honest: this was hard for me. I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were chicken salads, moin moin, and chicken stew with broccoli. But the foods I eat every day are carbs, so jollof rice, fried rice, pounded yam and plantain kept creeping in, plus an acai bowl and some cake. [Add how you felt: hunger, cravings, energy, mood, whether it got easier, any change on the scale.] My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.");
+  s.addNotes("I'll be honest: this was hard for me. I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, and the broccoli with my stew. But the foods I eat every day are carbs, so pounded yam, jollof rice, plantain, pasta and white rice showed up every single day. [Add how you felt: hunger, cravings, energy, mood, whether it got easier, any change on the scale.] My biggest lesson: a diet has to fit your culture and your routine, and this one fought both.");
 
   // 8. Claims
   pres.addSection({ title: "Claims" });

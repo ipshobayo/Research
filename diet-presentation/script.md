@@ -2,10 +2,9 @@
 
 **Target length:** about 6 minutes. Times are approximate. The same text is in each slide's speaker notes.
 **Before class:**
-1. Fill in every **[bracket]**: your name and ID, the table on slide 3, the photo captions, and how you felt.
-2. Add your meal photos to slides 4 to 6. Click the picture icon in each frame.
-3. Delete the grey hint line at the bottom of slide 3.
-4. Copy `Living_Low_Carb.pptx` to your jump drive.
+1. Fill in every **[bracket]**: your name and ID, snacks and carbs on slide 3, and how you felt.
+2. Any meal photos still missing go in the empty frames on slides 4 to 6. Drag each photo in, then delete the frame.
+3. Copy `Living_Low_Carb.pptx` to your jump drive.
 
 ---
 
@@ -27,20 +26,19 @@ Here's an overview of my three days. I skipped breakfast every day, so I only at
 
 ## Slides 4 to 6: What I ate, Days 1 to 3 (1:20 to 2:20) *(Experience: 10 points)*
 
-About 20 seconds per day. For each day, describe:
-- each meal in the photos;
-- roughly how many carbs that was;
-- how you felt that day.
+About 20 seconds per day. Say roughly how many carbs it was and how you felt.
 
-Example for one day: "Day 2, I skipped breakfast again. Lunch was a grilled chicken salad with greens and pumpkin seeds, which fit the diet well. Dinner was jollof rice with chicken and plantain, which definitely didn't. By the evening I felt [ ]."
+- **Day 1:** "I skipped breakfast. I had a chicken Caesar salad, which fit the diet well, and then pounded yam with egusi soup. Pounded yam is almost all carbohydrate. That day I felt [ ]."
+- **Day 2:** "I skipped breakfast again. I had moin moin, a bean pudding with protein and fiber, and then jollof rice with chicken, plantain and pasta. That's three carb foods on one plate. I felt [ ]."
+- **Day 3:** "I had a grilled chicken salad with a fruit cup, then chicken stew with rice and broccoli. The salad and broccoli fit the diet; the rice didn't. By day 3 I felt [ ]."
 
 ## Slide 7: My experience (2:20 to 3:00)
 
 I'll be honest: this was hard for me.
 
-I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were chicken salads, moin moin, and chicken stew with broccoli.
+I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin, and the broccoli with my stew.
 
-But the foods I eat every day are carbs. Jollof rice, fried rice, pounded yam and plantain kept creeping in, plus an açaí bowl and some cake.
+But the foods I eat every day are carbs. Pounded yam, jollof rice, plantain, pasta and white rice showed up every single day.
 
 [Add how you felt: hunger, cravings, energy, mood, whether it got easier, and any change on the scale.]
 
