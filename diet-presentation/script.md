@@ -1,96 +1,71 @@
-# Living Low Carb: Speaker Script (HLTH 640)
+# Can a Yoruba girl quit carbs? Speaker script (HLTH 640)
 
-**Target length:** about 6 minutes. Times are approximate. The same text is in each slide's speaker notes.
+**Length:** about 6½ minutes at a relaxed pace. The same text is in each slide's speaker notes.
+
 **Before class:**
-1. Fill in every **[bracket]**: your name, student ID and the photo dates.
-2. Any meal photos still missing go in the empty frames on slides 4 to 6. Drag each photo in, then delete the frame.
+1. Fill in your name and student ID on slide 1.
+2. Fill in the photo dates at the bottom of slides 3 to 5.
 3. Copy `Living_Low_Carb.pptx` to your jump drive.
+
+**How to tell it:** this is a story, not a report. Look at the class, not the slides, and pause after the opening question and after "Thumbs down."
 
 ---
 
-## Slide 1: Title (0:00 to 0:15)
+## Slide 1: Can a Yoruba girl quit carbs? (0:00–0:20)
 
-Hi, I'm [name]. For my diet project I tried **Living Low Carb** for three days. I'll explain what the diet is, how my three days went, what the diet claims, whether the evidence backs those claims up, and my verdict.
+Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name], and this is what happened over three days.
 
-## Slide 2: What is Living Low Carb? (0:15 to 1:00) *(Diet description: 10 points)*
+## Slide 2: The plan: find your carb limit and stay under it (0:20–1:05)
 
-Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. Instead of one fixed menu, he reviews the popular low-carb diets, like Atkins, South Beach and the Zone, and says each person should find their own carb level.
+Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He looked at Atkins, South Beach, the Zone and others, and says each person should find their own carb level, anywhere from about 20 grams a day on the strict end to about 100 on the moderate end. For comparison, the RDA is 130 grams, the amount set to cover the brain's daily need for glucose. You eat chicken, fish, eggs, vegetables, nuts and healthy fats. You limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was to stay under 100 grams a day. I also skipped breakfast every day. That isn't part of the diet, but it cut out one carb-heavy meal.
 
-You eat meat, fish, eggs, non-starchy vegetables, nuts, olive oil, avocado and berries. You limit sugar, white flour, rice, potatoes, soda and processed snacks.
+## Slide 3: Day 1: started strong, then pounded yam happened (1:05–1:35)
 
-The chart shows how big a change that is. A typical American eats around 250 grams of carbs a day, and the RDA is 130 grams. This diet ranges from about 100 grams down to 20.
+Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Then dinner: pounded yam with egusi soup. Pounded yam is almost pure carbohydrate, and that one meal pushed me over my limit. About 110 grams for the day, by my estimate.
 
-## Slide 3: My three days (1:00 to 1:20)
+## Slide 4: Day 2: the “healthy” bowl that wasn't low carb (1:35–2:05)
 
-Here's an overview of my three days. I skipped breakfast every day, so I only ate lunch, dinner and snacks. *(Point to one or two things in the table.)* The next three slides show what I actually ate.
+Day two, I thought I'd found the safe choice: a grain bowl with chickpeas, chicken and vegetables. Healthy, yes. Low carb, no. Brown rice is still rice. Dinner was chicken stew with rice and broccoli. About 115 grams.
 
-## Slides 4 to 6: What I ate, Days 1 to 3 (1:20 to 2:20) *(Experience: 10 points)*
+## Slide 5: Day 3: my one day under the limit (2:05–2:30)
 
-About 20 seconds per day. The carb numbers are my rough estimates from typical portions; say "about".
+Day three was my best. A grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. About 65 grams. The only day I actually stayed on the plan.
 
-- **Day 1 (about 110 g):** "I skipped breakfast. I had a chicken Caesar salad, which fit the diet well, and then pounded yam with egusi soup. Pounded yam is almost all carbohydrate, so I went over the 100-gram limit with one meal."
-- **Day 2 (about 115 g):** "I skipped breakfast again. I had a grain bowl with chickpeas, chicken, vegetables and brown rice, then chicken stew with rice and broccoli. The protein and vegetables fit the diet, but the rice pushed me over 100 grams again."
-- **Day 3 (about 65 g):** "Day 3 was my best. I had a grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. That was the only day I stayed under 100 grams."
+## Slide 6: How close did I get? (2:30–2:50)
 
-## Slide 7: My experience (2:20 to 3:00)
+So, how close did I get? One day out of three under the line. The day I made it was built around protein and vegetables. Every other day, a plate of rice or yam took me over. These are my estimates from typical portion sizes.
 
-I'll be honest: I didn't like this plan.
+## Slide 7: How it felt (2:50–3:35)
 
-I skipped breakfast every day. That isn't part of the diet, but it did cut out one carb-heavy meal. My best low-carb meals were the two chicken salads, moin moin and broccoli.
+Here's the honest part. I was full, but I wasn't satisfied. That actually matches research showing that high-protein diets reduce appetite. My stomach was full; I still wanted my rice. Second, most Yoruba meals are built on carbs, so I was fighting my culture at every meal. Third, it clashed with something I already do for my health. I usually limit soups made with red palm oil, because they're high in saturated fat. Cutting carbs pushed me toward more meat and more of those soups.
 
-But I got hungry. Protein made me physically full, which matches research showing that high-protein diets reduce appetite. But I wasn't satisfied. I kept wanting my usual carbs.
+## Slide 8: The diet's promises vs. the research (3:35–4:35)
 
-I'm a Yoruba Nigerian, and most of our meals are built on carbs: rice, yam, pounded yam. Only Day 3 came close to the diet's target.
+The diet makes five big promises. One: cut carbs, lower insulin, burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so people eat less, but calories still count. Three: fast results in week one. Misleading, because that's mostly water: each gram of glycogen holds about 3 grams of water. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes, though LDL can rise. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.
 
-It also clashed with habits I already had. I normally limit soups made with red palm oil. Palm oil has no cholesterol itself, because it's a plant oil, but it's very high in saturated fat, which raises LDL cholesterol. Cutting carbs pushed me toward more meat and more of those soups.
+## Slide 9: What works, and what doesn't (for me) (4:35–5:15)
 
-## Slide 8: Claims made by the diet (3:00 to 4:00) *(Claims: 5 points)*
+What works: it cuts added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit. It puts more vegetables and protein on the plate. Protein keeps you full. And it can help blood sugar and triglycerides. What doesn't work, at least for me: strict levels fall below the 130-gram RDA and below the AMDR of 45 to 65 percent of calories from carbohydrate. It's hard to reach fiber goals, 25 grams for women and 38 for men, without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.
 
-The diet makes five main claims.
+## Slide 10: Myths I had to unlearn (5:15–5:45)
 
-1. **Cutting carbs lowers insulin and unlocks fat burning.** Insulin does fall. But in a controlled study by Kevin Hall, low carb did not burn more body fat when calories were equal. Partly supported.
-2. **You lose weight without counting calories.** Protein and fat are filling, so people eat less. But calories still count. Partly supported.
-3. **Fast results in the first week.** Misleading. That's mostly water, because each gram of glycogen holds about 3 grams of water.
-4. **Better blood sugar, triglycerides and HDL.** Supported, especially for type 2 diabetes. LDL can rise for some people, though.
-5. **One size doesn't fit all.** Reasonable, but overstated. The DIETFITS study found low carb and low fat gave about the same weight loss after 12 months.
+Here are some myths I had to unlearn. Carbs make you fat: myth; weight gain comes from eating more calories than you burn. The first pounds you lose are fat: myth; that's mostly water and glycogen. On low carb, fat is unlimited: myth; fat has 9 calories per gram. Red palm oil is full of cholesterol: half true. Plant oils have no cholesterol at all, but palm oil is high in saturated fat, which raises LDL cholesterol in your blood. And one truth: the best diet is the one you can stick to.
 
-## Slide 9: Positives and negatives (4:00 to 5:00) *(Positives and negatives using class material: 15 points)*
+## Slide 11: Thumbs down. Not for me. (5:45–6:30)
 
-**Positives:** The diet cuts added sugar and highly processed food, which the 2025–2030 Dietary Guidelines tell us to limit. It's built on whole foods. More protein means more fullness. It helps blood sugar and triglycerides. And it's flexible, with nothing special to buy.
-
-**Negatives:** Strict levels fall below the AMDR of 45 to 65% of calories from carbohydrate, and below the 130-gram RDA. It's hard to meet fiber goals without grains, beans and fruit: 25 grams a day for women and 38 for men. It's easy to overdo saturated fat. Many people get "low-carb flu" at first. And for me, it was hard to fit with cultural staples like rice and yam.
-
-## Slide 10: Myths and facts (5:00 to 5:40) *(Dieting truths and myths: 15 points)*
-
-- **"Carbs make you fat."** Myth. Weight gain comes from eating more calories than you burn, not from one nutrient.
-- **"I lost 5 pounds of fat in 3 days."** Myth. That's mostly glycogen and water.
-- **"On low carb, fat is unlimited."** Myth. Fat has 9 calories per gram.
-- **"Skipping breakfast boosts fat burning."** Myth. Total calories over the day matter more than meal timing.
-- **The best diet is the one you can stick to.** Fact.
-
-## Slide 11: Verdict (5:40 to 6:15)
-
-My verdict is **thumbs down**.
-
-- **It left me hungry.** I was full but never satisfied.
-- **It's hard to stick with.** My cultural staples are carbs, and adherence is the biggest predictor of success.
-- **It pushed me toward saturated fat** from meat and palm-oil soups. That works against my own cholesterol goals and the Dietary Guidelines' limit of under 10% of calories.
-- **The strict versions cut fiber-rich foods** like beans, oats and fruit, which our class material encourages.
-- **It's no better long term.** At 12 months, low carb does no better than low fat, because weight loss comes down to calories.
-
-What I'll keep from it: less added sugar, and more vegetables and protein.
+So, can a Yoruba girl quit carbs? Not on this diet. My verdict is thumbs down. One: it left me full, but never satisfied. Two: I couldn't stick with it, and research says sticking with a diet matters more than which diet it is. Three: it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'm keeping: less added sugar, and more vegetables and protein on my plate.
 
 ## Slide 12: References
 
 Skip over this quickly. The small numbers on the slides match this list.
 
-## Slide 13: Thank you
+## Slide 13: Thank you (6:30)
 
 Thank you. I'm happy to take questions.
 
 ---
 
-### Delivery tips (10 points for timing)
-- Practice once with a timer. If you run over 7 minutes, shorten slide 8 to three claims. If you run under 5 minutes, say more on the day slides.
-- Don't read the slides. Glance at them and talk to the class.
-- **If someone asks about palm oil:** it has no cholesterol (only animal foods do), but it's about half saturated fat, and saturated fat is what raises blood LDL cholesterol.
+### If someone asks
+- **"Is palm oil bad because of cholesterol?"** Palm oil itself has no cholesterol; only animal foods do. But it's high in saturated fat, and saturated fat is what raises blood LDL cholesterol.
+- **"How did you count carbs?"** These are estimates from typical portion sizes, not weighed amounts.
+- **"Would you try it again?"** Not the strict version. I'd keep the parts that worked: less added sugar, more vegetables and protein.
