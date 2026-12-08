@@ -18,7 +18,6 @@ const DAYS = {
   2: [
     { caption: "A\u00e7a\u00ed bowl with banana, coconut and chia", photo: "day2_acai_bowl.jpg" },
     { caption: "Grain bowl: chickpeas, chicken, vegetables, brown rice", photo: "day2_grain_bowl.jpg" },
-    { caption: "Rice with beef", photo: "day2_rice_beef.jpg" },
   ],
   3: [
     { caption: "Grilled chicken salad with a fruit cup", photo: "day3_chicken_salad.jpg" },
@@ -155,11 +154,10 @@ async function icon(Comp, color) {
     [rowLbl("Morning"), skip, { ...skip }, { ...skip }],
     [rowLbl("Meal 1"), DAYS[1][0].caption, DAYS[2][0].caption, DAYS[3][0].caption],
     [rowLbl("Meal 2"), DAYS[1][1].caption, DAYS[2][1].caption, DAYS[3][1].caption],
-    [rowLbl("Meal 3"), "\u2014", DAYS[2][2].caption, "\u2014"],
     [rowLbl("Snacks / drinks"), "[ ]", "[ ]", "[ ]"],
     [rowLbl("Approx. carbs"), "[__ g]", "[__ g]", "[__ g]"],
   ], {
-    x: 0.6, y: 1.5, w: 12.15, colW: [2.25, 3.3, 3.3, 3.3], rowH: [0.55, 0.65, 0.85, 0.85, 0.85, 0.75, 0.65],
+    x: 0.6, y: 1.5, w: 12.15, colW: [2.25, 3.3, 3.3, 3.3], rowH: [0.55, 0.7, 1.0, 1.0, 0.85, 0.7],
     fontSize: 14, color: C.text1, valign: "middle", margin: 0.1,
     border: { type: "solid", pt: 0.75, color: HEX.lt2 }, fill: { color: C.background1 }, objectName: "Meal plan table",
   });
