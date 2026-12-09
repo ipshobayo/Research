@@ -22,18 +22,18 @@ const THEME = {
 const HEX = THEME.colors;
 const WARN = "C0532A"; // terracotta for "limit", "over" and negatives
 const REFS = [
-  "Bowden, J. (2013). Living Low Carb: Controlled-Carbohydrate Eating for Long-Term Weight Loss (rev. ed.). Sterling.",
-  "Gardner, C. D., et al. (2018). Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults (DIETFITS). JAMA, 319(7), 667\u2013679. https://doi.org/10.1001/jama.2018.0245",
-  "Hall, K. D., et al. (2015). Calorie for calorie, dietary fat restriction results in more body fat loss than carbohydrate restriction in people with obesity. Cell Metabolism, 22(3), 427\u2013436. https://doi.org/10.1016/j.cmet.2015.07.021",
-  "Evert, A. B., et al. (2019). Nutrition therapy for adults with diabetes or prediabetes: A consensus report. Diabetes Care, 42(5), 731\u2013754. https://doi.org/10.2337/dci19-0014",
-  "Institute of Medicine. (2005). Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press. https://doi.org/10.17226/10490",
-  "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2026). Dietary Guidelines for Americans, 2025\u20132030. https://www.dietaryguidelines.gov",
-  "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727. https://doi.org/10.1053/j.gastro.2017.01.052",
-  "Leidy, H. J., et al. (2015). The role of protein in weight loss and maintenance. American Journal of Clinical Nutrition, 101(6), 1320S\u20131329S. https://doi.org/10.3945/ajcn.114.084038",
-  "Johnston, B. C., et al. (2014). Comparison of weight loss among named diet programs in overweight and obese adults: A meta-analysis. JAMA, 312(9), 923\u2013933. https://doi.org/10.1001/jama.2014.10397",
   "Banting, W. (1863). Letter on corpulence, addressed to the public. Harrison.",
   "Atkins, R. C. (1972). Dr. Atkins' diet revolution: The high calorie way to stay thin forever. David McKay.",
   "Bowden, J. (2004). Living the low carb life: From Atkins to the Zone, choosing the diet that's right for you. Sterling.",
+  "Bowden, J. (2013). Living Low Carb: Controlled-Carbohydrate Eating for Long-Term Weight Loss (rev. ed.). Sterling.",
+  "Institute of Medicine. (2005). Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press. https://doi.org/10.17226/10490",
+  "Leidy, H. J., et al. (2015). The role of protein in weight loss and maintenance. American Journal of Clinical Nutrition, 101(6), 1320S\u20131329S. https://doi.org/10.3945/ajcn.114.084038",
+  "Hall, K. D., et al. (2015). Calorie for calorie, dietary fat restriction results in more body fat loss than carbohydrate restriction in people with obesity. Cell Metabolism, 22(3), 427\u2013436. https://doi.org/10.1016/j.cmet.2015.07.021",
+  "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727. https://doi.org/10.1053/j.gastro.2017.01.052",
+  "Evert, A. B., et al. (2019). Nutrition therapy for adults with diabetes or prediabetes: A consensus report. Diabetes Care, 42(5), 731\u2013754. https://doi.org/10.2337/dci19-0014",
+  "Gardner, C. D., et al. (2018). Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults (DIETFITS). JAMA, 319(7), 667\u2013679. https://doi.org/10.1001/jama.2018.0245",
+  "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2026). Dietary Guidelines for Americans, 2025\u20132030. https://www.dietaryguidelines.gov",
+  "Johnston, B. C., et al. (2014). Comparison of weight loss among named diet programs in overweight and obese adults: A meta-analysis. JAMA, 312(9), 923\u2013933. https://doi.org/10.1001/jama.2014.10397",
   "King James Bible. (2017). King James Bible Online. https://www.kingjamesbibleonline.org (Original work published 1769)",
 ];
 const t = (text, cite, opts = {}) => {
@@ -88,13 +88,7 @@ async function icon(Comp, color) {
   // 1. Cover
   pres.addSection({ title: "Intro" });
   let s = pres.addSlide({ masterName: "Photo Cover", sectionTitle: "Intro" });
-  // Cover mosaic: my six meals, one column per day.
-  const mos = [["day1_chicken_caesar.jpg", "day1_moin_moin.jpg"], ["day2_grain_bowl.jpg", "day2_chicken_stew.jpg"], ["day3_chicken_salad.jpg", "day3_orange_chicken.jpg"]];
-  const MX = 5.6, GAP = 0.06, CW = (13.333 - MX - 2 * GAP) / 3, RH = (7.5 - GAP) / 2;
-  mos.forEach((col, c) => col.forEach((f, r) => {
-    s.addImage({ path: P(f), x: MX + c * (CW + GAP), y: r * (RH + GAP), w: CW, h: RH, sizing: { type: "cover", w: CW, h: RH }, altText: `Day ${c + 1} meal`, objectName: `Cover day ${c + 1} photo ${r + 1}` });
-  }));
-  mos.forEach((_, c) => s.addText(`Day ${c + 1}`, { shape: pres.ShapeType.rect, x: MX + c * (CW + GAP) + 0.2, y: 0.2, w: 0.95, h: 0.42, fill: { color: HEX.dk2, transparency: 15 }, line: { color: HEX.dk2, transparency: 15 }, fontSize: 14, bold: true, color: HEX.accent3, align: "center", valign: "middle", margin: 0, objectName: `Cover day ${c + 1} label` }));
+  s.addImage({ path: P("day2_chicken_stew.jpg"), x: 5.833, y: 0, w: 7.5, h: 7.5, altText: "Chicken stew with rice and broccoli", objectName: "Cover photo" });
   s.addText("Can a Yoruba girl quit carbs?", { placeholder: "title" });
   s.addText([
     { text: "3 days. 6 plates. 1 verdict.", options: { bold: true, fontSize: 22, color: C.accent3, breakLine: true } },
@@ -119,10 +113,10 @@ async function icon(Comp, color) {
   ], { x: 0.95, y: 2.95, w: 4.1, h: 1.5, fontSize: 16, paraSpaceAfter: 6, color: C.text1, objectName: "Author facts" });
   tb(s, "His big idea: no single low-carb diet fits everyone. Find your own carb level.", { x: 0.95, y: 4.75, w: 4.0, h: 1.6, fontSize: 20, italic: true, fontFace: "Cambria", color: C.accent1, objectName: "Big idea" });
   const tl = [
-    ["1863", [{ text: "William Banting’s ", options: {} }, { text: "Letter on Corpulence", options: { italic: true } }, { text: ": the first popular low-carb diet (no bread, sugar or potatoes)", options: {} }, { text: "10", options: { superscript: true } }], false],
-    ["1972", [{ text: "Dr. Robert Atkins’ ", options: {} }, { text: "Diet Revolution", options: { italic: true } }, { text: " makes low carb famous", options: {} }, { text: "11", options: { superscript: true } }], false],
-    ["2004", [{ text: "Bowden’s ", options: {} }, { text: "Living the Low-Carb Life", options: { italic: true } }, { text: " compares 14 low-carb diets, from Atkins to the Zone", options: {} }, { text: "12", options: { superscript: true } }], true],
-    ["2013", [{ text: "Revised as ", options: {} }, { text: "Living Low Carb", options: { italic: true } }, { text: ", the book I followed", options: {} }, { text: "1", options: { superscript: true } }], true],
+    ["1863", [{ text: "William Banting’s ", options: {} }, { text: "Letter on Corpulence", options: { italic: true } }, { text: ": the first popular low-carb diet (no bread, sugar or potatoes)", options: {} }, { text: "1", options: { superscript: true } }], false],
+    ["1972", [{ text: "Dr. Robert Atkins’ ", options: {} }, { text: "Diet Revolution", options: { italic: true } }, { text: " makes low carb famous", options: {} }, { text: "2", options: { superscript: true } }], false],
+    ["2004", [{ text: "Bowden’s ", options: {} }, { text: "Living the Low-Carb Life", options: { italic: true } }, { text: " compares 14 low-carb diets, from Atkins to the Zone", options: {} }, { text: "3", options: { superscript: true } }], true],
+    ["2013", [{ text: "Revised as ", options: {} }, { text: "Living Low Carb", options: { italic: true } }, { text: ", the book I followed", options: {} }, { text: "4", options: { superscript: true } }], true],
   ];
   s.addShape(pres.ShapeType.line, { x: 6.05, y: 1.85, w: 0, h: 4.45, line: { color: "C5CFC9", width: 2 }, objectName: "Timeline line" });
   tl.forEach(([yr, txt, now], k) => {
@@ -137,7 +131,7 @@ async function icon(Comp, color) {
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The diet" });
   s.addText("The plan: find your carb limit and stay under it", { placeholder: "title" });
   kick(s, 0);
-  tb(s, t("There's no single menu. You find your own carb level, anywhere from 20 to 100 grams a day, and stay under it.", "1"),
+  tb(s, t("There's no single menu. You find your own carb level, anywhere from 20 to 100 grams a day, and stay under it.", "4"),
     { x: 0.6, y: 1.6, w: 6.7, h: 1.2, fontSize: 19, objectName: "Plan intro" });
   tb(s, [
     { text: "Eat", options: { bold: true, color: C.accent2, breakLine: true } },
@@ -234,7 +228,7 @@ async function icon(Comp, color) {
   kick(s, 1, true);
   tb(s, "“I was full, but I wasn't satisfied.”", { x: 0.6, y: 2.05, w: 12.1, h: 1.3, fontSize: 46, italic: true, fontFace: "Cambria", color: C.accent3, objectName: "Pull quote" });
   const felt = [
-    [fa.FaUtensils, "Hungry anyway", t("Protein filled me up, as research predicts, but I still wanted my usual carbs.", "8")],
+    [fa.FaUtensils, "Hungry anyway", t("Protein filled me up, as research predicts, but I still wanted my usual carbs.", "6")],
     [fa.FaGlobeAfrica, "Fighting my culture", [{ text: "Most Yoruba meals are built on carbs: rice, yam, pounded yam. Every meal felt like a fight.", options: {} }]],
   ];
   for (const [k, [, h, body]] of felt.entries()) {
@@ -251,11 +245,11 @@ async function icon(Comp, color) {
   s.addText("So I checked the diet's promises", { placeholder: "title" });
   kick(s, 2);
   const claims = [
-    ["Cut carbs, burn more fat", t("Insulin drops, but with calories equal, low carb didn't burn more body fat", "3"), "Partly", WARN, HEX.dk1],
-    ["No calorie counting needed", t("Protein fills you up, so you eat less, but calories still count", "7,8"), "Partly", WARN, HEX.dk1],
-    ["Fast results in week one", t("Mostly water lost with stored glycogen, not fat", "7"), "Misleading", HEX.accent4, "FFFFFF"],
-    ["Better blood sugar and triglycerides", t("Supported, especially for type 2 diabetes; LDL can rise for some", "4"), "Mostly true", HEX.accent2, "FFFFFF"],
-    ["Find your carb level and you'll succeed", t("Low carb and low fat gave about the same weight loss at 12 months", "2"), "Overstated", WARN, "FFFFFF"],
+    ["Cut carbs, burn more fat", t("Insulin drops, but with calories equal, low carb didn't burn more body fat", "7"), "Partly", WARN, HEX.dk1],
+    ["No calorie counting needed", t("Protein fills you up, so you eat less, but calories still count", "6,8"), "Partly", WARN, HEX.dk1],
+    ["Fast results in week one", t("Mostly water lost with stored glycogen, not fat", "8"), "Misleading", HEX.accent4, "FFFFFF"],
+    ["Better blood sugar and triglycerides", t("Supported, especially for type 2 diabetes; LDL can rise for some", "9"), "Mostly true", HEX.accent2, "FFFFFF"],
+    ["Find your carb level and you'll succeed", t("Low carb and low fat gave about the same weight loss at 12 months", "10"), "Overstated", WARN, "FFFFFF"],
   ];
   tb(s, "What it promises", { x: 0.8, y: 1.45, w: 4.4, h: 0.3, fontSize: 13, bold: true, color: C.accent5, objectName: "Promise header" });
   tb(s, "What the research says", { x: 5.35, y: 1.45, w: 5.0, h: 0.3, fontSize: 13, bold: true, color: C.accent5, objectName: "Research header" });
@@ -283,15 +277,15 @@ async function icon(Comp, color) {
     });
   };
   await checkCol(0.6, "What worked", HEX.accent2, "+", [
-    t("Less added sugar and processed food", "6"),
-    t("More vegetables and protein on the plate", "1"),
-    t("Protein keeps you full", "8"),
-    t("Can help blood sugar and triglycerides", "4"),
+    t("Less added sugar and processed food", "11"),
+    t("More vegetables and protein on the plate", "4"),
+    t("Protein keeps you full", "6"),
+    t("Can help blood sugar and triglycerides", "9"),
   ], "Works");
   await checkCol(6.85, "What didn't (for me)", WARN, "–", [
     t("Strict levels fall below the 130 g RDA and the 45–65% AMDR for carbs", "5"),
     t("Hard to reach fiber goals (25 g women, 38 g men)", "5"),
-    t("Easy to go over the saturated fat limit (under 10% of calories)", "6"),
+    t("Easy to go over the saturated fat limit (under 10% of calories)", "11"),
     [{ text: "Doesn't fit cultures where carbs are the meal", options: {} }],
   ], "Doesnt");
   notes(s, 9, "So what's good about it? Less added sugar and processed food, as the Dietary Guidelines advise; more vegetables and protein; you stay full; and it can help blood sugar. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
@@ -310,13 +304,13 @@ async function icon(Comp, color) {
     });
   };
   await mtPanel(0.6, "Myths", HEX.accent4, "F6E4E2", null, [
-    ["“Carbs make you fat”", t("Weight gain comes from eating more calories than you burn", "7")],
-    ["“The fast loss in week one is fat”", t("It's mostly water stored with glycogen; fat comes off slowly", "7")],
+    ["“Carbs make you fat”", t("Weight gain comes from eating more calories than you burn", "8")],
+    ["“The fast loss in week one is fat”", t("It's mostly water stored with glycogen; fat comes off slowly", "8")],
     ["“You can eat unlimited fat”", t("Calories still count; fat has 9 per gram, double carbs or protein", "5")],
   ], "Myths");
   await mtPanel(6.85, "Truths", HEX.accent2, "E4EEE4", null, [
-    ["It can improve blood sugar", t("And triglycerides, especially in type 2 diabetes", "4")],
-    ["The extra protein fills you up", t("High-protein diets reduce appetite and how much people eat", "8")],
+    ["It can improve blood sugar", t("And triglycerides, especially in type 2 diabetes", "9")],
+    ["The extra protein fills you up", t("High-protein diets reduce appetite and how much people eat", "6")],
     ["Strict low carb is below the RDA", t("20 g a day is far below the 130 g the brain needs", "5")],
   ], "Truths");
   notes(s, 10, "Quick show of hands: who thinks carbs make you fat? [Pause.] Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.");
@@ -328,9 +322,9 @@ async function icon(Comp, color) {
   kick(s, 3, true);
   const reasons = [
     "It left me full, but never satisfied.",
-    t("I stayed under, but I couldn't keep this up long term.", "9"),
+    t("I stayed under, but I couldn't keep this up long term.", "12"),
     "It doesn't fit my culture, where carbs are the meal.",
-    t("At 12 months it does no better than low fat.", "2"),
+    t("At 12 months it does no better than low fat.", "10"),
   ];
   reasons.forEach((rr, i) => {
     const y = 2.2 + i * 0.95;
