@@ -67,6 +67,8 @@ async function icon(Comp, color) {
   });
 
   const tb = (s, text, o) => s.addText(text, { margin: 0, isTextBox: true, valign: "top", color: C.text1, ...o });
+  // Small rubric label above a story title, so each graded section is easy to spot.
+  const kick = (s, text, dark) => tb(s, text.toUpperCase(), { x: 0.6, y: dark ? 0.32 : 0.16, w: 9, h: 0.28, fontSize: 12, bold: true, charSpacing: 2, color: dark ? C.accent3 : C.accent1, objectName: "Section label" });
   const credit = (s) => tb(s, "Photos: author's own meals, [dates].", { x: 0.6, y: 6.95, w: 8, h: 0.3, fontSize: 10, italic: true, color: C.accent5, objectName: "Photo credit" });
 
   // 1. Cover
@@ -85,6 +87,7 @@ async function icon(Comp, color) {
   pres.addSection({ title: "The diet" });
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The diet" });
   s.addText("The plan: find your carb limit and stay under it", { placeholder: "title" });
+  kick(s, "Diet description");
   tb(s, [
     { text: "Living Low Carb is a book by nutrition specialist Jonny Bowden. Instead of one strict menu, he reviews Atkins, South Beach and the Zone, and asks you to find your own carb level.", options: {} },
     { text: "1", options: { superscript: true, breakLine: true } },
@@ -125,6 +128,7 @@ async function icon(Comp, color) {
   for (const [i, d] of days.entries()) {
     s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
     s.addText(d.title, { placeholder: "title" });
+    kick(s, `My experience · Day ${i + 1} of 3`);
     for (const [j, [f, cap]] of d.photos.entries()) {
       const x = 0.6 + j * 4.1;
       if (f) {
@@ -154,6 +158,7 @@ async function icon(Comp, color) {
   // 6. Scoreboard
   s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
   s.addText("Did I stay under?", { placeholder: "title" });
+  kick(s, "My experience");
   // Plain bar chart (a combined bar + line chart made PowerPoint ask to repair the file).
   // The 100 g limit is drawn as a dashed line over a fixed plot area.
   const CH = { x: 0.6, y: 1.5, w: 7.6, h: 5.2 }, PL = { x: 0.04, y: 0.06, w: 0.92, h: 0.82 }, VMAX = 140;
@@ -179,6 +184,7 @@ async function icon(Comp, color) {
   // 7. How it felt
   s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
   s.addText("How it felt", { placeholder: "title" });
+  kick(s, "My experience");
   tb(s, "“", { x: 0.5, y: 1.3, w: 1.2, h: 1.2, fontSize: 120, fontFace: "Cambria", color: C.accent1, objectName: "Quote mark" });
   tb(s, "I was full, but I wasn't satisfied.", { x: 0.6, y: 2.4, w: 5.4, h: 2.4, fontSize: 36, italic: true, fontFace: "Cambria", color: C.text1, objectName: "Pull quote" });
   const felt = [
@@ -197,6 +203,7 @@ async function icon(Comp, color) {
   pres.addSection({ title: "The evidence" });
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
   s.addText("The diet's promises vs. the research", { placeholder: "title" });
+  kick(s, "Claims of the diet");
   const line = { pt: 0.75, color: "DDD5CC" };
   const none = { type: "none" };
   const B = [none, none, line, none];
@@ -217,6 +224,7 @@ async function icon(Comp, color) {
   // 9. Good and bad
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
   s.addText("What works, and what doesn't (for me)", { placeholder: "title" });
+  kick(s, "Positives and negatives");
   const listCol = (x, head, col, items, name) => {
     tb(s, head, { x, y: 1.55, w: 5.8, h: 0.5, fontSize: 22, bold: true, color: col, objectName: name + " heading" });
     tb(s, items.map((it, i) => { const runs = Array.isArray(it) ? it : [{ text: it, options: {} }]; return runs.map((r, j) => ({ text: r.text, options: { ...r.options, bullet: j === 0 ? true : undefined, breakLine: j === runs.length - 1 && i < items.length - 1 } })); }).flat(),
@@ -239,6 +247,7 @@ async function icon(Comp, color) {
   // 10. Myths
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
   s.addText("Myths I had to unlearn", { placeholder: "title" });
+  kick(s, "Dieting truths and myths");
   const myths = [
     ["MYTH", C.accent4, "“Carbs make you fat”", t("Weight gain comes from eating more calories than you burn, not from one nutrient", "8")],
     ["MYTH", C.accent4, "“The first pounds you lose are fat”", t("Early weight loss is mostly water and glycogen; fat loss takes weeks", "7")],
@@ -259,6 +268,7 @@ async function icon(Comp, color) {
   pres.addSection({ title: "Verdict" });
   s = pres.addSlide({ masterName: "Verdict", sectionTitle: "Verdict" });
   s.addText("Thumbs down. Not for me.", { placeholder: "title" });
+  kick(s, "Thumbs up or thumbs down", true);
   const reasons = [
     "It left me full, but never satisfied.",
     t("I stayed under, but I couldn't keep this up long term.", "2"),
