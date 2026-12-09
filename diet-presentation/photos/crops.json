@@ -23,12 +23,6 @@
     0.93,
     0.784
   ],
-  "day3_chicken_salad.jpg": [
-    0.18,
-    0.06,
-    0.78,
-    0.86
-  ],
   "day1_moin_moin.webp": [
     0.17,
     0.04,
@@ -40,5 +34,6 @@
     0.2,
     0.89,
     0.815
-  ]
+  ],
+  "day3_chicken_salad.webp": "pad"
 }

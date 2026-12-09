@@ -6,7 +6,8 @@ For every photo:
   - rotate it the right way up (phone orientation tag)
   - crop it to the ratio (square by default), either from a box given in crops.json (fractions of
     width/height: {"photo.jpg": [left, top, right, bottom]}) or around
-    the centre
+    the centre; "pad" instead of a box extends the photo's plain edges
+    to the ratio, so nothing is cut off
   - correct colour casts (partial white balance), lift dark photos,
     balance contrast and colour, and sharpen lightly
   - resize to 1600 px wide and save as a JPEG
@@ -20,7 +21,46 @@ from PIL import Image, ImageEnhance, ImageFilter, ImageOps, ImageStat
 RATIO = 1.0
 
 
+def pad_ratio(im, edge=0.06):
+    """Extend the photo to the ratio by stretching the thin strip of background
+    along each edge (6% of the photo), so nothing in the middle is cut off."""
+    w, h = im.size
+    if w / h > RATIO:  # too wide: add strips above and below
+        nh = round(w / RATIO); top = (nh - h) // 2; bot = nh - h - top; e = max(1, int(h * edge))
+        out = Image.new("RGB", (w, nh))
+        out.paste(im.crop((0, 0, w, e)).resize((w, top), Image.BICUBIC), (0, 0))
+        out.paste(im, (0, top))
+        out.paste(im.crop((0, h - e, w, h)).resize((w, bot), Image.BICUBIC), (0, top + h))
+        out = _feather(out, [top, top + h], horizontal=True)
+    else:  # too tall: add strips left and right
+        nw = round(h * RATIO); left = (nw - w) // 2; right = nw - w - left; e = max(1, int(w * edge))
+        out = Image.new("RGB", (nw, h))
+        out.paste(im.crop((0, 0, e, h)).resize((left, h), Image.BICUBIC), (0, 0))
+        out.paste(im, (left, 0))
+        out.paste(im.crop((w - e, 0, w, h)).resize((right, h), Image.BICUBIC), (left + w, 0))
+        out = _feather(out, [left, left + w], horizontal=False)
+    return out
+
+
+def _feather(im, seams, horizontal, band=40):
+    """Hide the joins between the photo and the added strips with a soft blend."""
+    soft = im.filter(ImageFilter.GaussianBlur(6))
+    mask = Image.new("L", im.size, 0)
+    px = mask.load(); w, h = im.size
+    for s0 in seams:
+        for d in range(-band, band + 1):
+            v = int(255 * (1 - abs(d) / band))
+            p = s0 + d
+            if horizontal and 0 <= p < h:
+                for x in range(w): px[x, p] = max(px[x, p], v)
+            elif not horizontal and 0 <= p < w:
+                for y in range(h): px[p, y] = max(px[p, y], v)
+    return Image.composite(soft, im, mask)
+
+
 def crop_ratio(im, box=None):
+    if box == "pad":
+        return pad_ratio(im)
     w, h = im.size
     if box:
         l, t, r, b = box
