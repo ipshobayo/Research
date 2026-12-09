@@ -19,21 +19,21 @@ Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't
 
 Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He looked at Atkins, South Beach, the Zone and others, and says each person should find their own carb level, anywhere from about 20 grams a day on the strict end to about 100 on the moderate end. For comparison, the RDA is 130 grams, the amount set to cover the brain's daily need for glucose. You eat chicken, fish, eggs, vegetables, nuts and healthy fats. You limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was to stay under 100 grams a day. I also skipped breakfast every day. That isn't part of the diet, but it cut out one carb-heavy meal.
 
-## Slide 3: Day 1: salad, then bread and eggs (1:05–1:35)
+## Slide 3: Day 1: moin moin, eggs and bread (1:05–1:35)
 
-Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. For dinner, instead of my usual Nigerian dinner, I had wheat bread and eggs. The bread was most of my carbs for the day; the eggs were protein. About 45 grams, by my estimate. Easy to stay under, but I went to bed wanting more.
+Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Dinner was moin moin, a steamed bean pudding with protein and fiber, with eggs and wheat bread. The bread was most of my carbs for the day. About 60 grams, by my estimate. My easiest day.
 
 ## Slide 4: Day 2: half scoops of rice, twice (1:35–2:05)
 
 Day two, lunch was a grain bowl with chickpeas, chicken and vegetables. Brown rice is still rice, so I kept the scoop small. Dinner was chicken stew with rice and broccoli, and again, a small scoop of rice. About 90 grams. I stayed under, but I finished both meals still wanting more.
 
-## Slide 5: Day 3: my easiest day (2:05–2:30)
+## Slide 5: Day 3: just a few bites of takeout (2:05–2:30)
 
-Day three was my easiest. A grilled chicken salad with a fruit cup, and moin moin, a steamed bean pudding with protein and fiber. About 65 grams. With no rice or yam on the plate, there was nothing to ration.
+Day three, lunch was a grilled chicken salad with a fruit cup. Dinner was orange chicken with fried rice and vegetables. It's not just the rice: the batter and the sweet sauce are carbs too. So I only ate a small portion. About 90 grams. Under the limit again, but I was still hungry.
 
 ## Slide 6: Did I stay under? (2:30–2:50)
 
-So, did I stay under? Yes: three days out of three. But look at how close Day 2 is to the line. The only way I stayed under was by swapping my usual dinner for bread and eggs and keeping rice to small scoops, and that's where the hunger came from. These are my estimates from typical portion sizes.
+So, did I stay under? Yes: three days out of three. But look at how close Days 2 and 3 are to the line. The only way I stayed under was by keeping rice and takeout to small portions, and that's where the hunger came from. These are my estimates from typical portion sizes.
 
 ## Slide 7: How it felt (2:50–3:35)
 
@@ -68,5 +68,5 @@ Thank you. I'm happy to take questions.
 ### If someone asks
 - **"Is palm oil bad because of cholesterol?"** Palm oil itself has no cholesterol; only animal foods do. But it's high in saturated fat, and saturated fat is what raises blood LDL cholesterol.
 - **"How did you count carbs?"** These are estimates from typical portion sizes, not weighed amounts.
-- **"How did you stay under?"** On Day 1 I swapped my usual dinner for wheat bread and eggs, and on Day 2 I kept the rice to small scoops. That's exactly why I felt full but not satisfied.
+- **"How did you stay under?"** Small portions: small scoops of rice on Day 2, and only a few bites of the orange chicken and fried rice on Day 3. Day 1 was easy because moin moin is beans, not starch. That's exactly why I felt full but not satisfied.
 - **"Would you try it again?"** Not the strict version. I'd keep the parts that worked: less added sugar, more vegetables and protein.

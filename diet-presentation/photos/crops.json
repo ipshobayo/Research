@@ -29,10 +29,16 @@
     0.99,
     0.97
   ],
-  "day3_moin_moin.webp": [
+  "day1_moin_moin.webp": [
     0.1,
     0.0,
     0.88,
     1.0
+  ],
+  "day3_orange_chicken.jpg": [
+    0,
+    0.11,
+    1,
+    0.86
   ]
 }
