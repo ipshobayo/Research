@@ -29,6 +29,7 @@ const REFS = [
   "Kreitzman, S. N., Coxon, A. Y., & Szaz, K. F. (1992). Glycogen storage: Illusions of easy weight loss, excessive weight regain, and distortions in estimates of body composition. American Journal of Clinical Nutrition, 56(1 Suppl), 292S\u2013293S. https://doi.org/10.1093/ajcn/56.1.292S",
   "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727. https://doi.org/10.1053/j.gastro.2017.01.052",
   "Weigle, D. S., et al. (2005). A high-protein diet induces sustained reductions in appetite, ad libitum caloric intake, and body weight despite compensatory changes in diurnal plasma leptin and ghrelin concentrations. American Journal of Clinical Nutrition, 82(1), 41\u201348. https://doi.org/10.1093/ajcn/82.1.41",
+  "Dansinger, M. L., Gleason, J. A., Griffith, J. L., Selker, H. P., & Schaefer, E. J. (2005). Comparison of the Atkins, Ornish, Weight Watchers, and Zone diets for weight loss and heart disease risk reduction: A randomized trial. JAMA, 293(1), 43\u201353. https://doi.org/10.1001/jama.293.1.43",
 ];
 const t = (text, cite, opts = {}) => {
   const runs = [{ text, options: { ...opts } }];
@@ -246,23 +247,25 @@ async function icon(Comp, color) {
 
   // 10. Myths
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
-  s.addText("Myths I had to unlearn", { placeholder: "title" });
+  s.addText("Low-carb myths and truths", { placeholder: "title" });
   kick(s, "Dieting truths and myths");
   const myths = [
     ["MYTH", C.accent4, "“Carbs make you fat”", t("Weight gain comes from eating more calories than you burn, not from one nutrient", "8")],
-    ["MYTH", C.accent4, "“The first pounds you lose are fat”", t("Early weight loss is mostly water and glycogen; fat loss takes weeks", "7")],
-    ["MYTH", C.accent4, "“On low carb, fat is unlimited”", t("Fat has 9 calories per gram, more than double carbs or protein", "5")],
-    ["HALF TRUE", C.accent1, "“Red palm oil is full of cholesterol”", t("Plant oils have no cholesterol, but palm oil is high in saturated fat, which raises LDL", "6")],
-    ["TRUE", C.accent2, "The best diet is the one you can stick to", t("Adherence predicts results more than the carb-to-fat ratio", "2")],
+    ["MYTH", C.accent4, "“The fast loss in week one is fat”", t("It's mostly water stored with glycogen; fat comes off more slowly", "7")],
+    ["MYTH", C.accent4, "“On low carb, you can eat unlimited fat”", t("Calories still count, and fat has 9 per gram, more than double carbs or protein", "5")],
+    ["TRUE", C.accent2, "Low carb can improve blood sugar and triglycerides", t("Especially for people with type 2 diabetes; LDL can rise for some", "4")],
+    ["TRUE", C.accent2, "The extra protein helps you feel full", t("High-protein diets reduce appetite and how much people eat", "9")],
+    ["TRUE", C.accent2, "Strict low carb falls below the RDA for carbs", t("20 g a day is far below the 130 g RDA set for the brain's glucose needs", "5")],
   ];
+  const RH = 0.9;
   myths.forEach(([tag, col, claim, fact], i) => {
-    const y = 1.5 + i * 1.04;
-    tb(s, tag, { x: 0.6, y, w: 1.6, h: 0.9, fontSize: 15, bold: true, color: col, valign: "middle", objectName: `Myth ${i + 1} tag` });
-    tb(s, claim, { x: 2.3, y, w: 4.5, h: 0.9, fontSize: 17, bold: true, valign: "middle", objectName: `Myth ${i + 1} claim` });
-    tb(s, fact, { x: 7.0, y, w: 5.75, h: 0.9, fontSize: 15, color: C.accent5, valign: "middle", objectName: `Myth ${i + 1} fact` });
-    if (i < myths.length - 1) s.addShape(pres.ShapeType.line, { x: 0.6, y: y + 0.97, w: 12.15, h: 0, line: { color: "DDD5CC", width: 0.75 }, objectName: `Myth ${i + 1} rule` });
+    const y = 1.45 + i * RH;
+    tb(s, tag, { x: 0.6, y, w: 1.4, h: 0.8, fontSize: 15, bold: true, color: col, valign: "middle", objectName: `Myth ${i + 1} tag` });
+    tb(s, claim, { x: 2.0, y, w: 4.8, h: 0.8, fontSize: 16, bold: true, valign: "middle", objectName: `Myth ${i + 1} claim` });
+    tb(s, fact, { x: 7.0, y, w: 5.75, h: 0.8, fontSize: 14, color: C.accent5, valign: "middle", objectName: `Myth ${i + 1} fact` });
+    if (i < myths.length - 1) s.addShape(pres.ShapeType.line, { x: 0.6, y: y + 0.85, w: 12.15, h: 0, line: { color: i === 2 ? "B9AEA3" : "DDD5CC", width: i === 2 ? 1.25 : 0.75 }, objectName: `Myth ${i + 1} rule` });
   });
-  s.addNotes("Here are some myths I had to unlearn. Carbs make you fat: myth; weight gain comes from too many calories. The first pounds you lose are fat: myth; that's mostly water. On low carb, fat is unlimited: myth; fat has 9 calories per gram. Red palm oil is full of cholesterol: half true. Plant oils have no cholesterol, but palm oil is high in saturated fat, which raises LDL cholesterol in your blood. And one truth: the best diet is the one you can stick to.");
+  s.addNotes("Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.");
 
   // 11. Verdict
   pres.addSection({ title: "Verdict" });
@@ -271,7 +274,7 @@ async function icon(Comp, color) {
   kick(s, "Thumbs up or thumbs down", true);
   const reasons = [
     "It left me full, but never satisfied.",
-    t("I stayed under, but I couldn't keep this up long term.", "2"),
+    t("I stayed under, but I couldn't keep this up long term.", "10"),
     t("It steers me toward saturated fat, against my cholesterol goals.", "6"),
     t("At 12 months it does no better than low fat.", "2"),
   ];

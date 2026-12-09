@@ -1,6 +1,6 @@
 # Can a Yoruba girl quit carbs? Speaker script (HLTH 640)
 
-**Length:** about 6 to 7 minutes (5.9 at a brisk pace, 6.9 at a slow one). The same text is in each slide's speaker notes.
+**Length:** about 6 to 7 minutes (6 at a normal pace, 7 at a slow one). The same text is in each slide's speaker notes.
 
 **Before class:**
 1. Fill in your name and student ID on slide 1.
@@ -47,11 +47,11 @@ The diet makes five big promises. One: cut carbs and you'll burn more fat. Insul
 
 What works: less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals, 25 grams for women and 38 for men, are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.
 
-## Slide 10: Myths I had to unlearn (4:31–5:08)
+## Slide 10: Low-carb myths and truths (4:31–5:12)
 
-Here are some myths I had to unlearn. Carbs make you fat: myth; weight gain comes from too many calories. The first pounds you lose are fat: myth; that's mostly water. On low carb, fat is unlimited: myth; fat has 9 calories per gram. Red palm oil is full of cholesterol: half true. Plant oils have no cholesterol, but palm oil is high in saturated fat, which raises LDL cholesterol in your blood. And one truth: the best diet is the one you can stick to.
+Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.
 
-## Slide 11: Thumbs down. Not for me. (5:08–5:52)
+## Slide 11: Thumbs down. Not for me. (5:12–5:56)
 
 So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it steers you toward meat and palm-oil soups and stews, which means more saturated fat, against my cholesterol goals and the Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.
 
@@ -59,7 +59,7 @@ So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me
 
 Skip over this quickly. The small numbers on the slides match this list.
 
-## Slide 13: Thank you (5:52)
+## Slide 13: Thank you (5:56)
 
 Thank you. I'm happy to take questions.
 
