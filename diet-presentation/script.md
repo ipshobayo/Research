@@ -23,17 +23,16 @@
 
 Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name]. I'll tell you about the diet, my three days, what the research says, and my verdict.
 
-## Slide 2: Who started it: a nutritionist who compared 14 diets (0:25–0:54)
+## Slide 2: The diet: who, when and how (0:25–0:54)
 
 **Talking points**
 - Who: Jonny Bowden, PhD, CNS, nutritionist, "Nutrition Myth Buster"
-- Problem: too many low-carb diets (Atkins, South Beach, the Zone)
-- 2004: compared 14 in one book; 2013: updated as Living Low Carb
-- His answer: no single diet fits everyone; find your own carb limit
+- When: 2004 book compared 14 low-carb diets; updated 2013 as Living Low Carb
+- How: no single diet fits everyone; find your own carb limit
 
 **Script**
 
-So who started this diet? Jonny Bowden, a board-certified nutritionist known as the Nutrition Myth Buster. By the 2000s there were lots of low-carb diets, like Atkins, South Beach and the Zone. In 2004 he compared 14 of them in one book, and in 2013 he updated it as Living Low Carb, the book I followed. His answer: no single low-carb diet fits everyone. Find your own carb limit.
+First, the diet: who, when and how. Who: Jonny Bowden, a board-certified nutritionist known as the Nutrition Myth Buster. When: in 2004 he compared 14 low-carb diets, like Atkins, South Beach and the Zone, in one book, and in 2013 he updated it as Living Low Carb, the book I followed. How: no single diet fits everyone, so you find your own carb limit and stay under it.
 
 ## Slide 3: The plan: find your carb limit and stay under it (0:54–1:26)
 
@@ -46,7 +45,7 @@ So who started this diet? Jonny Bowden, a board-certified nutritionist known as 
 
 **Script**
 
-There's no single menu. You pick your own carb level, from 20 to 100 grams a day, and limit rice, yam, bread and sugar. In other words, most of my kitchen. For comparison, a usual diet has 225 to 325 grams a day, and the minimum is 130. One cup of rice is 45. My rule was under 100 a day, so my target was about 50 per meal, since I skipped breakfast.
+Here's what that looks like. You pick your own carb level, from 20 to 100 grams a day, and limit rice, yam, bread and sugar. In other words, most of my kitchen. For comparison, a usual diet has 225 to 325 grams a day, and the minimum is 130. One cup of rice is 45. My rule was under 100 a day, so my target was about 50 per meal, since I skipped breakfast.
 
 ## Slide 4: Day 1: moin moin, eggs and bread (1:26–1:41)
 
