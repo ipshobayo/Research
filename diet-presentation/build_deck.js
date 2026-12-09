@@ -70,6 +70,9 @@ async function icon(Comp, color) {
 
   const tb = (s, text, o) => s.addText(text, { margin: 0, isTextBox: true, valign: "top", color: C.text1, ...o });
   // Small rubric label above a story title, so each graded section is easy to spot.
+  // Speaker notes: short talking points to glance at, then the full script.
+  const TP = {"1": ["Ask: who's had rice this week? [pause]", "At home, carbs aren't a side dish; they're the meal", "I picked the diet that takes them away: Living Low Carb", "Roadmap: the diet, my 3 days, the research, my verdict"], "2": ["Jonny Bowden's book: find your own carb level", "From 20 g (strict) to 100 g (moderate) a day", "Eat protein, vegetables, healthy fats; limit rice, yam, bread, sugar", "\"Most of my kitchen\"", "My rule: under 100 g; I skipped breakfast (not part of the diet)"], "3": ["Lunch: chicken Caesar salad, almost no carbs", "Dinner: moin moin, eggs and wheat bread", "About 60 g: my easiest day"], "4": ["Grain bowl: brown rice is still rice, so a small scoop", "Dinner: stew with rice, a small scoop again", "About 90 g: under the limit, still wanting more"], "5": ["Lunch: grilled chicken salad and a fruit cup", "Dinner: orange chicken; the batter and sauce are carbs too", "Small portion, about 90 g, still hungry"], "6": ["3 of 3 days under 100 g", "Days 2 and 3 were close to the line", "Only by keeping rice and takeout small: that's where the hunger came from", "These are estimates from typical portions"], "7": ["\"The numbers look good, but here's the honest part\"", "Full, but not satisfied: protein fills you up, I still wanted rice", "Yoruba meals are built on carbs: every meal was a fight"], "8": ["\"Is any of this true?\" Five promises", "Burn more fat: partly (Hall: no extra fat loss with calories equal)", "No calorie counting: partly. Fast results: mostly water", "Blood sugar: mostly true. Find your level and succeed: overstated (DIETFITS)"], "9": ["Good: less added sugar, more vegetables and protein, fuller, better blood sugar", "Not for me: below the 130 g RDA and the 45-65% AMDR", "Hard to get enough fiber; easy to go over saturated fat", "Doesn't fit cultures where carbs are the meal"], "10": ["Show of hands: who thinks carbs make you fat? [pause]", "Myths: carbs make you fat; week-one loss is fat; unlimited fat", "Truths: can help blood sugar; protein fills you up; strict is below the RDA"], "11": ["\"Can a Yoruba girl quit carbs? Not on this diet.\" Thumbs down [pause]", "1. Full, never satisfied   2. Couldn't keep it up", "3. Doesn't fit my culture   4. No better than low fat at 12 months", "Keeping: less added sugar, more vegetables and protein"], "13": ["Read 3 John 1:2", "Good health = balance that fits my life and my culture", "Thank you. Questions?"]};
+  const notes = (s, n, text) => s.addNotes(`TALKING POINTS\n${TP[n].map((b) => "• " + b).join("\n")}\n\nSCRIPT\n${text}`);
   // Story map along the top: where we are in the talk (the diet, my days, the research, my verdict).
   const PARTS = ["The diet", "My three days", "What the research says", "My verdict"];
   const kick = (s, part, dark) => tb(s, PARTS.flatMap((p, k) => [
@@ -88,7 +91,7 @@ async function icon(Comp, color) {
     { text: " ", options: { breakLine: true, fontSize: 10 } },
     { text: "[Your name] · [Student ID] · HLTH 640", options: { fontSize: 14, color: C.accent3 } },
   ], { placeholder: "body" });
-  s.addNotes("Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name]. I'll explain the diet, show you my three days, check its claims against the research, cover the positives and negatives and some myths, and give my verdict.");
+  notes(s, 1, "Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name]. I'll explain the diet, show you my three days, check its claims against the research, cover the positives and negatives and some myths, and give my verdict.");
 
   // 2. The plan
   pres.addSection({ title: "The diet" });
@@ -112,7 +115,7 @@ async function icon(Comp, color) {
   tb(s, "carbs a day on Living Low Carb", { x: 8.3, y: 3.05, w: 4.2, h: 0.4, fontSize: 16, color: C.text1, objectName: "Big number label" });
   tb(s, t("For comparison, the RDA is 130 g: the amount set to cover the brain's daily need for glucose.", "5"), { x: 8.3, y: 3.85, w: 4.1, h: 1.0, fontSize: 15, color: C.accent5, objectName: "RDA note" });
   tb(s, "A cup of cooked rice has about 45 g. A typical plate of rice or pounded yam can use up most of a day's allowance.", { x: 8.3, y: 4.95, w: 4.1, h: 1.3, fontSize: 15, color: C.accent5, objectName: "Rice note" });
-  s.addNotes("Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He says each person should find their own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. You eat chicken, fish, eggs, vegetables, nuts and healthy fats, and limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast; that isn't part of the diet, but it cut out one carb-heavy meal.");
+  notes(s, 2, "Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He says each person should find their own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. You eat chicken, fish, eggs, vegetables, nuts and healthy fats, and limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast; that isn't part of the diet, but it cut out one carb-heavy meal.");
 
   // 3-5. Days
   pres.addSection({ title: "My three days" });
@@ -157,7 +160,7 @@ async function icon(Comp, color) {
     tb(s, over ? "over the 100 g limit" : "under the 100 g limit", { x: mx, y: my + 0.25, w: mw, h: 0.3, fontSize: 12, bold: true, color: col, objectName: `Day ${i + 1} meter label` });
     tb(s, d.story, { x: 9.1, y: 3.85, w: 3.7, h: 2.4, fontSize: 17, color: C.text1, objectName: `Day ${i + 1} story` });
     credit(s);
-    s.addNotes(d.notes);
+    notes(s, 3 + i, d.notes);
   }
 
   // 6. Scoreboard
@@ -184,7 +187,7 @@ async function icon(Comp, color) {
   tb(s, "days under the limit", { x: 8.8, y: 2.95, w: 4.0, h: 0.4, fontSize: 18, color: C.text1, objectName: "Score label" });
   tb(s, "I stayed under every day, but only by keeping rice and takeout to small portions. That's where the hunger came from.", { x: 8.8, y: 3.8, w: 3.95, h: 2.0, fontSize: 17, color: C.accent5, objectName: "Score note" });
   tb(s, "Carb amounts are my estimates from typical portions.", { x: 8.8, y: 6.3, w: 3.95, h: 0.4, fontSize: 11, italic: true, color: C.accent5, objectName: "Estimate note" });
-  s.addNotes("So, did I stay under? Yes, three days out of three. But look how close Days 2 and 3 are to the line. I only stayed under by keeping rice and takeout small, and that's where the hunger came from. These are estimates from typical portions.");
+  notes(s, 6, "So, did I stay under? Yes, three days out of three. But look how close Days 2 and 3 are to the line. I only stayed under by keeping rice and takeout small, and that's where the hunger came from. These are estimates from typical portions.");
 
   // 7. How it felt
   s = pres.addSlide({ masterName: "Verdict", sectionTitle: "My three days" });
@@ -201,7 +204,7 @@ async function icon(Comp, color) {
     tb(s, h, { x, y: y + 0.25, w: 5.6, h: 0.55, fontSize: 24, bold: true, color: C.background1, objectName: `Felt ${k + 1} heading` });
     tb(s, body, { x, y: y + 0.9, w: 5.6, h: 1.3, fontSize: 19, color: "E8E0D6", objectName: `Felt ${k + 1} text` });
   }
-  s.addNotes("The numbers look good. But here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.");
+  notes(s, 7, "The numbers look good. But here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.");
 
   // 8. Claims
   pres.addSection({ title: "The evidence" });
@@ -225,7 +228,7 @@ async function icon(Comp, color) {
     tb(s, fact, { x: 5.35, y, w: 5.0, h: 0.88, fontSize: 15, valign: "middle", color: C.text1, objectName: `Claim ${k + 1} research` });
     tb(s, verdict, { x: 10.55, y, w: 2.1, h: 0.88, fontSize: 20, bold: true, italic: true, fontFace: "Cambria", color: fill, valign: "middle", objectName: `Claim ${k + 1} verdict` });
   });
-  s.addNotes("So after three days, I wanted to know: is any of this true? The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.");
+  notes(s, 8, "So after three days, I wanted to know: is any of this true? The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.");
 
   // 9. Good and bad
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
@@ -252,7 +255,7 @@ async function icon(Comp, color) {
     t("Easy to go over the saturated fat limit (under 10% of calories)", "6"),
     [{ text: "Doesn't fit cultures where carbs are the meal", options: {} }],
   ], "Doesnt");
-  s.addNotes("So what's good about it? Less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
+  notes(s, 9, "So what's good about it? Less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
 
   // 10. Myths
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
@@ -277,7 +280,7 @@ async function icon(Comp, color) {
     ["The extra protein fills you up", t("High-protein diets reduce appetite and how much people eat", "8")],
     ["Strict low carb is below the RDA", t("20 g a day is far below the 130 g the brain needs", "5")],
   ], "Truths");
-  s.addNotes("Quick show of hands: who thinks carbs make you fat? [Pause.] Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.");
+  notes(s, 10, "Quick show of hands: who thinks carbs make you fat? [Pause.] Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.");
 
   // 11. Verdict
   pres.addSection({ title: "Verdict" });
@@ -298,7 +301,7 @@ async function icon(Comp, color) {
   tb(s, [{ text: "What I'm keeping: ", options: { bold: true, color: C.accent3 } }, { text: "less added sugar, and more vegetables and protein on my plate.", options: { color: C.background1 } }],
     { x: 0.6, y: 6.15, w: 8.4, h: 0.7, fontSize: 18, objectName: "Keeping" });
   s.addImage({ data: await icon(fa.FaThumbsDown, HEX.accent1), x: 9.7, y: 2.2, w: 2.8, h: 2.8, objectName: "Thumbs down" });
-  s.addNotes("So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.");
+  notes(s, 11, "So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.");
 
   // 12. References
   pres.addSection({ title: "References" });
@@ -314,7 +317,7 @@ async function icon(Comp, color) {
   s.addText("Questions?", { placeholder: "body" });
   tb(s, "“Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.”", { x: 0.6, y: 5.15, w: 4.9, h: 1.1, fontSize: 16, italic: true, fontFace: "Cambria", color: C.accent3, objectName: "Scripture" });
   tb(s, t("3 John 1:2 (KJV)", "10"), { x: 0.6, y: 6.05, w: 4.9, h: 0.35, fontSize: 12, color: C.background2, objectName: "Scripture reference" });
-  s.addNotes("To close, 3 John 1:2 says: “Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.” For me, good health means balance that fits my life and my culture, not cutting out the foods I grew up on. Thank you. I'm happy to take questions.");
+  notes(s, 13, "To close, 3 John 1:2 says: “Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.” For me, good health means balance that fits my life and my culture, not cutting out the foods I grew up on. Thank you. I'm happy to take questions.");
 
   await pres.writeFile({ fileName: OUT });
   await applyTheme(OUT, THEME);
