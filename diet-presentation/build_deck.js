@@ -22,17 +22,17 @@ const THEME = {
 const HEX = THEME.colors;
 const WARN = "C0532A"; // terracotta for "limit", "over" and negatives
 const REFS = [
-  "Bowden, J. (2004). Living the low carb life: From Atkins to the Zone, choosing the diet that's right for you. Sterling.",
-  "Bowden, J. (2013). Living Low Carb: Controlled-Carbohydrate Eating for Long-Term Weight Loss (rev. ed.). Sterling.",
-  "Institute of Medicine. (2005). Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press. https://doi.org/10.17226/10490",
-  "Leidy, H. J., et al. (2015). The role of protein in weight loss and maintenance. American Journal of Clinical Nutrition, 101(6), 1320S\u20131329S. https://doi.org/10.3945/ajcn.114.084038",
-  "Hall, K. D., et al. (2015). Calorie for calorie, dietary fat restriction results in more body fat loss than carbohydrate restriction in people with obesity. Cell Metabolism, 22(3), 427\u2013436. https://doi.org/10.1016/j.cmet.2015.07.021",
-  "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727. https://doi.org/10.1053/j.gastro.2017.01.052",
-  "Evert, A. B., et al. (2019). Nutrition therapy for adults with diabetes or prediabetes: A consensus report. Diabetes Care, 42(5), 731\u2013754. https://doi.org/10.2337/dci19-0014",
-  "Gardner, C. D., et al. (2018). Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults (DIETFITS). JAMA, 319(7), 667\u2013679. https://doi.org/10.1001/jama.2018.0245",
-  "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2026). Dietary Guidelines for Americans, 2025\u20132030. https://www.dietaryguidelines.gov",
-  "Johnston, B. C., et al. (2014). Comparison of weight loss among named diet programs in overweight and obese adults: A meta-analysis. JAMA, 312(9), 923\u2013933. https://doi.org/10.1001/jama.2014.10397",
-  "King James Bible. (2017). King James Bible Online. https://www.kingjamesbibleonline.org (Original work published 1769)",
+  "Bowden J. *Living the Low-Carb Life: From Atkins to the Zone, Choosing the Diet That's Right for You.* Sterling; 2004.",
+  "Bowden J. *Living Low Carb: Controlled-Carbohydrate Eating for Long-Term Weight Loss.* Rev ed. Sterling; 2013.",
+  "Institute of Medicine. *Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids.* National Academies Press; 2005. doi:10.17226/10490",
+  "Leidy HJ, Clifton PM, Astrup A, et al. The role of protein in weight loss and maintenance. *Am J Clin Nutr.* 2015;101(6):1320S-1329S. doi:10.3945/ajcn.114.084038",
+  "Hall KD, Bemis T, Brychta R, et al. Calorie for calorie, dietary fat restriction results in more body fat loss than carbohydrate restriction in people with obesity. *Cell Metab.* 2015;22(3):427-436. doi:10.1016/j.cmet.2015.07.021",
+  "Hall KD, Guo J. Obesity energetics: body weight regulation and the effects of diet composition. *Gastroenterology.* 2017;152(7):1718-1727. doi:10.1053/j.gastro.2017.01.052",
+  "Evert AB, Dennison M, Gardner CD, et al. Nutrition therapy for adults with diabetes or prediabetes: a consensus report. *Diabetes Care.* 2019;42(5):731-754. doi:10.2337/dci19-0014",
+  "Gardner CD, Trepanowski JF, Del Gobbo LC, et al. Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults and the association with genotype pattern or insulin secretion: the DIETFITS randomized clinical trial. *JAMA.* 2018;319(7):667-679. doi:10.1001/jama.2018.0245",
+  "US Department of Agriculture, US Department of Health and Human Services. *Dietary Guidelines for Americans, 2025-2030.* Published 2026. Accessed December 9, 2026. https://www.dietaryguidelines.gov",
+  "Johnston BC, Kanters S, Bandayrel K, et al. Comparison of weight loss among named diet programs in overweight and obese adults: a meta-analysis. *JAMA.* 2014;312(9):923-933. doi:10.1001/jama.2014.10397",
+  "3 John 1:2. *The Holy Bible: King James Version.* King James Bible Online. Accessed December 9, 2026. https://www.kingjamesbibleonline.org"
 ];
 const t = (text, cite, opts = {}) => {
   const runs = [{ text, options: { ...opts } }];
@@ -341,8 +341,20 @@ async function icon(Comp, color) {
   pres.addSection({ title: "References" });
   s = pres.addSlide({ masterName: "Story", sectionTitle: "References" });
   s.addText("References", { placeholder: "title" });
-  tb(s, REFS.map((r, i) => ({ text: r, options: { bullet: { type: "number" }, breakLine: i < REFS.length - 1 } })),
-    { x: 0.6, y: 1.5, w: 12.1, h: 5.3, fontSize: 11, paraSpaceAfter: 5, objectName: "Reference list" });
+  // AMA style: *...* marks italic (book and journal titles).
+  const refRuns = [];
+  REFS.forEach((r, i) => {
+    const parts = r.split("*").filter((_, k, arr) => !(k === arr.length - 1 && _ === ""));
+    parts.forEach((txt, k) => {
+      if (txt === "") return;
+      const o = { italic: k % 2 === 1 };
+      if (refRuns.length === 0 || refRuns[refRuns.length - 1].options.breakLine) o.bullet = { type: "number" };
+      refRuns.push({ text: txt, options: o });
+    });
+    if (i < REFS.length - 1) refRuns[refRuns.length - 1].options.breakLine = true;
+  });
+  tb(s, refRuns,
+    { x: 0.6, y: 1.5, w: 12.1, h: 5.3, fontSize: 12, paraSpaceAfter: 6, objectName: "Reference list" });
 
   // 13. Thanks
   s = pres.addSlide({ masterName: "Photo Cover", sectionTitle: "References" });
