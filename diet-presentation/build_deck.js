@@ -146,14 +146,14 @@ async function icon(Comp, color) {
     ["Usual diet (45–65% of calories)", "225–325 g", "3"],
     ["Minimum for the brain (RDA)", "130 g", "3"],
     ["One cup of cooked rice", "45 g", ""],
-    ["Per meal on my plan (2 meals)", "~50 g", ""],
+    ["My target per meal (2 meals)", "~50 g", ""],
   ].forEach(([lab, val, cite], k) => {
     const y = 4.1 + k * 0.55;
     tb(s, t(lab, cite), { x: 8.3, y, w: 2.75, h: 0.5, fontSize: 14, color: C.text1, valign: "middle", objectName: `Compare row ${k + 1} label` });
     tb(s, val, { x: 11.0, y, w: 1.45, h: 0.5, fontSize: 16, bold: true, color: k === 3 ? C.accent1 : C.text1, align: "right", valign: "middle", objectName: `Compare row ${k + 1} value` });
     if (k < 3) s.addShape(pres.ShapeType.line, { x: 8.3, y: y + 0.52, w: 4.15, h: 0, line: { color: "D5DED7", width: 0.75 }, objectName: `Compare row ${k + 1} rule` });
   });
-  notes(s, 2, "There's no single menu. You pick your own carb level, from 20 to 100 grams a day, and limit rice, yam, bread and sugar. In other words, most of my kitchen. For comparison, a usual diet has 225 to 325 grams a day, and the minimum is 130. One cup of rice is 45. My rule was under 100 a day, so about 50 per meal, since I skipped breakfast.");
+  notes(s, 2, "There's no single menu. You pick your own carb level, from 20 to 100 grams a day, and limit rice, yam, bread and sugar. In other words, most of my kitchen. For comparison, a usual diet has 225 to 325 grams a day, and the minimum is 130. One cup of rice is 45. My rule was under 100 a day, so my target was about 50 per meal, since I skipped breakfast.");
 
   // 3-5. Days
   pres.addSection({ title: "My three days" });
@@ -270,7 +270,7 @@ async function icon(Comp, color) {
 
   // 9. Good and bad
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
-  s.addText("Some of it worked. The rest didn't fit me.", { placeholder: "title" });
+  s.addText("Positives and negatives: what worked, what didn't", { placeholder: "title" });
   kick(s, 2);
   const checkCol = async (x, head, col, mark, items, name) => {
     tb(s, head, { x, y: 1.5, w: 5.9, h: 0.55, fontSize: 24, bold: true, fontFace: "Cambria", color: col, objectName: name + " heading" });
@@ -281,19 +281,19 @@ async function icon(Comp, color) {
       tb(s, it, { x: x + 0.55, y, w: 5.3, h: 0.95, fontSize: 18, objectName: `${name} ${k + 1} text` });
     });
   };
-  await checkCol(0.6, "What worked", HEX.accent2, "+", [
+  await checkCol(0.6, "Positives", HEX.accent2, "+", [
     t("Less added sugar and processed food", "9"),
     t("More vegetables and protein on the plate", "2"),
     t("Protein keeps you full", "4"),
     t("Can help blood sugar and triglycerides", "7"),
   ], "Works");
-  await checkCol(6.85, "What didn't (for me)", WARN, "–", [
+  await checkCol(6.85, "Negatives (for me)", WARN, "–", [
     t("Strict levels fall below the 130 g RDA and the 45–65% AMDR for carbs", "3"),
     t("Hard to reach fiber goals (25 g women, 38 g men)", "3"),
     t("Easy to go over the saturated fat limit (under 10% of calories)", "9"),
     [{ text: "Doesn't fit cultures where carbs are the meal", options: {} }],
   ], "Doesnt");
-  notes(s, 9, "So what's good about it? Less added sugar and processed food, as the Dietary Guidelines advise; more vegetables and protein; you stay full; and it can help blood sugar. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
+  notes(s, 9, "Now the positives. Less added sugar and processed food, as the Dietary Guidelines advise; more vegetables and protein; you stay full; and it can help blood sugar. The negatives, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
 
   // 10. Myths
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
