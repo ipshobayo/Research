@@ -29,6 +29,7 @@ const REFS = [
   "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727. https://doi.org/10.1053/j.gastro.2017.01.052",
   "Leidy, H. J., et al. (2015). The role of protein in weight loss and maintenance. American Journal of Clinical Nutrition, 101(6), 1320S\u20131329S. https://doi.org/10.3945/ajcn.114.084038",
   "Johnston, B. C., et al. (2014). Comparison of weight loss among named diet programs in overweight and obese adults: A meta-analysis. JAMA, 312(9), 923\u2013933. https://doi.org/10.1001/jama.2014.10397",
+  "King James Bible. (2017). King James Bible Online. https://www.kingjamesbibleonline.org (Original work published 1769)",
 ];
 const t = (text, cite, opts = {}) => {
   const runs = [{ text, options: { ...opts } }];
@@ -190,14 +191,13 @@ async function icon(Comp, color) {
   const felt = [
     ["Hungry anyway", t("Protein filled me up, as research predicts, but I still wanted my usual carbs.", "8")],
     ["Fighting my culture", [{ text: "Most Yoruba meals are built on carbs: rice, yam, pounded yam. Every meal felt like a fight.", options: {} }]],
-    ["Clashing with my heart health", t("Low carb steers you toward meat and soups and stews made with red palm oil, which I usually limit because they're high in saturated fat.", "6")],
   ];
   felt.forEach(([h, body], i) => {
-    const y = 1.55 + i * 1.75;
+    const y = 2.1 + i * 2.0;
     tb(s, h, { x: 6.9, y, w: 5.85, h: 0.45, fontSize: 20, bold: true, color: C.accent1, objectName: `Felt ${i + 1} heading` });
     tb(s, body, { x: 6.9, y: y + 0.45, w: 5.85, h: 1.2, fontSize: 16, color: C.text1, objectName: `Felt ${i + 1} text` });
   });
-  s.addNotes("Here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture. Third, it clashed with my heart health. I usually limit soups and stews made with red palm oil because they're high in saturated fat, and low carb steers you toward more meat and exactly those dishes.");
+  s.addNotes("Here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.");
 
   // 8. Claims
   pres.addSection({ title: "The evidence" });
@@ -274,7 +274,7 @@ async function icon(Comp, color) {
   const reasons = [
     "It left me full, but never satisfied.",
     t("I stayed under, but I couldn't keep this up long term.", "9"),
-    t("It steers me toward saturated fat, against my cholesterol goals.", "6"),
+    "It doesn't fit my culture, where carbs are the meal.",
     t("At 12 months it does no better than low fat.", "2"),
   ];
   reasons.forEach((rr, i) => {
@@ -285,7 +285,7 @@ async function icon(Comp, color) {
   tb(s, [{ text: "What I'm keeping: ", options: { bold: true, color: C.accent3 } }, { text: "less added sugar, and more vegetables and protein on my plate.", options: { color: C.background1 } }],
     { x: 0.6, y: 6.15, w: 8.4, h: 0.7, fontSize: 18, objectName: "Keeping" });
   s.addImage({ data: await icon(fa.FaThumbsDown, HEX.accent1), x: 9.7, y: 2.2, w: 2.8, h: 2.8, objectName: "Thumbs down" });
-  s.addNotes("So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it steers you toward meat and palm-oil soups and stews, which means more saturated fat, against my cholesterol goals and the Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.");
+  s.addNotes("So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.");
 
   // 12. References
   pres.addSection({ title: "References" });
@@ -299,7 +299,9 @@ async function icon(Comp, color) {
   s.addImage({ path: P("day3_orange_chicken.jpg"), x: 5.833, y: 0, w: 7.5, h: 7.5, altText: "Orange chicken with fried rice", objectName: "Closing photo" });
   s.addText("Thank you", { placeholder: "title" });
   s.addText("Questions?", { placeholder: "body" });
-  s.addNotes("Thank you. I'm happy to take questions.");
+  tb(s, "“Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.”", { x: 0.6, y: 5.15, w: 4.9, h: 1.1, fontSize: 16, italic: true, fontFace: "Cambria", color: C.accent3, objectName: "Scripture" });
+  tb(s, t("3 John 1:2 (KJV)", "10"), { x: 0.6, y: 6.05, w: 4.9, h: 0.35, fontSize: 12, color: C.background2, objectName: "Scripture reference" });
+  s.addNotes("To close, 3 John 1:2 says: “Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.” For me, good health means balance that fits my life and my culture, not cutting out the foods I grew up on. Thank you. I'm happy to take questions.");
 
   await pres.writeFile({ fileName: OUT });
   await applyTheme(OUT, THEME);

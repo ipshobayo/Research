@@ -35,38 +35,37 @@ Day three. Lunch was a grilled chicken salad with a fruit cup. Dinner was orange
 
 So, did I stay under? Yes, three days out of three. But look how close Days 2 and 3 are to the line. I only stayed under by keeping rice and takeout small, and that's where the hunger came from. These are estimates from typical portions.
 
-## Slide 7: How it felt (2:27–3:03)
+## Slide 7: How it felt (2:27–2:48)
 
-Here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture. Third, it clashed with my heart health. I usually limit soups and stews made with red palm oil because they're high in saturated fat, and low carb steers you toward more meat and exactly those dishes.
+Here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.
 
-## Slide 8: The diet's promises vs. the research (3:03–3:49)
+## Slide 8: The diet's promises vs. the research (2:48–3:33)
 
 The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.
 
-## Slide 9: What works, and what doesn't (for me) (3:49–4:31)
+## Slide 9: What works, and what doesn't (for me) (3:33–4:15)
 
 What works: less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals, 25 grams for women and 38 for men, are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.
 
-## Slide 10: Low-carb myths and truths (4:31–5:12)
+## Slide 10: Low-carb myths and truths (4:15–4:56)
 
 Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.
 
-## Slide 11: Thumbs down. Not for me. (5:12–5:56)
+## Slide 11: Thumbs down. Not for me. (4:56–5:32)
 
-So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it steers you toward meat and palm-oil soups and stews, which means more saturated fat, against my cholesterol goals and the Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.
+So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.
 
 ## Slide 12: References
 
 Skip over this quickly. The small numbers on the slides match this list.
 
-## Slide 13: Thank you (5:56)
+## Slide 13: Thank you (5:32–5:55)
 
-Thank you. I'm happy to take questions.
+To close, 3 John 1:2 says: “Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.” For me, good health means balance that fits my life and my culture, not cutting out the foods I grew up on. Thank you. I'm happy to take questions.
 
 ---
 
 ### If someone asks
-- **"Is palm oil bad because of cholesterol?"** Palm oil itself has no cholesterol; only animal foods do. But it's high in saturated fat, and saturated fat is what raises blood LDL cholesterol.
 - **"How did you count carbs?"** These are estimates from typical portion sizes, not weighed amounts.
 - **"How did you stay under?"** Small portions: small scoops of rice on Day 2, and only a few bites of the orange chicken and fried rice on Day 3. Day 1 was easy because moin moin is beans, not starch. That's exactly why I felt full but not satisfied.
 - **"Would you try it again?"** Not the strict version. I'd keep the parts that worked: less added sugar, more vegetables and protein.
