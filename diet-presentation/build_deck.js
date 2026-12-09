@@ -26,10 +26,9 @@ const REFS = [
   "Evert, A. B., et al. (2019). Nutrition therapy for adults with diabetes or prediabetes: A consensus report. Diabetes Care, 42(5), 731\u2013754. https://doi.org/10.2337/dci19-0014",
   "Institute of Medicine. (2005). Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press. https://doi.org/10.17226/10490",
   "U.S. Department of Agriculture & U.S. Department of Health and Human Services. (2026). Dietary Guidelines for Americans, 2025\u20132030. https://www.dietaryguidelines.gov",
-  "Kreitzman, S. N., Coxon, A. Y., & Szaz, K. F. (1992). Glycogen storage: Illusions of easy weight loss, excessive weight regain, and distortions in estimates of body composition. American Journal of Clinical Nutrition, 56(1 Suppl), 292S\u2013293S. https://doi.org/10.1093/ajcn/56.1.292S",
   "Hall, K. D., & Guo, J. (2017). Obesity energetics: Body weight regulation and the effects of diet composition. Gastroenterology, 152(7), 1718\u20131727. https://doi.org/10.1053/j.gastro.2017.01.052",
-  "Weigle, D. S., et al. (2005). A high-protein diet induces sustained reductions in appetite, ad libitum caloric intake, and body weight despite compensatory changes in diurnal plasma leptin and ghrelin concentrations. American Journal of Clinical Nutrition, 82(1), 41\u201348. https://doi.org/10.1093/ajcn/82.1.41",
-  "Dansinger, M. L., Gleason, J. A., Griffith, J. L., Selker, H. P., & Schaefer, E. J. (2005). Comparison of the Atkins, Ornish, Weight Watchers, and Zone diets for weight loss and heart disease risk reduction: A randomized trial. JAMA, 293(1), 43\u201353. https://doi.org/10.1001/jama.293.1.43",
+  "Leidy, H. J., et al. (2015). The role of protein in weight loss and maintenance. American Journal of Clinical Nutrition, 101(6), 1320S\u20131329S. https://doi.org/10.3945/ajcn.114.084038",
+  "Johnston, B. C., et al. (2014). Comparison of weight loss among named diet programs in overweight and obese adults: A meta-analysis. JAMA, 312(9), 923\u2013933. https://doi.org/10.1001/jama.2014.10397",
 ];
 const t = (text, cite, opts = {}) => {
   const runs = [{ text, options: { ...opts } }];
@@ -189,7 +188,7 @@ async function icon(Comp, color) {
   tb(s, "“", { x: 0.5, y: 1.3, w: 1.2, h: 1.2, fontSize: 120, fontFace: "Cambria", color: C.accent1, objectName: "Quote mark" });
   tb(s, "I was full, but I wasn't satisfied.", { x: 0.6, y: 2.4, w: 5.4, h: 2.4, fontSize: 36, italic: true, fontFace: "Cambria", color: C.text1, objectName: "Pull quote" });
   const felt = [
-    ["Hungry anyway", t("Protein filled me up, as research predicts, but I still wanted my usual carbs.", "9")],
+    ["Hungry anyway", t("Protein filled me up, as research predicts, but I still wanted my usual carbs.", "8")],
     ["Fighting my culture", [{ text: "Most Yoruba meals are built on carbs: rice, yam, pounded yam. Every meal felt like a fight.", options: {} }]],
     ["Clashing with my heart health", t("Low carb steers you toward meat and soups and stews made with red palm oil, which I usually limit because they're high in saturated fat.", "6")],
   ];
@@ -215,8 +214,8 @@ async function icon(Comp, color) {
   s.addTable([
     [hcell("THE PROMISE"), hcell("WHAT THE RESEARCH SAYS"), hcell("VERDICT")],
     [pcell("Cut carbs, lower insulin, burn more fat"), ecell("Insulin does drop, but with calories equal, low carb didn't burn more body fat", "3"), vcell("Partly", C.accent1)],
-    [pcell("No calorie counting needed"), ecell("Protein fills you up, so you eat less, but calories still count", "8,9"), vcell("Partly", C.accent1)],
-    [pcell("Fast results in week one"), ecell("Mostly water: each gram of stored glycogen holds about 3 g of water", "7"), vcell("Misleading", C.accent4)],
+    [pcell("No calorie counting needed"), ecell("Protein fills you up, so you eat less, but calories still count", "7,8"), vcell("Partly", C.accent1)],
+    [pcell("Fast results in week one"), ecell("Mostly water lost along with stored glycogen, not fat", "7"), vcell("Misleading", C.accent4)],
     [pcell("Better blood sugar and triglycerides"), ecell("Supported, especially for type 2 diabetes; LDL can rise for some", "4"), vcell("Mostly true", C.accent2)],
     [pcell("Find your own carb level and you'll succeed"), ecell("Low carb and low fat gave about the same weight loss at 12 months", "2"), vcell("Overstated", C.accent1)],
   ], { x: 0.6, y: 1.55, w: 12.15, colW: [3.9, 6.35, 1.9], rowH: [0.45, 0.88, 0.88, 0.88, 0.88, 0.88], fontSize: 15, color: C.text1, valign: "middle", margin: [0.06, 0.12, 0.06, 0], objectName: "Claims table" });
@@ -234,7 +233,7 @@ async function icon(Comp, color) {
   listCol(0.6, "What works", C.accent2, [
     t("Less added sugar and processed food, as the 2025–2030 Dietary Guidelines advise", "6"),
     t("More vegetables and protein on the plate", "1"),
-    t("Protein keeps you full", "9"),
+    t("Protein keeps you full", "8"),
     t("Can help blood sugar and triglycerides", "4"),
   ], "Works");
   listCol(6.95, "What doesn't (for me)", C.accent1, [
@@ -250,11 +249,11 @@ async function icon(Comp, color) {
   s.addText("Low-carb myths and truths", { placeholder: "title" });
   kick(s, "Dieting truths and myths");
   const myths = [
-    ["MYTH", C.accent4, "“Carbs make you fat”", t("Weight gain comes from eating more calories than you burn, not from one nutrient", "8")],
+    ["MYTH", C.accent4, "“Carbs make you fat”", t("Weight gain comes from eating more calories than you burn, not from one nutrient", "7")],
     ["MYTH", C.accent4, "“The fast loss in week one is fat”", t("It's mostly water stored with glycogen; fat comes off more slowly", "7")],
     ["MYTH", C.accent4, "“On low carb, you can eat unlimited fat”", t("Calories still count, and fat has 9 per gram, more than double carbs or protein", "5")],
     ["TRUE", C.accent2, "Low carb can improve blood sugar and triglycerides", t("Especially for people with type 2 diabetes; LDL can rise for some", "4")],
-    ["TRUE", C.accent2, "The extra protein helps you feel full", t("High-protein diets reduce appetite and how much people eat", "9")],
+    ["TRUE", C.accent2, "The extra protein helps you feel full", t("High-protein diets reduce appetite and how much people eat", "8")],
     ["TRUE", C.accent2, "Strict low carb falls below the RDA for carbs", t("20 g a day is far below the 130 g RDA set for the brain's glucose needs", "5")],
   ];
   const RH = 0.9;
@@ -274,7 +273,7 @@ async function icon(Comp, color) {
   kick(s, "Thumbs up or thumbs down", true);
   const reasons = [
     "It left me full, but never satisfied.",
-    t("I stayed under, but I couldn't keep this up long term.", "10"),
+    t("I stayed under, but I couldn't keep this up long term.", "9"),
     t("It steers me toward saturated fat, against my cholesterol goals.", "6"),
     t("At 12 months it does no better than low fat.", "2"),
   ];
