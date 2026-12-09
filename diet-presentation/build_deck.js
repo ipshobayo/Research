@@ -81,7 +81,7 @@ async function icon(Comp, color) {
     { text: " ", options: { breakLine: true, fontSize: 10 } },
     { text: "[Your name] · [Student ID] · HLTH 640", options: { fontSize: 14, color: C.accent3 } },
   ], { placeholder: "body" });
-  s.addNotes("Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name], and this is what happened over three days.");
+  s.addNotes("Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name]. I'll explain the diet, show you my three days, check its claims against the research, cover the positives and negatives and some myths, and give my verdict.");
 
   // 2. The plan
   pres.addSection({ title: "The diet" });

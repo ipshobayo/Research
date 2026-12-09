@@ -13,7 +13,7 @@
 
 ## Slide 1: Can a Yoruba girl quit carbs? (0:00–0:20)
 
-Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name], and this is what happened over three days.
+Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name]. I'll explain the diet, show you my three days, check its claims against the research, cover the positives and negatives and some myths, and give my verdict.
 
 ## Slide 2: The plan: find your carb limit and stay under it (0:20–1:05)
 
