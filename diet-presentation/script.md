@@ -4,14 +4,14 @@
 
 **Before class:**
 1. Fill in your name and student ID on slide 1.
-2. Fill in the photo dates at the bottom of slides 3 to 5.
+2. Fill in the photo dates at the bottom of slides 4 to 6.
 3. Copy `Living_Low_Carb.pptx` to your jump drive.
 
-**How to tell it:** this is a story, not a report. Look at the class, not the slides, and pause after the opening question, the show of hands on slide 10, and "Thumbs down."
+**How to tell it:** this is a story, not a report. Look at the class, not the slides, and pause after the opening question, the show of hands on slide 11, and "Thumbs down."
 
 ---
 
-## Slide 1: Can a Yoruba girl quit carbs? (0:00–0:30)
+## Slide 1: Can a Yoruba girl quit carbs? (0:00–0:25)
 
 **Talking points**
 - Ask: who's had rice this week? [pause]
@@ -21,12 +21,25 @@
 
 **Script**
 
-Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name]. I'll explain the diet, show you my three days, check its claims against the research, cover the positives and negatives and some myths, and give my verdict.
+Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name]. I'll tell you about the diet, my three days, what the research says, and my verdict.
 
-## Slide 2: The plan: find your carb limit and stay under it (0:30–1:08)
+## Slide 2: Where it comes from: a nutritionist who compared 14 diets (0:25–0:51)
 
 **Talking points**
-- Jonny Bowden's book: find your own carb level
+- Low carb isn't new
+- 1863: Banting cuts bread, sugar, potatoes
+- 1972: Atkins makes it famous
+- 2004: Jonny Bowden, PhD, CNS, "Nutrition Myth Buster", compares 14 diets
+- Big idea: no single low-carb diet fits everyone
+
+**Script**
+
+First, where this diet comes from. Low carb isn't new. In 1863, William Banting lost weight by cutting bread, sugar and potatoes. In 1972, Dr. Robert Atkins made low carb famous. In 2004, Jonny Bowden, a board-certified nutritionist known as the Nutrition Myth Buster, compared 14 of these diets in one book. His big idea: no single low-carb diet fits everyone.
+
+## Slide 3: The plan: find your carb limit and stay under it (0:51–1:18)
+
+**Talking points**
+- No single menu: find your own carb level
 - From 20 g (strict) to 100 g (moderate) a day
 - Eat protein, vegetables, healthy fats; limit rice, yam, bread, sugar
 - "Most of my kitchen"
@@ -34,9 +47,9 @@ Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't
 
 **Script**
 
-Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He says each person should find their own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. You eat chicken, fish, eggs, vegetables, nuts and healthy fats, and limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast; that isn't part of the diet, but it cut out one carb-heavy meal.
+So how does it work? There's no single menu. You find your own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. You limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast, which isn't part of the diet.
 
-## Slide 3: Day 1: moin moin, eggs and bread (1:08–1:24)
+## Slide 4: Day 1: moin moin, eggs and bread (1:18–1:34)
 
 **Talking points**
 - Lunch: chicken Caesar salad, almost no carbs
@@ -47,7 +60,7 @@ Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He 
 
 Day one. Lunch was a chicken Caesar salad: protein and greens, almost no carbs. Dinner was moin moin, a steamed bean pudding, with eggs and wheat bread. About 60 grams, by my estimate. My easiest day.
 
-## Slide 4: Day 2: half scoops of rice, twice (1:24–1:42)
+## Slide 5: Day 2: half scoops of rice, twice (1:34–1:52)
 
 **Talking points**
 - Grain bowl: brown rice is still rice, so a small scoop
@@ -58,7 +71,7 @@ Day one. Lunch was a chicken Caesar salad: protein and greens, almost no carbs. 
 
 Day two. Lunch was a grain bowl with chickpeas and chicken. Brown rice is still rice, so I kept the scoop small. Dinner was chicken stew with rice and broccoli, another small scoop. About 90 grams: under the limit, but still wanting more.
 
-## Slide 5: Day 3: just a few bites of takeout (1:42–2:00)
+## Slide 6: Day 3: just a few bites of takeout (1:52–2:10)
 
 **Talking points**
 - Lunch: grilled chicken salad and a fruit cup
@@ -69,7 +82,7 @@ Day two. Lunch was a grain bowl with chickpeas and chicken. Brown rice is still 
 
 Day three. Lunch was a grilled chicken salad with a fruit cup. Dinner was orange chicken with fried rice. The batter and sweet sauce are carbs too, so I only ate a small portion. About 90 grams. Under again, but still hungry.
 
-## Slide 6: Did I stay under? (2:00–2:20)
+## Slide 7: Did I stay under? (2:10–2:30)
 
 **Talking points**
 - 3 of 3 days under 100 g
@@ -81,7 +94,7 @@ Day three. Lunch was a grilled chicken salad with a fruit cup. Dinner was orange
 
 So, did I stay under? Yes, three days out of three. But look how close Days 2 and 3 are to the line. I only stayed under by keeping rice and takeout small, and that's where the hunger came from. These are estimates from typical portions.
 
-## Slide 7: How it felt (2:20–2:42)
+## Slide 8: How it felt (2:30–2:52)
 
 **Talking points**
 - "The numbers look good, but here's the honest part"
@@ -92,7 +105,7 @@ So, did I stay under? Yes, three days out of three. But look how close Days 2 an
 
 The numbers look good. But here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.
 
-## Slide 8: So I checked the diet's promises (2:42–3:33)
+## Slide 9: So I checked the diet's promises (2:52–3:44)
 
 **Talking points**
 - "Is any of this true?" Five promises
@@ -104,7 +117,7 @@ The numbers look good. But here's the honest part. I was full, but I wasn't sati
 
 So after three days, I wanted to know: is any of this true? The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.
 
-## Slide 9: Some of it worked. The rest didn't fit me. (3:33–4:13)
+## Slide 10: Some of it worked. The rest didn't fit me. (3:44–4:20)
 
 **Talking points**
 - Good: less added sugar, more vegetables and protein, fuller, better blood sugar
@@ -114,9 +127,9 @@ So after three days, I wanted to know: is any of this true? The diet makes five 
 
 **Script**
 
-So what's good about it? Less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.
+So what's good about it? Less added sugar and processed food, as the Dietary Guidelines advise; more vegetables and protein; you stay full; and it can help blood sugar. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.
 
-## Slide 10: What I learned: low-carb myths and truths (4:13–4:59)
+## Slide 11: What I learned: low-carb myths and truths (4:20–5:05)
 
 **Talking points**
 - Show of hands: who thinks carbs make you fat? [pause]
@@ -127,7 +140,7 @@ So what's good about it? Less added sugar and processed food, which the 2025 to 
 
 Quick show of hands: who thinks carbs make you fat? [Pause.] Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.
 
-## Slide 11: Thumbs down. Not for me. (4:59–5:35)
+## Slide 12: Thumbs down. Not for me. (5:05–5:37)
 
 **Talking points**
 - "Can a Yoruba girl quit carbs? Not on this diet." Thumbs down [pause]
@@ -137,13 +150,13 @@ Quick show of hands: who thinks carbs make you fat? [Pause.] Here are the myths 
 
 **Script**
 
-So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.
+So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I couldn't eat this way for long, and sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.
 
-## Slide 12: References
+## Slide 13: References
 
-Skip over this quickly. The small numbers on the slides match this list.
+(Don't read this slide. Leave it up while you move to the last slide.)
 
-## Slide 13: Thank you (5:35–5:58)
+## Slide 14: Thank you (5:37–6:00)
 
 **Talking points**
 - Read 3 John 1:2
