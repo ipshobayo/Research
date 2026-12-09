@@ -70,7 +70,12 @@ async function icon(Comp, color) {
 
   const tb = (s, text, o) => s.addText(text, { margin: 0, isTextBox: true, valign: "top", color: C.text1, ...o });
   // Small rubric label above a story title, so each graded section is easy to spot.
-  const kick = (s, text, dark) => tb(s, text.toUpperCase(), { x: 0.6, y: dark ? 0.32 : 0.16, w: 9, h: 0.28, fontSize: 12, bold: true, charSpacing: 2, color: dark ? C.accent3 : C.accent1, objectName: "Section label" });
+  // Story map along the top: where we are in the talk (the diet, my days, the research, my verdict).
+  const PARTS = ["The diet", "My three days", "What the research says", "My verdict"];
+  const kick = (s, part, dark) => tb(s, PARTS.flatMap((p, k) => [
+      ...(k ? [{ text: "   ›   ", options: { color: dark ? "6F655C" : "C9BFB4" } }] : []),
+      { text: p, options: k === part ? { bold: true, color: dark ? HEX.accent3 : HEX.accent1 } : { color: dark ? "8F857B" : "A59B91" } },
+    ]), { x: 0.6, y: dark ? 0.3 : 0.15, w: 11, h: 0.3, fontSize: 12, objectName: "Story map" });
   const credit = (s) => tb(s, "Photos: author's own meals, [dates].", { x: 0.6, y: 6.95, w: 8, h: 0.3, fontSize: 10, italic: true, color: C.accent5, objectName: "Photo credit" });
 
   // 1. Cover
@@ -89,32 +94,25 @@ async function icon(Comp, color) {
   pres.addSection({ title: "The diet" });
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The diet" });
   s.addText("The plan: find your carb limit and stay under it", { placeholder: "title" });
-  kick(s, "Diet description");
-  tb(s, t("A book by nutrition specialist Jonny Bowden. Instead of one strict menu, you find your own carb level.", "1"),
-    { x: 0.6, y: 1.5, w: 7.0, h: 0.8, fontSize: 18, objectName: "Plan intro" });
-  const foodCard = async (x, head, col, tint, items, note, name) => {
-    const y = 2.45, w = 3.45, h = 3.6;
-    s.addShape(pres.ShapeType.rect, { x, y, w, h, fill: { color: tint }, line: { color: tint }, objectName: name + " card" });
-    tb(s, head, { x: x + 0.25, y: y + 0.18, w: w - 0.5, h: 0.4, fontSize: 18, bold: true, charSpacing: 2, color: col, objectName: name + " heading" });
-    for (const [k, [Ic, label]] of items.entries()) {
-      const row = Math.floor(k / 3), inRow = row === 0 ? Math.min(3, items.length) : items.length - 3;
-      const cw = (w - 0.3) / 3, ox = x + 0.15 + (3 - inRow) * cw / 2;
-      const ix = ox + (k % 3) * cw + (cw - 0.7) / 2, iy = y + 0.75 + row * 1.2;
-      s.addImage({ data: await icon(Ic, col.replace("#", "")), x: ix, y: iy, w: 0.7, h: 0.7, altText: label, objectName: `${name} ${label} icon` });
-      tb(s, label, { x: ox + (k % 3) * cw, y: iy + 0.75, w: cw, h: 0.3, fontSize: 13, align: "center", color: C.text1, objectName: `${name} ${label} label` });
-    }
-    if (note) tb(s, note, { x: x + 0.25, y: y + h - 0.5, w: w - 0.5, h: 0.35, fontSize: 13, italic: true, color: col, objectName: name + " note" });
-  };
-  await foodCard(0.6, "EAT", HEX.accent2, "E6EEE4", [[gi.GiChickenLeg, "Chicken"], [fa.FaFish, "Fish"], [fa.FaEgg, "Eggs"], [gi.GiBroccoli, "Vegetables"], [gi.GiAlmond, "Nuts"], [gi.GiAvocado, "Avocado"]], null, "Eat");
-  await foodCard(4.2, "LIMIT", HEX.accent1, "F7E6DC", [[gi.GiBowlOfRice, "Rice"], [gi.GiPotato, "Yam"], [gi.GiSlicedBread, "Bread"], [gi.GiCupcake, "Sugar"], [gi.GiSodaCan, "Soda"]], "In other words: most of my kitchen.", "Limit");
-  tb(s, [{ text: "My rule: ", options: { bold: true } }, { text: "under 100 g a day, and I skipped breakfast (not part of the diet)." }],
-    { x: 0.6, y: 6.25, w: 7.05, h: 0.45, fontSize: 17, objectName: "My rule" });
+  kick(s, 0);
+  tb(s, t("Living Low Carb is a book by nutrition specialist Jonny Bowden. There's no single menu: you find your own carb level and stay under it.", "1"),
+    { x: 0.6, y: 1.6, w: 6.7, h: 1.2, fontSize: 19, objectName: "Plan intro" });
+  tb(s, [
+    { text: "Eat", options: { bold: true, color: C.accent2, breakLine: true } },
+    { text: "chicken, fish, eggs, vegetables, nuts, olive oil, avocado", options: { breakLine: true } },
+    { text: " ", options: { fontSize: 8, breakLine: true } },
+    { text: "Limit", options: { bold: true, color: C.accent1, breakLine: true } },
+    { text: "rice, yam, bread, sugar, soda", options: { breakLine: true } },
+  ], { x: 0.6, y: 3.0, w: 6.7, h: 2.1, fontSize: 20, objectName: "Eat and limit" });
+  tb(s, "In other words: most of my kitchen.", { x: 0.6, y: 5.2, w: 6.7, h: 0.5, fontSize: 22, italic: true, fontFace: "Cambria", color: C.accent1, objectName: "Aside" });
+  tb(s, [{ text: "My rule: ", options: { bold: true } }, { text: "under 100 g a day. I also skipped breakfast (not part of the diet)." }],
+    { x: 0.6, y: 6.05, w: 6.7, h: 0.6, fontSize: 16, color: C.accent5, objectName: "My rule" });
   s.addShape(pres.ShapeType.rect, { x: 7.9, y: 1.6, w: 4.85, h: 5.1, fill: { color: C.background2 }, line: { color: C.background2 }, objectName: "Number panel" });
   tb(s, "20–100 g", { x: 8.3, y: 1.95, w: 4.2, h: 1.1, fontSize: 54, bold: true, fontFace: "Cambria", color: C.accent1, objectName: "Big number" });
   tb(s, "carbs a day on Living Low Carb", { x: 8.3, y: 3.05, w: 4.2, h: 0.4, fontSize: 16, color: C.text1, objectName: "Big number label" });
   tb(s, t("For comparison, the RDA is 130 g: the amount set to cover the brain's daily need for glucose.", "5"), { x: 8.3, y: 3.85, w: 4.1, h: 1.0, fontSize: 15, color: C.accent5, objectName: "RDA note" });
   tb(s, "A cup of cooked rice has about 45 g. A typical plate of rice or pounded yam can use up most of a day's allowance.", { x: 8.3, y: 4.95, w: 4.1, h: 1.3, fontSize: 15, color: C.accent5, objectName: "Rice note" });
-  s.addNotes("Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He says each person should find their own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. For comparison, the RDA is 130 grams, the amount set to cover the brain's daily need for glucose. You eat chicken, fish, eggs, vegetables, nuts and healthy fats, and limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast; that isn't part of the diet, but it cut out one carb-heavy meal.");
+  s.addNotes("Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He says each person should find their own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. You eat chicken, fish, eggs, vegetables, nuts and healthy fats, and limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast; that isn't part of the diet, but it cut out one carb-heavy meal.");
 
   // 3-5. Days
   pres.addSection({ title: "My three days" });
@@ -135,7 +133,7 @@ async function icon(Comp, color) {
   for (const [i, d] of days.entries()) {
     s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
     s.addText(d.title, { placeholder: "title" });
-    kick(s, `My experience · Day ${i + 1} of 3`);
+    kick(s, 1);
     for (const [j, [f, cap]] of d.photos.entries()) {
       const x = 0.6 + j * 4.1;
       if (f) {
@@ -165,7 +163,7 @@ async function icon(Comp, color) {
   // 6. Scoreboard
   s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
   s.addText("Did I stay under?", { placeholder: "title" });
-  kick(s, "My experience");
+  kick(s, 1);
   // Plain bar chart (a combined bar + line chart made PowerPoint ask to repair the file).
   // The 100 g limit is drawn as a dashed line over a fixed plot area.
   const CH = { x: 0.6, y: 1.5, w: 7.6, h: 5.2 }, PL = { x: 0.04, y: 0.06, w: 0.92, h: 0.82 }, VMAX = 140;
@@ -191,91 +189,90 @@ async function icon(Comp, color) {
   // 7. How it felt
   s = pres.addSlide({ masterName: "Verdict", sectionTitle: "My three days" });
   s.addText("How it felt", { placeholder: "title" });
-  kick(s, "My experience", true);
+  kick(s, 1, true);
   tb(s, "“I was full, but I wasn't satisfied.”", { x: 0.6, y: 2.05, w: 12.1, h: 1.3, fontSize: 46, italic: true, fontFace: "Cambria", color: C.accent3, objectName: "Pull quote" });
   const felt = [
     [fa.FaUtensils, "Hungry anyway", t("Protein filled me up, as research predicts, but I still wanted my usual carbs.", "8")],
     [fa.FaGlobeAfrica, "Fighting my culture", [{ text: "Most Yoruba meals are built on carbs: rice, yam, pounded yam. Every meal felt like a fight.", options: {} }]],
   ];
-  for (const [k, [Ic, h, body]] of felt.entries()) {
-    const x = 0.6 + k * 6.25, y = 4.1;
-    s.addShape(pres.ShapeType.rect, { x, y, w: 5.9, h: 2.55, fill: { color: "3A2F27" }, line: { color: "3A2F27" }, objectName: `Felt ${k + 1} card` });
-    s.addImage({ data: await icon(Ic, HEX.accent1), x: x + 0.35, y: y + 0.35, w: 0.65, h: 0.65, altText: h, objectName: `Felt ${k + 1} icon` });
-    tb(s, h, { x: x + 1.25, y: y + 0.4, w: 4.4, h: 0.55, fontSize: 24, bold: true, color: C.background1, objectName: `Felt ${k + 1} heading` });
-    tb(s, body, { x: x + 0.35, y: y + 1.2, w: 5.2, h: 1.2, fontSize: 18, color: "E8E0D6", objectName: `Felt ${k + 1} text` });
+  for (const [k, [, h, body]] of felt.entries()) {
+    const x = 0.6 + k * 6.25, y = 4.2;
+    s.addShape(pres.ShapeType.line, { x, y, w: 5.6, h: 0, line: { color: HEX.accent1, width: 2 }, objectName: `Felt ${k + 1} rule` });
+    tb(s, h, { x, y: y + 0.25, w: 5.6, h: 0.55, fontSize: 24, bold: true, color: C.background1, objectName: `Felt ${k + 1} heading` });
+    tb(s, body, { x, y: y + 0.9, w: 5.6, h: 1.3, fontSize: 19, color: "E8E0D6", objectName: `Felt ${k + 1} text` });
   }
-  s.addNotes("Here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.");
+  s.addNotes("The numbers look good. But here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.");
 
   // 8. Claims
   pres.addSection({ title: "The evidence" });
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
-  s.addText("The diet's promises vs. the research", { placeholder: "title" });
-  kick(s, "Claims of the diet");
+  s.addText("So I checked the diet's promises", { placeholder: "title" });
+  kick(s, 2);
   const claims = [
-    ["Cut carbs, burn more fat", t("Insulin drops, but with calories equal, low carb didn't burn more body fat", "3"), "PARTLY", HEX.accent3, HEX.dk1],
-    ["No calorie counting needed", t("Protein fills you up, so you eat less, but calories still count", "7,8"), "PARTLY", HEX.accent3, HEX.dk1],
-    ["Fast results in week one", t("Mostly water lost with stored glycogen, not fat", "7"), "MISLEADING", HEX.accent4, "FFFFFF"],
-    ["Better blood sugar and triglycerides", t("Supported, especially for type 2 diabetes; LDL can rise for some", "4"), "MOSTLY TRUE", HEX.accent2, "FFFFFF"],
-    ["Find your carb level and you'll succeed", t("Low carb and low fat gave about the same weight loss at 12 months", "2"), "OVERSTATED", HEX.accent1, "FFFFFF"],
+    ["Cut carbs, burn more fat", t("Insulin drops, but with calories equal, low carb didn't burn more body fat", "3"), "Partly", HEX.accent1, HEX.dk1],
+    ["No calorie counting needed", t("Protein fills you up, so you eat less, but calories still count", "7,8"), "Partly", HEX.accent1, HEX.dk1],
+    ["Fast results in week one", t("Mostly water lost with stored glycogen, not fat", "7"), "Misleading", HEX.accent4, "FFFFFF"],
+    ["Better blood sugar and triglycerides", t("Supported, especially for type 2 diabetes; LDL can rise for some", "4"), "Mostly true", HEX.accent2, "FFFFFF"],
+    ["Find your carb level and you'll succeed", t("Low carb and low fat gave about the same weight loss at 12 months", "2"), "Overstated", HEX.accent1, "FFFFFF"],
   ];
-  tb(s, "THE PROMISE", { x: 0.6, y: 1.45, w: 4.6, h: 0.3, fontSize: 12, bold: true, charSpacing: 2, color: C.accent5, objectName: "Promise header" });
-  tb(s, "WHAT THE RESEARCH SAYS", { x: 5.35, y: 1.45, w: 5.0, h: 0.3, fontSize: 12, bold: true, charSpacing: 2, color: C.accent5, objectName: "Research header" });
+  tb(s, "What it promises", { x: 0.8, y: 1.45, w: 4.4, h: 0.3, fontSize: 13, bold: true, color: C.accent5, objectName: "Promise header" });
+  tb(s, "What the research says", { x: 5.35, y: 1.45, w: 5.0, h: 0.3, fontSize: 13, bold: true, color: C.accent5, objectName: "Research header" });
+  tb(s, "Verdict", { x: 10.55, y: 1.45, w: 2.1, h: 0.3, fontSize: 13, bold: true, color: C.accent5, objectName: "Verdict header" });
   claims.forEach(([promise, fact, verdict, fill, ink], k) => {
     const y = 1.85 + k * 1.0;
     s.addShape(pres.ShapeType.rect, { x: 0.6, y, w: 12.15, h: 0.88, fill: { color: k % 2 ? "FFFFFF" : "F4EFE8" }, line: { color: k % 2 ? "FFFFFF" : "F4EFE8" }, objectName: `Claim ${k + 1} band` });
     tb(s, promise, { x: 0.8, y, w: 4.4, h: 0.88, fontSize: 19, bold: true, valign: "middle", objectName: `Claim ${k + 1} promise` });
     tb(s, fact, { x: 5.35, y, w: 5.0, h: 0.88, fontSize: 15, valign: "middle", color: C.text1, objectName: `Claim ${k + 1} research` });
-    s.addText(verdict, { shape: pres.ShapeType.roundRect, rectRadius: 0.12, x: 10.55, y: y + 0.19, w: 2.0, h: 0.5, fill: { color: fill }, line: { color: fill }, fontSize: 13, bold: true, charSpacing: 1, color: ink, align: "center", valign: "middle", margin: 0, objectName: `Claim ${k + 1} verdict` });
+    tb(s, verdict, { x: 10.55, y, w: 2.1, h: 0.88, fontSize: 20, bold: true, italic: true, fontFace: "Cambria", color: fill, valign: "middle", objectName: `Claim ${k + 1} verdict` });
   });
-  s.addNotes("The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.");
+  s.addNotes("So after three days, I wanted to know: is any of this true? The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.");
 
   // 9. Good and bad
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
-  s.addText("What works, and what doesn't (for me)", { placeholder: "title" });
-  kick(s, "Positives and negatives");
-  const checkCol = async (x, head, col, Ic, items, name) => {
-    s.addText(head, { shape: pres.ShapeType.rect, x, y: 1.5, w: 5.9, h: 0.6, fill: { color: col }, line: { color: col }, fontSize: 18, bold: true, charSpacing: 2, color: "FFFFFF", margin: [0, 0, 0, 0.25], valign: "middle", objectName: name + " heading" });
-    const ic = await icon(Ic, col);
+  s.addText("Some of it worked. The rest didn't fit me.", { placeholder: "title" });
+  kick(s, 2);
+  const checkCol = async (x, head, col, mark, items, name) => {
+    tb(s, head, { x, y: 1.5, w: 5.9, h: 0.55, fontSize: 24, bold: true, fontFace: "Cambria", color: col, objectName: name + " heading" });
+    s.addShape(pres.ShapeType.line, { x, y: 2.12, w: 5.9, h: 0, line: { color: col, width: 2 }, objectName: name + " rule" });
     items.forEach((it, k) => {
-      const y = 2.35 + k * 1.12;
-      s.addImage({ data: ic, x: x + 0.1, y: y + 0.08, w: 0.45, h: 0.45, altText: name === "Works" ? "Check" : "Cross", objectName: `${name} ${k + 1} icon` });
-      tb(s, it, { x: x + 0.75, y, w: 5.1, h: 0.95, fontSize: 18, objectName: `${name} ${k + 1} text` });
+      const y = 2.4 + k * 1.1;
+      tb(s, mark, { x, y: y - 0.12, w: 0.5, h: 0.6, fontSize: 30, bold: true, fontFace: "Cambria", color: col, objectName: `${name} ${k + 1} mark` });
+      tb(s, it, { x: x + 0.55, y, w: 5.3, h: 0.95, fontSize: 18, objectName: `${name} ${k + 1} text` });
     });
   };
-  await checkCol(0.6, "WHAT WORKS", HEX.accent2, fa.FaCheckCircle, [
+  await checkCol(0.6, "What worked", HEX.accent2, "+", [
     t("Less added sugar and processed food", "6"),
     t("More vegetables and protein on the plate", "1"),
     t("Protein keeps you full", "8"),
     t("Can help blood sugar and triglycerides", "4"),
   ], "Works");
-  await checkCol(6.85, "WHAT DOESN'T (FOR ME)", HEX.accent1, fa.FaTimesCircle, [
+  await checkCol(6.85, "What didn't (for me)", HEX.accent1, "–", [
     t("Strict levels fall below the 130 g RDA and the 45–65% AMDR for carbs", "5"),
     t("Hard to reach fiber goals (25 g women, 38 g men)", "5"),
     t("Easy to go over the saturated fat limit (under 10% of calories)", "6"),
     [{ text: "Doesn't fit cultures where carbs are the meal", options: {} }],
   ], "Doesnt");
-  s.addNotes("What works: less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals, 25 grams for women and 38 for men, are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
+  s.addNotes("So what's good about it? Less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
 
   // 10. Myths
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
-  s.addText("Low-carb myths and truths", { placeholder: "title" });
-  kick(s, "Dieting truths and myths");
+  s.addText("What I learned: low-carb myths and truths", { placeholder: "title" });
+  kick(s, 2);
   const mtPanel = async (x, head, col, tint, Ic, items, name) => {
     s.addShape(pres.ShapeType.rect, { x, y: 1.45, w: 5.9, h: 5.3, fill: { color: tint }, line: { color: tint }, objectName: name + " panel" });
-    s.addImage({ data: await icon(Ic, col), x: x + 0.3, y: 1.65, w: 0.5, h: 0.5, altText: head, objectName: name + " icon" });
-    tb(s, head, { x: x + 0.95, y: 1.67, w: 4.5, h: 0.5, fontSize: 24, bold: true, charSpacing: 3, color: col, objectName: name + " heading" });
+    tb(s, head, { x: x + 0.3, y: 1.62, w: 5.3, h: 0.55, fontSize: 26, bold: true, fontFace: "Cambria", color: col, objectName: name + " heading" });
     items.forEach(([claim, fact], k) => {
       const y = 2.45 + k * 1.42;
       tb(s, claim, { x: x + 0.3, y, w: 5.3, h: 0.5, fontSize: 19, bold: true, objectName: `${name} ${k + 1} claim` });
       tb(s, fact, { x: x + 0.3, y: y + 0.5, w: 5.3, h: 0.8, fontSize: 15, color: C.text1, objectName: `${name} ${k + 1} fact` });
     });
   };
-  await mtPanel(0.6, "MYTHS", HEX.accent4, "F6E4E2", fa.FaTimes, [
+  await mtPanel(0.6, "Myths", HEX.accent4, "F6E4E2", null, [
     ["“Carbs make you fat”", t("Weight gain comes from eating more calories than you burn", "7")],
     ["“The fast loss in week one is fat”", t("It's mostly water stored with glycogen; fat comes off slowly", "7")],
     ["“You can eat unlimited fat”", t("Calories still count; fat has 9 per gram, double carbs or protein", "5")],
   ], "Myths");
-  await mtPanel(6.85, "TRUTHS", HEX.accent2, "E4EEE4", fa.FaCheck, [
+  await mtPanel(6.85, "Truths", HEX.accent2, "E4EEE4", null, [
     ["It can improve blood sugar", t("And triglycerides, especially in type 2 diabetes", "4")],
     ["The extra protein fills you up", t("High-protein diets reduce appetite and how much people eat", "8")],
     ["Strict low carb is below the RDA", t("20 g a day is far below the 130 g the brain needs", "5")],
@@ -286,7 +283,7 @@ async function icon(Comp, color) {
   pres.addSection({ title: "Verdict" });
   s = pres.addSlide({ masterName: "Verdict", sectionTitle: "Verdict" });
   s.addText("Thumbs down. Not for me.", { placeholder: "title" });
-  kick(s, "Thumbs up or thumbs down", true);
+  kick(s, 3, true);
   const reasons = [
     "It left me full, but never satisfied.",
     t("I stayed under, but I couldn't keep this up long term.", "9"),

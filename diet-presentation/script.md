@@ -15,43 +15,43 @@
 
 Raise your hand if you've had rice this week. [Pause.] In my house, carbs aren't a side dish; they are the meal. I'm a Yoruba girl, and for this project I picked the diet that takes them away: Living Low Carb. I'm [name]. I'll explain the diet, show you my three days, check its claims against the research, cover the positives and negatives and some myths, and give my verdict.
 
-## Slide 2: The plan: find your carb limit and stay under it (0:30–1:16)
+## Slide 2: The plan: find your carb limit and stay under it (0:30–1:08)
 
-Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He says each person should find their own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. For comparison, the RDA is 130 grams, the amount set to cover the brain's daily need for glucose. You eat chicken, fish, eggs, vegetables, nuts and healthy fats, and limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast; that isn't part of the diet, but it cut out one carb-heavy meal.
+Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He says each person should find their own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. You eat chicken, fish, eggs, vegetables, nuts and healthy fats, and limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast; that isn't part of the diet, but it cut out one carb-heavy meal.
 
-## Slide 3: Day 1: moin moin, eggs and bread (1:16–1:31)
+## Slide 3: Day 1: moin moin, eggs and bread (1:08–1:24)
 
 Day one. Lunch was a chicken Caesar salad: protein and greens, almost no carbs. Dinner was moin moin, a steamed bean pudding, with eggs and wheat bread. About 60 grams, by my estimate. My easiest day.
 
-## Slide 4: Day 2: half scoops of rice, twice (1:31–1:50)
+## Slide 4: Day 2: half scoops of rice, twice (1:24–1:42)
 
 Day two. Lunch was a grain bowl with chickpeas and chicken. Brown rice is still rice, so I kept the scoop small. Dinner was chicken stew with rice and broccoli, another small scoop. About 90 grams: under the limit, but still wanting more.
 
-## Slide 5: Day 3: just a few bites of takeout (1:50–2:08)
+## Slide 5: Day 3: just a few bites of takeout (1:42–2:00)
 
 Day three. Lunch was a grilled chicken salad with a fruit cup. Dinner was orange chicken with fried rice. The batter and sweet sauce are carbs too, so I only ate a small portion. About 90 grams. Under again, but still hungry.
 
-## Slide 6: Did I stay under? (2:08–2:27)
+## Slide 6: Did I stay under? (2:00–2:20)
 
 So, did I stay under? Yes, three days out of three. But look how close Days 2 and 3 are to the line. I only stayed under by keeping rice and takeout small, and that's where the hunger came from. These are estimates from typical portions.
 
-## Slide 7: How it felt (2:27–2:48)
+## Slide 7: How it felt (2:20–2:42)
 
-Here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.
+The numbers look good. But here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.
 
-## Slide 8: The diet's promises vs. the research (2:48–3:33)
+## Slide 8: So I checked the diet's promises (2:42–3:33)
 
-The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.
+So after three days, I wanted to know: is any of this true? The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.
 
-## Slide 9: What works, and what doesn't (for me) (3:33–4:15)
+## Slide 9: Some of it worked. The rest didn't fit me. (3:33–4:13)
 
-What works: less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals, 25 grams for women and 38 for men, are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.
+So what's good about it? Less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.
 
-## Slide 10: Low-carb myths and truths (4:15–5:01)
+## Slide 10: What I learned: low-carb myths and truths (4:13–4:59)
 
 Quick show of hands: who thinks carbs make you fat? [Pause.] Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.
 
-## Slide 11: Thumbs down. Not for me. (5:01–5:37)
+## Slide 11: Thumbs down. Not for me. (4:59–5:35)
 
 So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.
 
@@ -59,7 +59,7 @@ So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me
 
 Skip over this quickly. The small numbers on the slides match this list.
 
-## Slide 13: Thank you (5:37–6:00)
+## Slide 13: Thank you (5:35–5:58)
 
 To close, 3 John 1:2 says: “Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.” For me, good health means balance that fits my life and my culture, not cutting out the foods I grew up on. Thank you. I'm happy to take questions.
 
