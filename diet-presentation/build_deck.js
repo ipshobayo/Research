@@ -107,7 +107,7 @@ async function icon(Comp, color) {
   tb(s, "carbs a day on Living Low Carb", { x: 8.3, y: 3.05, w: 4.2, h: 0.4, fontSize: 16, color: C.text1, objectName: "Big number label" });
   tb(s, t("For comparison, the RDA is 130 g: the amount set to cover the brain's daily need for glucose.", "5"), { x: 8.3, y: 3.85, w: 4.1, h: 1.0, fontSize: 15, color: C.accent5, objectName: "RDA note" });
   tb(s, "A cup of cooked rice has about 45 g. A typical plate of rice or pounded yam can use up most of a day's allowance.", { x: 8.3, y: 4.95, w: 4.1, h: 1.3, fontSize: 15, color: C.accent5, objectName: "Rice note" });
-  s.addNotes("Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He looked at Atkins, South Beach, the Zone and others, and says each person should find their own carb level, anywhere from about 20 grams a day on the strict end to about 100 on the moderate end. For comparison, the RDA is 130 grams, the amount set to cover the brain's daily need for glucose. You eat chicken, fish, eggs, vegetables, nuts and healthy fats. You limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was to stay under 100 grams a day. I also skipped breakfast every day. That isn't part of the diet, but it cut out one carb-heavy meal.");
+  s.addNotes("Living Low Carb is a book by Jonny Bowden, a certified nutrition specialist. He says each person should find their own carb level, from about 20 grams a day on the strict end to about 100 on the moderate end. For comparison, the RDA is 130 grams, the amount set to cover the brain's daily need for glucose. You eat chicken, fish, eggs, vegetables, nuts and healthy fats, and limit rice, yam, bread and sugar. In other words, most of my kitchen. My rule was under 100 grams a day. I also skipped breakfast; that isn't part of the diet, but it cut out one carb-heavy meal.");
 
   // 3-5. Days
   pres.addSection({ title: "My three days" });
@@ -115,15 +115,15 @@ async function icon(Comp, color) {
     { title: "Day 1: moin moin, eggs and bread", carbs: 60,
       photos: [["day1_chicken_caesar.jpg", "Lunch: chicken Caesar salad"], ["day1_moin_moin.jpg", "Dinner: moin moin, eggs and wheat bread"]],
       story: "Lunch was chicken, lettuce and parmesan, almost no carbs. Dinner was moin moin, a steamed bean pudding full of protein and fiber, with eggs and wheat bread. My easiest day.",
-      notes: "Day one started well. Lunch was a chicken Caesar salad: protein, greens, almost no carbs. Dinner was moin moin, a steamed bean pudding with protein and fiber, with eggs and wheat bread. The bread was most of my carbs for the day. About 60 grams, by my estimate. My easiest day." },
+      notes: "Day one. Lunch was a chicken Caesar salad: protein and greens, almost no carbs. Dinner was moin moin, a steamed bean pudding, with eggs and wheat bread. About 60 grams, by my estimate. My easiest day." },
     { title: "Day 2: half scoops of rice, twice", carbs: 90,
-      photos: [["day2_grain_bowl.jpg", "Grain bowl with chickpeas, chicken and brown rice"], ["day2_chicken_stew.jpg", "Chicken stew with rice and broccoli"]],
+      photos: [["day2_grain_bowl.jpg", "Lunch: grain bowl with chickpeas, chicken and brown rice"], ["day2_chicken_stew.jpg", "Dinner: chicken stew with rice and broccoli"]],
       story: "Brown rice is still rice, so I kept the scoop small in my grain bowl. Then stew with rice for dinner, a small scoop again. Under the limit, and still wanting more.",
-      notes: "Day two, lunch was a grain bowl with chickpeas, chicken and vegetables. Brown rice is still rice, so I kept the scoop small. Dinner was chicken stew with rice and broccoli, and again, a small scoop of rice. About 90 grams. I stayed under, but I finished both meals still wanting more." },
+      notes: "Day two. Lunch was a grain bowl with chickpeas and chicken. Brown rice is still rice, so I kept the scoop small. Dinner was chicken stew with rice and broccoli, another small scoop. About 90 grams: under the limit, but still wanting more." },
     { title: "Day 3: just a few bites of takeout", carbs: 90,
       photos: [["day3_chicken_salad.jpg", "Lunch: grilled chicken salad with a fruit cup"], ["day3_orange_chicken.jpg", "Dinner: orange chicken with fried rice"]],
       story: "Lunch was a grilled chicken salad with a fruit cup. Dinner was orange chicken with fried rice. The batter and sweet sauce are carbs too, so I only ate a small portion.",
-      notes: "Day three, lunch was a grilled chicken salad with a fruit cup. Dinner was orange chicken with fried rice and vegetables. It's not just the rice: the batter and the sweet sauce are carbs too. So I only ate a small portion. About 90 grams. Under the limit again, but I was still hungry." },
+      notes: "Day three. Lunch was a grilled chicken salad with a fruit cup. Dinner was orange chicken with fried rice. The batter and sweet sauce are carbs too, so I only ate a small portion. About 90 grams. Under again, but still hungry." },
   ];
   for (const [i, d] of days.entries()) {
     s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
@@ -179,7 +179,7 @@ async function icon(Comp, color) {
   tb(s, "days under the limit", { x: 8.8, y: 2.95, w: 4.0, h: 0.4, fontSize: 18, color: C.text1, objectName: "Score label" });
   tb(s, "I stayed under every day, but only by keeping rice and takeout to small portions. That's where the hunger came from.", { x: 8.8, y: 3.8, w: 3.95, h: 2.0, fontSize: 17, color: C.accent5, objectName: "Score note" });
   tb(s, "Carb amounts are my estimates from typical portions.", { x: 8.8, y: 6.3, w: 3.95, h: 0.4, fontSize: 11, italic: true, color: C.accent5, objectName: "Estimate note" });
-  s.addNotes("So, did I stay under? Yes: three days out of three. But look at how close Days 2 and 3 are to the line. The only way I stayed under was by keeping rice and takeout to small portions, and that's where the hunger came from. These are my estimates from typical portion sizes.");
+  s.addNotes("So, did I stay under? Yes, three days out of three. But look how close Days 2 and 3 are to the line. I only stayed under by keeping rice and takeout small, and that's where the hunger came from. These are estimates from typical portions.");
 
   // 7. How it felt
   s = pres.addSlide({ masterName: "Story", sectionTitle: "My three days" });
@@ -190,14 +190,14 @@ async function icon(Comp, color) {
   const felt = [
     ["Hungry anyway", t("Protein filled me up, as research predicts, but I still wanted my usual carbs.", "9")],
     ["Fighting my culture", [{ text: "Most Yoruba meals are built on carbs: rice, yam, pounded yam. Every meal felt like a fight.", options: {} }]],
-    ["Clashing with my heart health", t("Cutting carbs meant more meat and more soups made with red palm oil, which I usually limit because it's high in saturated fat.", "6")],
+    ["Clashing with my heart health", t("Low carb steers you toward meat and soups and stews made with red palm oil, which I usually limit because they're high in saturated fat.", "6")],
   ];
   felt.forEach(([h, body], i) => {
     const y = 1.55 + i * 1.75;
     tb(s, h, { x: 6.9, y, w: 5.85, h: 0.45, fontSize: 20, bold: true, color: C.accent1, objectName: `Felt ${i + 1} heading` });
     tb(s, body, { x: 6.9, y: y + 0.45, w: 5.85, h: 1.2, fontSize: 16, color: C.text1, objectName: `Felt ${i + 1} text` });
   });
-  s.addNotes("Here's the honest part. I was full, but I wasn't satisfied. That actually matches research showing that high-protein diets reduce appetite. My stomach was full; I still wanted my rice. Second, most Yoruba meals are built on carbs, so I was fighting my culture at every meal. Third, it clashed with something I already do for my health. I usually limit soups made with red palm oil, because they're high in saturated fat. Cutting carbs pushed me toward more meat and more of those soups.");
+  s.addNotes("Here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture. Third, it clashed with my heart health. I usually limit soups and stews made with red palm oil because they're high in saturated fat, and low carb steers you toward more meat and exactly those dishes.");
 
   // 8. Claims
   pres.addSection({ title: "The evidence" });
@@ -219,7 +219,7 @@ async function icon(Comp, color) {
     [pcell("Better blood sugar and triglycerides"), ecell("Supported, especially for type 2 diabetes; LDL can rise for some", "4"), vcell("Mostly true", C.accent2)],
     [pcell("Find your own carb level and you'll succeed"), ecell("Low carb and low fat gave about the same weight loss at 12 months", "2"), vcell("Overstated", C.accent1)],
   ], { x: 0.6, y: 1.55, w: 12.15, colW: [3.9, 6.35, 1.9], rowH: [0.45, 0.88, 0.88, 0.88, 0.88, 0.88], fontSize: 15, color: C.text1, valign: "middle", margin: [0.06, 0.12, 0.06, 0], objectName: "Claims table" });
-  s.addNotes("The diet makes five big promises. One: cut carbs, lower insulin, burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so people eat less, but calories still count. Three: fast results in week one. Misleading, because that's mostly water: each gram of glycogen holds about 3 grams of water. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes, though LDL can rise. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.");
+  s.addNotes("The diet makes five big promises. One: cut carbs and you'll burn more fat. Insulin does drop, but in a controlled study by Kevin Hall, with calories equal, low carb did not burn more body fat. Partly true. Two: no calorie counting. Protein fills you up, so you eat less, but calories still count. Three: fast results in week one. Misleading: that's mostly water stored with glycogen. Four: better blood sugar and triglycerides. Mostly true, especially for type 2 diabetes. Five: find your carb level and you'll succeed. Overstated: the DIETFITS study found low carb and low fat gave about the same weight loss after a year.");
 
   // 9. Good and bad
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
@@ -242,7 +242,7 @@ async function icon(Comp, color) {
     t("Easy to go over the saturated fat limit (under 10% of calories)", "6"),
     "Doesn't fit cultures where carbs are the meal (my 3 days)",
   ], "Doesnt");
-  s.addNotes("What works: it cuts added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit. It puts more vegetables and protein on the plate. Protein keeps you full. And it can help blood sugar and triglycerides. What doesn't work, at least for me: strict levels fall below the 130-gram RDA and below the AMDR of 45 to 65 percent of calories from carbohydrate. It's hard to reach fiber goals, 25 grams for women and 38 for men, without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
+  s.addNotes("What works: less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals, 25 grams for women and 38 for men, are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.");
 
   // 10. Myths
   s = pres.addSlide({ masterName: "Story", sectionTitle: "The evidence" });
@@ -262,7 +262,7 @@ async function icon(Comp, color) {
     tb(s, fact, { x: 7.0, y, w: 5.75, h: 0.9, fontSize: 15, color: C.accent5, valign: "middle", objectName: `Myth ${i + 1} fact` });
     if (i < myths.length - 1) s.addShape(pres.ShapeType.line, { x: 0.6, y: y + 0.97, w: 12.15, h: 0, line: { color: "DDD5CC", width: 0.75 }, objectName: `Myth ${i + 1} rule` });
   });
-  s.addNotes("Here are some myths I had to unlearn. Carbs make you fat: myth; weight gain comes from eating more calories than you burn. The first pounds you lose are fat: myth; that's mostly water and glycogen. On low carb, fat is unlimited: myth; fat has 9 calories per gram. Red palm oil is full of cholesterol: half true. Plant oils have no cholesterol at all, but palm oil is high in saturated fat, which raises LDL cholesterol in your blood. And one truth: the best diet is the one you can stick to.");
+  s.addNotes("Here are some myths I had to unlearn. Carbs make you fat: myth; weight gain comes from too many calories. The first pounds you lose are fat: myth; that's mostly water. On low carb, fat is unlimited: myth; fat has 9 calories per gram. Red palm oil is full of cholesterol: half true. Plant oils have no cholesterol, but palm oil is high in saturated fat, which raises LDL cholesterol in your blood. And one truth: the best diet is the one you can stick to.");
 
   // 11. Verdict
   pres.addSection({ title: "Verdict" });
@@ -272,7 +272,7 @@ async function icon(Comp, color) {
   const reasons = [
     "It left me full, but never satisfied.",
     t("I stayed under, but I couldn't keep this up long term.", "2"),
-    t("It pushed me toward saturated fat, against my cholesterol goals.", "6"),
+    t("It steers me toward saturated fat, against my cholesterol goals.", "6"),
     t("At 12 months it does no better than low fat.", "2"),
   ];
   reasons.forEach((rr, i) => {
@@ -283,7 +283,7 @@ async function icon(Comp, color) {
   tb(s, [{ text: "What I'm keeping: ", options: { bold: true, color: C.accent3 } }, { text: "less added sugar, and more vegetables and protein on my plate.", options: { color: C.background1 } }],
     { x: 0.6, y: 6.15, w: 8.4, h: 0.7, fontSize: 18, objectName: "Keeping" });
   s.addImage({ data: await icon(fa.FaThumbsDown, HEX.accent1), x: 9.7, y: 2.2, w: 2.8, h: 2.8, objectName: "Thumbs down" });
-  s.addNotes("So, can a Yoruba girl quit carbs? Not on this diet. My verdict is thumbs down. One: it left me full, but never satisfied. Two: I stayed under the limit for three days, but I couldn't keep eating this way for long, and research says sticking with a diet matters more than which diet it is. Three: it pushed me toward more saturated fat from meat and palm-oil soups, which works against my cholesterol goals and the Dietary Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat, because weight loss comes down to calories. What I'm keeping: less added sugar, and more vegetables and protein on my plate.");
+  s.addNotes("So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it steers you toward meat and palm-oil soups and stews, which means more saturated fat, against my cholesterol goals and the Guidelines' limit of under 10 percent of calories. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.");
 
   // 12. References
   pres.addSection({ title: "References" });
