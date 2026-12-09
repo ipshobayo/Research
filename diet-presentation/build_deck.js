@@ -294,7 +294,7 @@ async function icon(Comp, color) {
 
   // 13. Thanks
   s = pres.addSlide({ masterName: "Photo Cover", sectionTitle: "References" });
-  s.addImage({ path: P("day3_chicken_salad.jpg"), x: 5.833, y: 0, w: 7.5, h: 7.5, altText: "Grilled chicken salad with a fruit cup", objectName: "Closing photo" });
+  s.addImage({ path: P("day3_orange_chicken.jpg"), x: 5.833, y: 0, w: 7.5, h: 7.5, altText: "Orange chicken with fried rice", objectName: "Closing photo" });
   s.addText("Thank you", { placeholder: "title" });
   s.addText("Questions?", { placeholder: "body" });
   s.addNotes("Thank you. I'm happy to take questions.");
