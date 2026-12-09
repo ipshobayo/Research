@@ -14,12 +14,13 @@ const THEME = {
   headFontFace: "Cambria",
   bodyFontFace: "Calibri",
   colors: {
-    dk1: "1F1A17", lt1: "FFFFFF", dk2: "2A211B", lt2: "F4EFE8",
-    accent1: "C8501C", accent2: "3C6E47", accent3: "E9B44C", accent4: "B23A3A",
-    accent5: "6F655C", accent6: "A8C3A0", hlink: "C8501C", folHlink: "6F655C",
+    dk1: "1C2420", lt1: "FFFFFF", dk2: "0E3B2B", lt2: "EEF3EC",
+    accent1: "008751", accent2: "3C6E47", accent3: "E9B44C", accent4: "B23A3A",
+    accent5: "5E6B63", accent6: "A8C3A0", hlink: "008751", folHlink: "5E6B63",
   },
 };
 const HEX = THEME.colors;
+const WARN = "C0532A"; // terracotta for "limit", "over" and negatives
 const REFS = [
   "Bowden, J. (2013). Living Low Carb: Controlled-Carbohydrate Eating for Long-Term Weight Loss (rev. ed.). Sterling.",
   "Gardner, C. D., et al. (2018). Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults (DIETFITS). JAMA, 319(7), 667\u2013679. https://doi.org/10.1001/jama.2018.0245",
@@ -76,8 +77,8 @@ async function icon(Comp, color) {
   // Story map along the top: where we are in the talk (the diet, my days, the research, my verdict).
   const PARTS = ["The diet", "My three days", "What the research says", "My verdict"];
   const kick = (s, part, dark) => tb(s, PARTS.flatMap((p, k) => [
-      ...(k ? [{ text: "   ›   ", options: { color: dark ? "6F655C" : "C9BFB4" } }] : []),
-      { text: p, options: k === part ? { bold: true, color: dark ? HEX.accent3 : HEX.accent1 } : { color: dark ? "8F857B" : "A59B91" } },
+      ...(k ? [{ text: "   ›   ", options: { color: dark ? "4F7A66" : "C5CFC9" } }] : []),
+      { text: p, options: k === part ? { bold: true, color: dark ? HEX.accent3 : HEX.accent1 } : { color: dark ? "86A595" : "98A49D" } },
     ]), { x: 0.6, y: dark ? 0.3 : 0.15, w: 11, h: 0.3, fontSize: 12, objectName: "Story map" });
   const credit = (s) => tb(s, "Photos: author's own meals, [dates].", { x: 0.6, y: 6.95, w: 8, h: 0.3, fontSize: 10, italic: true, color: C.accent5, objectName: "Photo credit" });
 
@@ -104,7 +105,7 @@ async function icon(Comp, color) {
     { text: "Eat", options: { bold: true, color: C.accent2, breakLine: true } },
     { text: "chicken, fish, eggs, vegetables, nuts, olive oil, avocado", options: { breakLine: true } },
     { text: " ", options: { fontSize: 8, breakLine: true } },
-    { text: "Limit", options: { bold: true, color: C.accent1, breakLine: true } },
+    { text: "Limit", options: { bold: true, color: WARN, breakLine: true } },
     { text: "rice, yam, bread, sugar, soda", options: { breakLine: true } },
   ], { x: 0.6, y: 3.0, w: 6.7, h: 2.1, fontSize: 20, objectName: "Eat and limit" });
   tb(s, "In other words: most of my kitchen.", { x: 0.6, y: 5.2, w: 6.7, h: 0.5, fontSize: 22, italic: true, fontFace: "Cambria", color: C.accent1, objectName: "Aside" });
@@ -149,7 +150,7 @@ async function icon(Comp, color) {
       tb(s, cap, { x, y: 5.55, w: 3.9, h: 0.6, fontSize: 14, color: C.accent5, objectName: `Day ${i + 1} caption ${j + 1}` });
     }
     const over = d.carbs > 100;
-    const col = over ? C.accent1 : C.accent2;
+    const col = over ? WARN : C.accent2;
     tb(s, `~${d.carbs} g`, { x: 9.1, y: 1.45, w: 3.7, h: 1.0, fontSize: 54, bold: true, fontFace: "Cambria", color: col, objectName: `Day ${i + 1} carbs` });
     tb(s, "carbs that day (my estimate)", { x: 9.1, y: 2.45, w: 3.7, h: 0.35, fontSize: 14, color: C.accent5, objectName: `Day ${i + 1} carbs label` });
     // carb meter: 0-200 g, limit at 100 g
@@ -200,9 +201,9 @@ async function icon(Comp, color) {
   ];
   for (const [k, [, h, body]] of felt.entries()) {
     const x = 0.6 + k * 6.25, y = 4.2;
-    s.addShape(pres.ShapeType.line, { x, y, w: 5.6, h: 0, line: { color: HEX.accent1, width: 2 }, objectName: `Felt ${k + 1} rule` });
+    s.addShape(pres.ShapeType.line, { x, y, w: 5.6, h: 0, line: { color: HEX.accent3, width: 2 }, objectName: `Felt ${k + 1} rule` });
     tb(s, h, { x, y: y + 0.25, w: 5.6, h: 0.55, fontSize: 24, bold: true, color: C.background1, objectName: `Felt ${k + 1} heading` });
-    tb(s, body, { x, y: y + 0.9, w: 5.6, h: 1.3, fontSize: 19, color: "E8E0D6", objectName: `Felt ${k + 1} text` });
+    tb(s, body, { x, y: y + 0.9, w: 5.6, h: 1.3, fontSize: 19, color: "E3EDE6", objectName: `Felt ${k + 1} text` });
   }
   notes(s, 7, "The numbers look good. But here's the honest part. I was full, but I wasn't satisfied. That matches research showing high-protein diets reduce appetite: my stomach was full, but I still wanted my rice. Second, most Yoruba meals are built on carbs, so every meal felt like a fight with my culture.");
 
@@ -212,18 +213,18 @@ async function icon(Comp, color) {
   s.addText("So I checked the diet's promises", { placeholder: "title" });
   kick(s, 2);
   const claims = [
-    ["Cut carbs, burn more fat", t("Insulin drops, but with calories equal, low carb didn't burn more body fat", "3"), "Partly", HEX.accent1, HEX.dk1],
-    ["No calorie counting needed", t("Protein fills you up, so you eat less, but calories still count", "7,8"), "Partly", HEX.accent1, HEX.dk1],
+    ["Cut carbs, burn more fat", t("Insulin drops, but with calories equal, low carb didn't burn more body fat", "3"), "Partly", WARN, HEX.dk1],
+    ["No calorie counting needed", t("Protein fills you up, so you eat less, but calories still count", "7,8"), "Partly", WARN, HEX.dk1],
     ["Fast results in week one", t("Mostly water lost with stored glycogen, not fat", "7"), "Misleading", HEX.accent4, "FFFFFF"],
     ["Better blood sugar and triglycerides", t("Supported, especially for type 2 diabetes; LDL can rise for some", "4"), "Mostly true", HEX.accent2, "FFFFFF"],
-    ["Find your carb level and you'll succeed", t("Low carb and low fat gave about the same weight loss at 12 months", "2"), "Overstated", HEX.accent1, "FFFFFF"],
+    ["Find your carb level and you'll succeed", t("Low carb and low fat gave about the same weight loss at 12 months", "2"), "Overstated", WARN, "FFFFFF"],
   ];
   tb(s, "What it promises", { x: 0.8, y: 1.45, w: 4.4, h: 0.3, fontSize: 13, bold: true, color: C.accent5, objectName: "Promise header" });
   tb(s, "What the research says", { x: 5.35, y: 1.45, w: 5.0, h: 0.3, fontSize: 13, bold: true, color: C.accent5, objectName: "Research header" });
   tb(s, "Verdict", { x: 10.55, y: 1.45, w: 2.1, h: 0.3, fontSize: 13, bold: true, color: C.accent5, objectName: "Verdict header" });
   claims.forEach(([promise, fact, verdict, fill, ink], k) => {
     const y = 1.85 + k * 1.0;
-    s.addShape(pres.ShapeType.rect, { x: 0.6, y, w: 12.15, h: 0.88, fill: { color: k % 2 ? "FFFFFF" : "F4EFE8" }, line: { color: k % 2 ? "FFFFFF" : "F4EFE8" }, objectName: `Claim ${k + 1} band` });
+    s.addShape(pres.ShapeType.rect, { x: 0.6, y, w: 12.15, h: 0.88, fill: { color: k % 2 ? "FFFFFF" : "EEF3EC" }, line: { color: k % 2 ? "FFFFFF" : "EEF3EC" }, objectName: `Claim ${k + 1} band` });
     tb(s, promise, { x: 0.8, y, w: 4.4, h: 0.88, fontSize: 19, bold: true, valign: "middle", objectName: `Claim ${k + 1} promise` });
     tb(s, fact, { x: 5.35, y, w: 5.0, h: 0.88, fontSize: 15, valign: "middle", color: C.text1, objectName: `Claim ${k + 1} research` });
     tb(s, verdict, { x: 10.55, y, w: 2.1, h: 0.88, fontSize: 20, bold: true, italic: true, fontFace: "Cambria", color: fill, valign: "middle", objectName: `Claim ${k + 1} verdict` });
@@ -249,7 +250,7 @@ async function icon(Comp, color) {
     t("Protein keeps you full", "8"),
     t("Can help blood sugar and triglycerides", "4"),
   ], "Works");
-  await checkCol(6.85, "What didn't (for me)", HEX.accent1, "–", [
+  await checkCol(6.85, "What didn't (for me)", WARN, "–", [
     t("Strict levels fall below the 130 g RDA and the 45–65% AMDR for carbs", "5"),
     t("Hard to reach fiber goals (25 g women, 38 g men)", "5"),
     t("Easy to go over the saturated fat limit (under 10% of calories)", "6"),
@@ -300,7 +301,7 @@ async function icon(Comp, color) {
   });
   tb(s, [{ text: "What I'm keeping: ", options: { bold: true, color: C.accent3 } }, { text: "less added sugar, and more vegetables and protein on my plate.", options: { color: C.background1 } }],
     { x: 0.6, y: 6.15, w: 8.4, h: 0.7, fontSize: 18, objectName: "Keeping" });
-  s.addImage({ data: await icon(fa.FaThumbsDown, HEX.accent1), x: 9.7, y: 2.2, w: 2.8, h: 2.8, objectName: "Thumbs down" });
+  s.addImage({ data: await icon(fa.FaThumbsDown, HEX.accent3), x: 9.7, y: 2.2, w: 2.8, h: 2.8, objectName: "Thumbs down" });
   notes(s, 11, "So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.");
 
   // 12. References
