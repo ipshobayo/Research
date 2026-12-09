@@ -7,7 +7,7 @@
 2. Fill in the photo dates at the bottom of slides 3 to 5.
 3. Copy `Living_Low_Carb.pptx` to your jump drive.
 
-**How to tell it:** this is a story, not a report. Look at the class, not the slides, and pause after the opening question and after "Thumbs down."
+**How to tell it:** this is a story, not a report. Look at the class, not the slides, and pause after the opening question, the show of hands on slide 10, and "Thumbs down."
 
 ---
 
@@ -47,11 +47,11 @@ The diet makes five big promises. One: cut carbs and you'll burn more fat. Insul
 
 What works: less added sugar and processed food, which the 2025 to 2030 Dietary Guidelines tell us to limit; more vegetables and protein; protein keeps you full; and it can help blood sugar and triglycerides. What doesn't, for me: strict levels fall below the 130-gram RDA and the AMDR of 45 to 65 percent of calories from carbs. Fiber goals, 25 grams for women and 38 for men, are hard to reach without grains, beans and fruit. It's easy to go over the saturated fat limit. And it doesn't fit cultures like mine, where carbs are the meal.
 
-## Slide 10: Low-carb myths and truths (4:15–4:56)
+## Slide 10: Low-carb myths and truths (4:15–5:01)
 
-Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.
+Quick show of hands: who thinks carbs make you fat? [Pause.] Here are the myths and truths about low carb. First, three myths. Carbs make you fat: myth; weight gain comes from too many calories. The fast weight loss in week one is fat: myth; it's mostly water. On low carb, you can eat unlimited fat: myth; calories still count, and fat has 9 per gram. Now three truths. Low carb can improve blood sugar and triglycerides, especially for type 2 diabetes. The extra protein really does help you feel full. And strict low carb, at 20 grams a day, falls far below the 130-gram RDA.
 
-## Slide 11: Thumbs down. Not for me. (4:56–5:32)
+## Slide 11: Thumbs down. Not for me. (5:01–5:37)
 
 So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me full, but never satisfied. Two: I stayed under for three days, but I couldn't eat this way for long, and research says sticking with a diet matters more than which diet it is. Three: it doesn't fit my culture, where carbs are the meal. Four: at 12 months, low carb does no better than low fat. What I'm keeping: less added sugar, and more vegetables and protein.
 
@@ -59,7 +59,7 @@ So, can a Yoruba girl quit carbs? Not on this diet. Thumbs down. One: it left me
 
 Skip over this quickly. The small numbers on the slides match this list.
 
-## Slide 13: Thank you (5:32–5:55)
+## Slide 13: Thank you (5:37–6:00)
 
 To close, 3 John 1:2 says: “Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.” For me, good health means balance that fits my life and my culture, not cutting out the foods I grew up on. Thank you. I'm happy to take questions.
 
