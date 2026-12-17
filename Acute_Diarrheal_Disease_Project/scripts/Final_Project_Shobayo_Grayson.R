@@ -33,6 +33,8 @@ suppressPackageStartupMessages({
   library(broom)      # tidy model output (odds ratios and CIs)
 })
 
+if (!interactive()) pdf(NULL)  # batch runs: do not write a stray Rplots.pdf
+
 # ---- 0. Locate project folder, data file and output folder --------------------
 # Works when sourced in RStudio, run with Rscript, or run from the project root.
 script_dir <- tryCatch({
