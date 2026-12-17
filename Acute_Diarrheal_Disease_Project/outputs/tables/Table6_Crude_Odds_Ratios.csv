@@ -1,0 +1,15 @@
+"Exposure","Comparison","OR","CI_lower","CI_upper","Chi_square","df","p_value"
+"Drinking-water source","Piped vs Borehole",0.25,0.063,0.847,61.77,4,1.23e-12
+"Drinking-water source","Protected well vs Borehole",0.31,0.064,1.175,61.77,4,1.23e-12
+"Drinking-water source","River/stream vs Borehole",11.2,2.92,56.921,61.77,4,1.23e-12
+"Drinking-water source","Unprotected well vs Borehole",10,3.318,34.28,61.77,4,1.23e-12
+"Water treatment","Yes vs No",0.06,0.022,0.125,51.26,1,8.11e-13
+"Sanitation type","Open defecation vs Improved latrine",1.56,0.569,4.181,1.6,2,0.449
+"Sanitation type","Shared latrine vs Improved latrine",1.53,0.736,3.171,1.6,2,0.449
+"Handwashing before eating","Never vs Always",1.65,0.567,4.652,3.86,2,0.145
+"Handwashing before eating","Sometimes vs Always",2.05,0.999,4.283,3.86,2,0.145
+"Handwashing after toilet use","Never vs Always",1.38,0.428,4.183,2.47,2,0.291
+"Handwashing after toilet use","Sometimes vs Always",1.8,0.855,3.785,2.47,2,0.291
+"Raw vegetables","Yes vs No",0.76,0.386,1.477,0.41,1,0.522
+"Street-vended food","Yes vs No",1.4,0.714,2.735,0.65,1,0.42
+"Food from common event","Yes vs No",1.01,0.396,2.451,0,1,1

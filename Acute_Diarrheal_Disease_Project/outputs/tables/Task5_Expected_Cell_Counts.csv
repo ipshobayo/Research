@@ -1,0 +1,23 @@
+"Exposure","Category","Expected_cases","Expected_non_cases"
+"Drinking-water source","Borehole",12.69,21.31
+"Drinking-water source","Piped",15.68,26.32
+"Drinking-water source","Protected well",9.71,16.29
+"Drinking-water source","River/stream",6.35,10.65
+"Drinking-water source","Unprotected well",11.57,19.43
+"Water treatment","No",25.39,42.61
+"Water treatment","Yes",30.61,51.39
+"Sanitation type","Improved latrine",28.75,48.25
+"Sanitation type","Open defecation",7.84,13.16
+"Sanitation type","Shared latrine",19.41,32.59
+"Handwashing before eating","Always",24.64,41.36
+"Handwashing before eating","Never",7.47,12.53
+"Handwashing before eating","Sometimes",23.89,40.11
+"Handwashing after toilet use","Always",34.35,57.65
+"Handwashing after toilet use","Never",5.6,9.4
+"Handwashing after toilet use","Sometimes",16.05,26.95
+"Raw vegetables","No",30.61,51.39
+"Raw vegetables","Yes",25.39,42.61
+"Street-vended food","No",32.85,55.15
+"Street-vended food","Yes",23.15,38.85
+"Food from common event","No",47.04,78.96
+"Food from common event","Yes",8.96,15.04

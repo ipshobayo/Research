@@ -1,0 +1,7 @@
+"Predictor","Adjusted_OR","CI_lower","CI_upper","p_value"
+"Drinking_Water_SourceBorehole",2.274,0.578,10.164,0.253
+"Drinking_Water_SourceProtected well",1.845,0.29,11.103,0.498
+"Drinking_Water_SourceRiver/stream",37.574,6.714,286.947,0.000125
+"Drinking_Water_SourceUnprotected well",24.607,5.821,130.303,4.3e-05
+"Water_TreatmentYes",0.072,0.023,0.201,1.75e-06
+"Age_Years",0.998,0.977,1.02,0.864
